@@ -28,6 +28,13 @@
     "pages/AddInterviewRecordPage",
     "pages/AddOfferPage",
     "pages/OfferComparisonPage",
-    "pages/InterviewArticleDetailPage"
+    "pages/InterviewArticleDetailPage",
+    "pages/JsonFormatterPage",
+    "pages/Base64ToolPage",
+    "pages/UrlToolPage",
+    "pages/TimestampToolPage",
+    "pages/ColorConverterPage",
+    "pages/QRCodePage",
+    "pages/PasswordGeneratorPage"
   ]
 }

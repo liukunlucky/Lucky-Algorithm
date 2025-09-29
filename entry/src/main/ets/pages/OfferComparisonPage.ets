@@ -86,7 +86,7 @@ struct OfferComparisonPage {
       } else if (this.allOffers.length === 0) {
         // 没有可对比的offer
         Column({ space: 16 }) {
-          Image($r('app.media.document_icon'))
+          Image($r('app.media.icon_vs'))
             .width(80)
             .height(80)
             .fillColor('#CCCCCC')

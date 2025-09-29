@@ -288,7 +288,7 @@ public:
 
     // 合并两个有序数组
     const mergeSortedArray = new ProblemModel();
-    mergeSortedArray.id = 21;
+    mergeSortedArray.id = 4;
     mergeSortedArray.title = '合并两个有序数组';
     mergeSortedArray.description =
       '给你两个按非递减顺序排列的整数数组nums1和nums2，另有两个整数m和n，分别表示nums1和nums2中元素的数目。请你合并nums2到nums1中，使合并后的数组同样按非递减顺序排列。';
@@ -399,7 +399,7 @@ public:
 
     // 移除元素
     const removeElement = new ProblemModel();
-    removeElement.id = 22;
+    removeElement.id = 5;
     removeElement.title = '移除元素';
     removeElement.description =
       '给你一个数组nums和一个值val，你需要原地移除所有数值等于val的元素，并返回移除后数组的新长度。';
@@ -418,7 +418,7 @@ public:
 
     // 搜索插入位置
     const searchInsert = new ProblemModel();
-    searchInsert.id = 23;
+    searchInsert.id = 6;
     searchInsert.title = '搜索插入位置';
     searchInsert.description =
       '给定一个排序数组和一个目标值，在数组中找到目标值，并返回其索引。如果目标值不存在于数组中，返回它将会被按顺序插入的位置。';
@@ -514,7 +514,7 @@ public:
 
     // 加一
     const plusOne = new ProblemModel();
-    plusOne.id = 24;
+    plusOne.id = 7;
     plusOne.title = '加一';
     plusOne.description =
       '给定一个由整数组成的非空数组所表示的非负整数，在该数的基础上加一。最高位数字存放在数组的首位，数组中每个元素只存储单个数字。';
@@ -533,7 +533,7 @@ public:
 
     // 两数之和II
     const twoSumII = new ProblemModel();
-    twoSumII.id = 25;
+    twoSumII.id = 8;
     twoSumII.title = '两数之和II - 输入有序数组';
     twoSumII.description =
       '给你一个下标从1开始的整数数组numbers，该数组已按非递减顺序排列，请你从数组中找出满足相加之和等于目标数target的两个数。';
@@ -552,7 +552,7 @@ public:
 
     // 旋转数组
     const rotateArray = new ProblemModel();
-    rotateArray.id = 26;
+    rotateArray.id = 9;
     rotateArray.title = '旋转数组';
     rotateArray.description = '给定一个数组，将数组中的元素向右移动k个位置，其中k是非负数。';
     rotateArray.difficulty = ProblemDifficulty.MEDIUM;
@@ -570,7 +570,7 @@ public:
 
     // 存在重复元素
     const containsDuplicate = new ProblemModel();
-    containsDuplicate.id = 27;
+    containsDuplicate.id = 10;
     containsDuplicate.title = '存在重复元素';
     containsDuplicate.description =
       '给你一个整数数组nums。如果任一值在数组中出现至少两次，返回true；如果数组中每个元素都不相同，则返回false。';
@@ -589,7 +589,7 @@ public:
 
     // 只出现一次的数字
     const singleNumber = new ProblemModel();
-    singleNumber.id = 28;
+    singleNumber.id = 11;
     singleNumber.title = '只出现一次的数字';
     singleNumber.description =
       '给定一个非空整数数组，除了某个元素只出现一次以外，其余每个元素均出现两次。找出那个只出现了一次的元素。';
@@ -608,7 +608,7 @@ public:
 
     // 移动零
     const moveZeroes = new ProblemModel();
-    moveZeroes.id = 29;
+    moveZeroes.id = 12;
     moveZeroes.title = '移动零';
     moveZeroes.description =
       '给定一个数组nums，编写一个函数将所有0移动到数组的末尾，同时保持非零元素的相对顺序。请注意，必须在不复制数组的情况下原地对数组进行操作。';
@@ -627,7 +627,7 @@ public:
 
     // 买卖股票的最佳时机
     const maxProfit = new ProblemModel();
-    maxProfit.id = 30;
+    maxProfit.id = 13;
     maxProfit.title = '买卖股票的最佳时机';
     maxProfit.description =
       '给定一个数组prices，它的第i个元素prices[i]表示一支给定股票第i天的价格。你只能选择某一天买入这只股票，并选择在未来的某一天卖出该股票。设计一个算法来计算你所能获取的最大利润。';
@@ -646,7 +646,7 @@ public:
 
     // 多数元素
     const majorityElement = new ProblemModel();
-    majorityElement.id = 31;
+    majorityElement.id = 14;
     majorityElement.title = '多数元素';
     majorityElement.description =
       '给定一个大小为n的数组nums，返回其中的多数元素。多数元素是指在数组中出现次数大于⌊n/2⌋的元素。';
@@ -665,7 +665,7 @@ public:
 
     // 缺失数字
     const missingNumber = new ProblemModel();
-    missingNumber.id = 32;
+    missingNumber.id = 15;
     missingNumber.title = '缺失数字';
     missingNumber.description = '给定一个包含[0,n]中n个数的数组nums，找出[0,n]这个范围内没有出现在数组中的那个数。';
     missingNumber.difficulty = ProblemDifficulty.EASY;
@@ -683,7 +683,7 @@ public:
 
     // 第三大的数
     const thirdMax = new ProblemModel();
-    thirdMax.id = 33;
+    thirdMax.id = 16;
     thirdMax.title = '第三大的数';
     thirdMax.description = '给你一个非空数组，返回此数组中第三大的数。如果不存在，则返回数组中最大的数。';
     thirdMax.difficulty = ProblemDifficulty.EASY;
@@ -701,7 +701,7 @@ public:
 
     // 找到所有数组中消失的数字
     const findDisappearedNumbers = new ProblemModel();
-    findDisappearedNumbers.id = 34;
+    findDisappearedNumbers.id = 17;
     findDisappearedNumbers.title = '找到所有数组中消失的数字';
     findDisappearedNumbers.description =
       '给你一个含n个整数的数组nums，其中nums[i]在区间[1,n]内。请你找出所有在[1,n]范围内但没有出现在nums中的数字，并以数组的形式返回结果。';
@@ -720,7 +720,7 @@ public:
 
     // 最大连续1的个数
     const findMaxConsecutiveOnes = new ProblemModel();
-    findMaxConsecutiveOnes.id = 35;
+    findMaxConsecutiveOnes.id = 18;
     findMaxConsecutiveOnes.title = '最大连续1的个数';
     findMaxConsecutiveOnes.description = '给定一个二进制数组nums，计算其中最大连续1的个数。';
     findMaxConsecutiveOnes.difficulty = ProblemDifficulty.EASY;
@@ -738,7 +738,7 @@ public:
 
     // 数组的度
     const findShortestSubArray = new ProblemModel();
-    findShortestSubArray.id = 36;
+    findShortestSubArray.id = 19;
     findShortestSubArray.title = '数组的度';
     findShortestSubArray.description =
       '给定一个非空且只包含非负数字的数组nums，数组的度的定义是指数组里任一元素出现频数的最大值。你的任务是在nums中找到与nums拥有相同大小的度的最短连续子数组，返回其长度。';
@@ -757,7 +757,7 @@ public:
 
     // 托普利茨矩阵
     const isToeplitzMatrix = new ProblemModel();
-    isToeplitzMatrix.id = 37;
+    isToeplitzMatrix.id = 20;
     isToeplitzMatrix.title = '托普利茨矩阵';
     isToeplitzMatrix.description =
       '给你一个m x n的矩阵matrix。如果这个矩阵是托普利茨矩阵，返回true；否则，返回false。如果矩阵上每一条由左上到右下的对角线上的元素都相同，那么这个矩阵是托普利茨矩阵。';
@@ -776,7 +776,7 @@ public:
 
     // 重塑矩阵
     const matrixReshape = new ProblemModel();
-    matrixReshape.id = 38;
+    matrixReshape.id = 21;
     matrixReshape.title = '重塑矩阵';
     matrixReshape.description =
       '在MATLAB中，有一个非常有用的函数reshape，它可以将一个m x n矩阵重塑为另一个大小不同（r x c）的新矩阵，但保留其原始数据。给你一个由二维数组mat表示的m x n矩阵，以及两个正整数r和c，分别表示想要的重构的矩阵的行数和列数。';
@@ -795,7 +795,7 @@ public:
 
     // 杨辉三角
     const generate = new ProblemModel();
-    generate.id = 39;
+    generate.id = 22;
     generate.title = '杨辉三角';
     generate.description =
       '给定一个非负整数numRows，生成杨辉三角的前numRows行。在杨辉三角中，每个数是它左上方和右上方的数的和。';
@@ -814,7 +814,7 @@ public:
 
     // 有效的数独
     const isValidSudoku = new ProblemModel();
-    isValidSudoku.id = 40;
+    isValidSudoku.id = 23;
     isValidSudoku.title = '有效的数独';
     isValidSudoku.description =
       '请你判断一个9x9的数独是否有效。只需要根据以下规则，验证已经填入的数字是否有效即可。数字1-9在每一行只能出现一次。数字1-9在每一列只能出现一次。数字1-9在每一个以粗实线分隔的3x3宫内只能出现一次。';
@@ -842,7 +842,7 @@ public:
 
     // 有效的括号
     const validParentheses = new ProblemModel();
-    validParentheses.id = 4;
+    validParentheses.id = 24;
     validParentheses.title = '有效的括号';
     validParentheses.description =
       '给定一个只包括 \'(\'，\')\'，\'[\'，\']\'，\'{\'，\'}\' 的字符串 s ，判断字符串是否有效。\n\n有效字符串需满足：\n1. 左括号必须用相同类型的右括号闭合。\n2. 左括号必须以正确的顺序闭合。';
@@ -862,7 +862,7 @@ public:
 
     // 最长回文子串
     const longestPalindrome = new ProblemModel();
-    longestPalindrome.id = 5;
+    longestPalindrome.id = 25;
     longestPalindrome.title = '最长回文子串';
     longestPalindrome.description =
       '给你一个字符串 s，找到 s 中最长的回文子串。\n\n回文字符串是正着读和倒着读都一样的字符串。';
@@ -882,7 +882,7 @@ public:
 
     // 最长公共前缀
     const longestCommonPrefix = new ProblemModel();
-    longestCommonPrefix.id = 61;
+    longestCommonPrefix.id = 26;
     longestCommonPrefix.title = '最长公共前缀';
     longestCommonPrefix.description = '编写一个函数来查找字符串数组中的最长公共前缀。如果不存在公共前缀，返回空字符串""。';
     longestCommonPrefix.difficulty = ProblemDifficulty.EASY;
@@ -900,7 +900,7 @@ public:
 
     // 反转字符串
     const reverseString = new ProblemModel();
-    reverseString.id = 62;
+    reverseString.id = 27;
     reverseString.title = '反转字符串';
     reverseString.description =
       '编写一个函数，其作用是将输入的字符串反转过来。输入字符串以字符数组char[]的形式给出。不要给另外的数组分配额外的空间，你必须原地修改输入数组、使用O(1)的额外空间解决这一问题。';
@@ -919,7 +919,7 @@ public:
 
     // 字符串中的第一个唯一字符
     const firstUniqChar = new ProblemModel();
-    firstUniqChar.id = 63;
+    firstUniqChar.id = 28;
     firstUniqChar.title = '字符串中的第一个唯一字符';
     firstUniqChar.description = '给定一个字符串s，找到它的第一个不重复的字符，并返回它的索引。如果不存在，则返回-1。';
     firstUniqChar.difficulty = ProblemDifficulty.EASY;
@@ -937,7 +937,7 @@ public:
 
     // 有效的字母异位词
     const isAnagram = new ProblemModel();
-    isAnagram.id = 64;
+    isAnagram.id = 29;
     isAnagram.title = '有效的字母异位词';
     isAnagram.description =
       '给定两个字符串s和t，编写一个函数来判断t是否是s的字母异位词。注意：若s和t中每个字符出现的次数都相同，则称s和t互为字母异位词。';
@@ -956,7 +956,7 @@ public:
 
     // 验证回文串
     const isPalindrome = new ProblemModel();
-    isPalindrome.id = 65;
+    isPalindrome.id = 30;
     isPalindrome.title = '验证回文串';
     isPalindrome.description =
       '如果在将所有大写字符转换为小写字符、并移除所有非字母数字字符之后，短语正着读和反着读都一样。则可以认为该短语是一个回文串。给你一个字符串s，验证它是否是回文串，只考虑字母和数字字符，可以忽略字母的大小写。';
@@ -975,7 +975,7 @@ public:
 
     // 字符串转换整数
     const myAtoi = new ProblemModel();
-    myAtoi.id = 66;
+    myAtoi.id = 31;
     myAtoi.title = '字符串转换整数(atoi)';
     myAtoi.description =
       '请你来实现一个myAtoi(string s)函数，使其能将字符串转换成一个32位有符号整数（类似C/C++中的atoi函数）。';
@@ -994,7 +994,7 @@ public:
 
     // 实现strStr()
     const strStr = new ProblemModel();
-    strStr.id = 67;
+    strStr.id = 32;
     strStr.title = '实现strStr()';
     strStr.description =
       '实现strStr()函数。给你两个字符串haystack和needle，请你在haystack字符串中找出needle字符串出现的第一个位置（下标从0开始）。如果不存在，则返回-1。';
@@ -1013,7 +1013,7 @@ public:
 
     // 外观数列
     const countAndSay = new ProblemModel();
-    countAndSay.id = 68;
+    countAndSay.id = 33;
     countAndSay.title = '外观数列';
     countAndSay.description =
       '给定一个正整数n，输出外观数列的第n项。外观数列是一个整数序列，从数字1开始，序列中的每一项都是对前一项的描述。';
@@ -1032,7 +1032,7 @@ public:
 
     // 无重复字符的最长子串
     const lengthOfLongestSubstring = new ProblemModel();
-    lengthOfLongestSubstring.id = 69;
+    lengthOfLongestSubstring.id = 34;
     lengthOfLongestSubstring.title = '无重复字符的最长子串';
     lengthOfLongestSubstring.description = '给定一个字符串s，请你找出其中不含有重复字符的最长子串的长度。';
     lengthOfLongestSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -1050,7 +1050,7 @@ public:
 
     // 字符串的排列
     const checkInclusion = new ProblemModel();
-    checkInclusion.id = 70;
+    checkInclusion.id = 35;
     checkInclusion.title = '字符串的排列';
     checkInclusion.description =
       '给你两个字符串s1和s2，写一个函数来判断s2是否包含s1的排列。换句话说，s1的排列之一是s2的子串。';
@@ -1069,7 +1069,7 @@ public:
 
     // 找到字符串中所有字母异位词
     const findAnagrams = new ProblemModel();
-    findAnagrams.id = 71;
+    findAnagrams.id = 36;
     findAnagrams.title = '找到字符串中所有字母异位词';
     findAnagrams.description =
       '给定两个字符串s和p，找到s中所有p的异位词的子串，返回这些子串的起始索引。不考虑答案输出的顺序。';
@@ -1088,7 +1088,7 @@ public:
 
     // 最小覆盖子串
     const minWindow = new ProblemModel();
-    minWindow.id = 72;
+    minWindow.id = 37;
     minWindow.title = '最小覆盖子串';
     minWindow.description =
       '给你一个字符串s、一个字符串t。返回s中涵盖t所有字符的最小子串。如果s中不存在涵盖t所有字符的子串，则返回空字符串""。';
@@ -1107,7 +1107,7 @@ public:
 
     // 分割回文串
     const partition = new ProblemModel();
-    partition.id = 73;
+    partition.id = 38;
     partition.title = '分割回文串';
     partition.description = '给你一个字符串s，请你将s分割成一些子串，使得每个子串都是回文串。返回s所有可能的分割方案。';
     partition.difficulty = ProblemDifficulty.MEDIUM;
@@ -1125,7 +1125,7 @@ public:
 
     // 单词拆分
     const wordBreak = new ProblemModel();
-    wordBreak.id = 74;
+    wordBreak.id = 39;
     wordBreak.title = '单词拆分';
     wordBreak.description =
       '给你一个字符串s和一个字符串列表wordDict，判断是否可以利用字典中出现的单词拼接出s。注意：不要求字典中出现的单词全部都使用，并且字典中的单词可以重复使用。';
@@ -1144,7 +1144,7 @@ public:
 
     // 编辑距离
     const minDistance = new ProblemModel();
-    minDistance.id = 75;
+    minDistance.id = 40;
     minDistance.title = '编辑距离';
     minDistance.description =
       '给你两个单词word1和word2，请返回将word1转换成word2所使用的最少操作数。你可以对一个单词进行如下三种操作：插入一个字符、删除一个字符、替换一个字符。';
@@ -1163,7 +1163,7 @@ public:
 
     // 正则表达式匹配
     const isMatch = new ProblemModel();
-    isMatch.id = 76;
+    isMatch.id = 41;
     isMatch.title = '正则表达式匹配';
     isMatch.description =
       '给你一个字符串s和一个字符规律p，请你来实现一个支持"."和"*"的正则表达式匹配。"."匹配任意单个字符，"*"匹配零个或多个前面的那一个元素。';
@@ -1182,7 +1182,7 @@ public:
 
     // 通配符匹配
     const isMatchWildcard = new ProblemModel();
-    isMatchWildcard.id = 77;
+    isMatchWildcard.id = 42;
     isMatchWildcard.title = '通配符匹配';
     isMatchWildcard.description =
       '给定一个字符串(s)和一个字符模式(p)，实现一个支持"?"和"*"的通配符匹配。"?"可以匹配任何单个字符，"*"可以匹配任意字符串（包括空字符串）。';
@@ -1201,7 +1201,7 @@ public:
 
     // 最长有效括号
     const longestValidParentheses = new ProblemModel();
-    longestValidParentheses.id = 78;
+    longestValidParentheses.id = 43;
     longestValidParentheses.title = '最长有效括号';
     longestValidParentheses.description = '给你一个只包含"("和")"的字符串，找出最长有效（格式正确且连续）括号子串的长度。';
     longestValidParentheses.difficulty = ProblemDifficulty.HARD;
@@ -1219,7 +1219,7 @@ public:
 
     // 不同的子序列
     const numDistinct = new ProblemModel();
-    numDistinct.id = 79;
+    numDistinct.id = 44;
     numDistinct.title = '不同的子序列';
     numDistinct.description =
       '给定一个字符串s和一个字符串t，计算在s的子序列中t出现的个数。字符串的一个子序列是指，通过删除一些（也可以不删除）字符且不干扰剩余字符相对位置所组成的新字符串。';
@@ -1238,7 +1238,7 @@ public:
 
     // 交错字符串
     const isInterleave = new ProblemModel();
-    isInterleave.id = 80;
+    isInterleave.id = 45;
     isInterleave.title = '交错字符串';
     isInterleave.description =
       '给定三个字符串s1、s2、s3，请你帮忙验证s3是否是由s1和s2交错组成的。两个字符串s和t交错的定义与过程如下，其中每个字符串都会被分割成若干非空子字符串。';
@@ -1266,7 +1266,7 @@ public:
 
     // 反转链表
     const reverseList = new ProblemModel();
-    reverseList.id = 6;
+    reverseList.id = 46;
     reverseList.title = '反转链表';
     reverseList.description = '给你单链表的头节点 head ，请你反转链表，并返回反转后的链表。';
     reverseList.difficulty = ProblemDifficulty.EASY;
@@ -1285,7 +1285,7 @@ public:
 
     // 环形链表
     const hasCycle = new ProblemModel();
-    hasCycle.id = 7;
+    hasCycle.id = 47;
     hasCycle.title = '环形链表';
     hasCycle.description =
       '给你一个链表的头节点 head ，判断链表中是否有环。\n\n如果链表中有某个节点，可以通过连续跟踪 next 指针再次到达，则链表中存在环。';
@@ -1305,7 +1305,7 @@ public:
 
     // 合并两个有序链表
     const mergeTwoLists = new ProblemModel();
-    mergeTwoLists.id = 81;
+    mergeTwoLists.id = 48;
     mergeTwoLists.title = '合并两个有序链表';
     mergeTwoLists.description =
       '将两个升序链表合并为一个新的升序链表并返回。新链表是通过拼接给定的两个链表的所有节点组成的。';
@@ -1324,7 +1324,7 @@ public:
 
     // 删除链表的倒数第N个节点
     const removeNthFromEnd = new ProblemModel();
-    removeNthFromEnd.id = 82;
+    removeNthFromEnd.id = 49;
     removeNthFromEnd.title = '删除链表的倒数第N个节点';
     removeNthFromEnd.description = '给你一个链表，删除链表的倒数第 n 个结点，并且返回链表的头结点。';
     removeNthFromEnd.difficulty = ProblemDifficulty.MEDIUM;
@@ -1342,7 +1342,7 @@ public:
 
     // 链表的中间节点
     const middleNode = new ProblemModel();
-    middleNode.id = 83;
+    middleNode.id = 50;
     middleNode.title = '链表的中间节点';
     middleNode.description =
       '给定一个头结点为 head 的非空单链表，返回链表的中间结点。如果有两个中间结点，则返回第二个中间结点。';
@@ -1361,7 +1361,7 @@ public:
 
     // 回文链表
     const isPalindromeList = new ProblemModel();
-    isPalindromeList.id = 84;
+    isPalindromeList.id = 51;
     isPalindromeList.title = '回文链表';
     isPalindromeList.description =
       '给你一个单链表的头节点 head ，请你判断该链表是否为回文链表。如果是，返回 true ；否则，返回 false 。';
@@ -1380,7 +1380,7 @@ public:
 
     // 相交链表
     const getIntersectionNode = new ProblemModel();
-    getIntersectionNode.id = 85;
+    getIntersectionNode.id = 52;
     getIntersectionNode.title = '相交链表';
     getIntersectionNode.description =
       '给你两个单链表的头节点 headA 和 headB ，请你找出并返回两个单链表相交的起始节点。如果两个链表不存在相交节点，返回 null 。';
@@ -1399,7 +1399,7 @@ public:
 
     // 删除排序链表中的重复元素
     const deleteDuplicates = new ProblemModel();
-    deleteDuplicates.id = 86;
+    deleteDuplicates.id = 53;
     deleteDuplicates.title = '删除排序链表中的重复元素';
     deleteDuplicates.description =
       '给定一个已排序的链表的头 head ， 删除所有重复的元素，使每个元素只出现一次 。返回已排序的链表 。';
@@ -1418,7 +1418,7 @@ public:
 
     // 两数相加
     const addTwoNumbers = new ProblemModel();
-    addTwoNumbers.id = 87;
+    addTwoNumbers.id = 54;
     addTwoNumbers.title = '两数相加';
     addTwoNumbers.description =
       '给你两个非空的链表，表示两个非负的整数。它们每位数字都是按照逆序的方式存储的，并且每个节点只能存储一位数字。请你将两个数相加，并以相同形式返回一个表示和的链表。';
@@ -1437,7 +1437,7 @@ public:
 
     // 旋转链表
     const rotateRight = new ProblemModel();
-    rotateRight.id = 88;
+    rotateRight.id = 55;
     rotateRight.title = '旋转链表';
     rotateRight.description = '给你一个链表的头节点 head ，旋转链表，将链表每个节点向右移动 k 个位置。';
     rotateRight.difficulty = ProblemDifficulty.MEDIUM;
@@ -1455,7 +1455,7 @@ public:
 
     // 分隔链表
     const partition = new ProblemModel();
-    partition.id = 89;
+    partition.id = 56;
     partition.title = '分隔链表';
     partition.description =
       '给你一个链表的头节点 head 和一个特定值 x ，请你对链表进行分隔，使得所有小于 x 的节点都出现在大于或等于 x 的节点之前。';
@@ -1474,7 +1474,7 @@ public:
 
     // 复制带随机指针的链表
     const copyRandomList = new ProblemModel();
-    copyRandomList.id = 90;
+    copyRandomList.id = 57;
     copyRandomList.title = '复制带随机指针的链表';
     copyRandomList.description =
       '给你一个长度为 n 的链表，每个节点包含一个额外增加的随机指针 random ，该指针可以指向链表中的任何节点或空节点。';
@@ -1493,7 +1493,7 @@ public:
 
     // 重排链表
     const reorderList = new ProblemModel();
-    reorderList.id = 91;
+    reorderList.id = 58;
     reorderList.title = '重排链表';
     reorderList.description =
       '给定一个单链表 L 的头节点 head ，单链表 L 表示为：L0 → L1 → … → Ln - 1 → Ln。请将其重新排列后变为：L0 → Ln → L1 → Ln - 1 → L2 → Ln - 2 → …';
@@ -1512,7 +1512,7 @@ public:
 
     // 排序链表
     const sortList = new ProblemModel();
-    sortList.id = 92;
+    sortList.id = 59;
     sortList.title = '排序链表';
     sortList.description = '给你链表的头结点 head ，请将其按升序排列并返回排序后的链表。';
     sortList.difficulty = ProblemDifficulty.MEDIUM;
@@ -1530,7 +1530,7 @@ public:
 
     // 环形链表II
     const detectCycle = new ProblemModel();
-    detectCycle.id = 93;
+    detectCycle.id = 60;
     detectCycle.title = '环形链表II';
     detectCycle.description = '给定一个链表的头节点 head ，返回链表开始入环的第一个节点。如果链表无环，则返回 null。';
     detectCycle.difficulty = ProblemDifficulty.MEDIUM;
@@ -1548,7 +1548,7 @@ public:
 
     // 合并K个升序链表
     const mergeKLists = new ProblemModel();
-    mergeKLists.id = 94;
+    mergeKLists.id = 61;
     mergeKLists.title = '合并K个升序链表';
     mergeKLists.description =
       '给你一个链表数组，每个链表都已经按升序排列。请你将所有链表合并到一个升序链表中，返回合并后的链表。';
@@ -1567,7 +1567,7 @@ public:
 
     // 反转链表II
     const reverseBetween = new ProblemModel();
-    reverseBetween.id = 95;
+    reverseBetween.id = 62;
     reverseBetween.title = '反转链表II';
     reverseBetween.description =
       '给你单链表的头指针 head 和两个整数 left 和 right ，其中 left <= right 。请你反转从位置 left 到位置 right 的链表节点，返回反转后的链表 。';
@@ -1586,7 +1586,7 @@ public:
 
     // 删除排序链表中的重复元素II
     const deleteDuplicatesII = new ProblemModel();
-    deleteDuplicatesII.id = 96;
+    deleteDuplicatesII.id = 63;
     deleteDuplicatesII.title = '删除排序链表中的重复元素II';
     deleteDuplicatesII.description =
       '给定一个已排序的链表的头 head ， 删除原始链表中所有重复数字的节点，只留下不同数字的节点 。返回已排序的链表 。';
@@ -1605,7 +1605,7 @@ public:
 
     // 奇偶链表
     const oddEvenList = new ProblemModel();
-    oddEvenList.id = 97;
+    oddEvenList.id = 64;
     oddEvenList.title = '奇偶链表';
     oddEvenList.description =
       '给定单链表的头节点 head ，将所有索引为奇数的节点和索引为偶数的节点分别组合在一起，然后返回重新排序的列表。';
@@ -1624,7 +1624,7 @@ public:
 
     // 两两交换链表中的节点
     const swapPairs = new ProblemModel();
-    swapPairs.id = 98;
+    swapPairs.id = 65;
     swapPairs.title = '两两交换链表中的节点';
     swapPairs.description =
       '给你一个链表，两两交换其中相邻的节点，并返回交换后链表的头节点。你必须在不修改链表节点值的情况下完成本题（即，只能进行节点交换）。';
@@ -1643,7 +1643,7 @@ public:
 
     // K个一组翻转链表
     const reverseKGroup = new ProblemModel();
-    reverseKGroup.id = 99;
+    reverseKGroup.id = 66;
     reverseKGroup.title = 'K个一组翻转链表';
     reverseKGroup.description =
       '给你链表的头节点 head ，每 k 个节点一组进行翻转，请你返回修改后的链表。k 是一个正整数，它的值小于或等于链表的长度。如果节点总数不是 k 的整数倍，那么请将最后剩余的节点保持原有顺序。';
@@ -1662,7 +1662,7 @@ public:
 
     // 扁平化多级双向链表
     const flatten = new ProblemModel();
-    flatten.id = 100;
+    flatten.id = 67;
     flatten.title = '扁平化多级双向链表';
     flatten.description =
       '你会得到一个双向链表，除了下一个和前一个指针之外，它还有一个子指针，可能指向单独的双向链表。这些子列表也可能会有一个或多个自己的子项，依此类推，生成多级数据结构。给你位于列表第一级的头节点，请扁平化列表，使所有结点出现在单级双链表中。';
@@ -1690,7 +1690,7 @@ public:
 
     // 二叉树的最大深度
     const maxDepth = new ProblemModel();
-    maxDepth.id = 8;
+    maxDepth.id = 68;
     maxDepth.title = '二叉树的最大深度';
     maxDepth.description = '给定一个二叉树，找出其最大深度。\n\n二叉树的深度为根节点到最远叶子节点的最长路径上的节点数。';
     maxDepth.difficulty = ProblemDifficulty.EASY;
@@ -1709,7 +1709,7 @@ public:
 
     // 对称二叉树
     const isSymmetric = new ProblemModel();
-    isSymmetric.id = 9;
+    isSymmetric.id = 69;
     isSymmetric.title = '对称二叉树';
     isSymmetric.description = '给你一个二叉树的根节点 root ， 检查它是否轴对称。';
     isSymmetric.difficulty = ProblemDifficulty.EASY;
@@ -1728,7 +1728,7 @@ public:
 
     // 二叉树的中序遍历
     const inorderTraversal = new ProblemModel();
-    inorderTraversal.id = 101;
+    inorderTraversal.id = 70;
     inorderTraversal.title = '二叉树的中序遍历';
     inorderTraversal.description = '给定一个二叉树的根节点 root ，返回它的中序遍历。';
     inorderTraversal.difficulty = ProblemDifficulty.EASY;
@@ -1746,7 +1746,7 @@ public:
 
     // 相同的树
     const isSameTree = new ProblemModel();
-    isSameTree.id = 102;
+    isSameTree.id = 71;
     isSameTree.title = '相同的树';
     isSameTree.description =
       '给你两棵二叉树的根节点 p 和 q ，编写一个函数来检验这两棵树是否相同。如果两个树在结构上相同，并且节点具有相同的值，则认为它们是相同的。';
@@ -1765,7 +1765,7 @@ public:
 
     // 二叉树的层序遍历
     const levelOrder = new ProblemModel();
-    levelOrder.id = 103;
+    levelOrder.id = 72;
     levelOrder.title = '二叉树的层序遍历';
     levelOrder.description = '给你二叉树的根节点 root ，返回其节点值的层序遍历。（即逐层地，从左到右访问所有节点）。';
     levelOrder.difficulty = ProblemDifficulty.MEDIUM;
@@ -1783,7 +1783,7 @@ public:
 
     // 二叉树的最小深度
     const minDepth = new ProblemModel();
-    minDepth.id = 104;
+    minDepth.id = 73;
     minDepth.title = '二叉树的最小深度';
     minDepth.description = '给定一个二叉树，找出其最小深度。最小深度是从根节点到最近叶子节点的最短路径上的节点数量。';
     minDepth.difficulty = ProblemDifficulty.EASY;
@@ -1801,7 +1801,7 @@ public:
 
     // 路径总和
     const hasPathSum = new ProblemModel();
-    hasPathSum.id = 105;
+    hasPathSum.id = 74;
     hasPathSum.title = '路径总和';
     hasPathSum.description =
       '给你二叉树的根节点 root 和一个表示目标和的整数 targetSum 。判断该树中是否存在根节点到叶子节点的路径，这条路径上所有节点值相加等于目标和 targetSum 。';
@@ -1820,7 +1820,7 @@ public:
 
     // 从前序与中序遍历序列构造二叉树
     const buildTree = new ProblemModel();
-    buildTree.id = 106;
+    buildTree.id = 75;
     buildTree.title = '从前序与中序遍历序列构造二叉树';
     buildTree.description =
       '给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的前序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。';
@@ -1839,7 +1839,7 @@ public:
 
     // 二叉树的锯齿形层序遍历
     const zigzagLevelOrder = new ProblemModel();
-    zigzagLevelOrder.id = 107;
+    zigzagLevelOrder.id = 76;
     zigzagLevelOrder.title = '二叉树的锯齿形层序遍历';
     zigzagLevelOrder.description =
       '给你二叉树的根节点 root ，返回其节点值的锯齿形层序遍历。（即先从左往右，再从右往左进行下一层遍历，以此类推，层与层之间交替进行）。';
@@ -1858,7 +1858,7 @@ public:
 
     // 验证二叉搜索树
     const isValidBST = new ProblemModel();
-    isValidBST.id = 108;
+    isValidBST.id = 77;
     isValidBST.title = '验证二叉搜索树';
     isValidBST.description = '给你一个二叉树的根节点 root ，判断其是否是一个有效的二叉搜索树。';
     isValidBST.difficulty = ProblemDifficulty.MEDIUM;
@@ -1876,7 +1876,7 @@ public:
 
     // 二叉树的右视图
     const rightSideView = new ProblemModel();
-    rightSideView.id = 109;
+    rightSideView.id = 78;
     rightSideView.title = '二叉树的右视图';
     rightSideView.description =
       '给定一个二叉树的根节点 root，想象自己站在它的右侧，按照从顶部到底部的顺序，返回从右侧所能看到的节点值。';
@@ -1895,7 +1895,7 @@ public:
 
     // 二叉树展开为链表
     const flatten = new ProblemModel();
-    flatten.id = 110;
+    flatten.id = 79;
     flatten.title = '二叉树展开为链表';
     flatten.description =
       '给你二叉树的根结点 root ，请你将它展开为一个单链表：展开后的单链表应该同样使用 TreeNode ，其中 right 子指针指向链表中下一个结点，而左子指针始终为 null 。';
@@ -1914,7 +1914,7 @@ public:
 
     // 路径总和II
     const pathSum = new ProblemModel();
-    pathSum.id = 111;
+    pathSum.id = 80;
     pathSum.title = '路径总和II';
     pathSum.description =
       '给你二叉树的根节点 root 和一个整数目标和 targetSum ，找出所有从根节点到叶子节点路径总和等于给定目标和的路径。';
@@ -1933,7 +1933,7 @@ public:
 
     // 二叉搜索树中第K小的元素
     const kthSmallest = new ProblemModel();
-    kthSmallest.id = 112;
+    kthSmallest.id = 81;
     kthSmallest.title = '二叉搜索树中第K小的元素';
     kthSmallest.description =
       '给定一个二叉搜索树的根节点 root ，和一个整数 k ，请你设计一个算法查找其中第 k 个最小的元素（从 1 开始计数）。';
@@ -1952,7 +1952,7 @@ public:
 
     // 二叉树的最近公共祖先
     const lowestCommonAncestor = new ProblemModel();
-    lowestCommonAncestor.id = 113;
+    lowestCommonAncestor.id = 82;
     lowestCommonAncestor.title = '二叉树的最近公共祖先';
     lowestCommonAncestor.description = '给定一个二叉树, 找到该树中两个指定节点的最近公共祖先。';
     lowestCommonAncestor.difficulty = ProblemDifficulty.MEDIUM;
@@ -1970,7 +1970,7 @@ public:
 
     // 二叉搜索树的最近公共祖先
     const lowestCommonAncestorBST = new ProblemModel();
-    lowestCommonAncestorBST.id = 114;
+    lowestCommonAncestorBST.id = 83;
     lowestCommonAncestorBST.title = '二叉搜索树的最近公共祖先';
     lowestCommonAncestorBST.description = '给定一个二叉搜索树, 找到该树中两个指定节点的最近公共祖先。';
     lowestCommonAncestorBST.difficulty = ProblemDifficulty.EASY;
@@ -1988,7 +1988,7 @@ public:
 
     // 二叉树的序列化与反序列化
     const serialize = new ProblemModel();
-    serialize.id = 115;
+    serialize.id = 84;
     serialize.title = '二叉树的序列化与反序列化';
     serialize.description =
       '序列化是将一个数据结构或者对象转换为连续的比特位的操作，进而可以将转换后的数据存储在一个文件或者内存中，同时也可以通过网络传输到另一个计算机环境，采取相反方式重构得到原数据。';
@@ -2007,7 +2007,7 @@ public:
 
     // 完全二叉树的节点个数
     const countNodes = new ProblemModel();
-    countNodes.id = 116;
+    countNodes.id = 85;
     countNodes.title = '完全二叉树的节点个数';
     countNodes.description = '给你一棵完全二叉树的根节点 root ，求出该树的节点个数。';
     countNodes.difficulty = ProblemDifficulty.MEDIUM;
@@ -2025,7 +2025,7 @@ public:
 
     // 翻转二叉树
     const invertTree = new ProblemModel();
-    invertTree.id = 117;
+    invertTree.id = 86;
     invertTree.title = '翻转二叉树';
     invertTree.description = '给你一棵二叉树的根节点 root ，翻转这棵二叉树，并返回其根节点。';
     invertTree.difficulty = ProblemDifficulty.EASY;
@@ -2043,7 +2043,7 @@ public:
 
     // 二叉搜索树中的插入操作
     const insertIntoBST = new ProblemModel();
-    insertIntoBST.id = 118;
+    insertIntoBST.id = 87;
     insertIntoBST.title = '二叉搜索树中的插入操作';
     insertIntoBST.description =
       '给定二叉搜索树（BST）的根节点 root 和要插入树中的值 value ，将值插入二叉搜索树。 返回插入后二叉搜索树的根节点。';
@@ -2062,7 +2062,7 @@ public:
 
     // 删除二叉搜索树中的节点
     const deleteNode = new ProblemModel();
-    deleteNode.id = 119;
+    deleteNode.id = 88;
     deleteNode.title = '删除二叉搜索树中的节点';
     deleteNode.description =
       '给定一个二叉搜索树的根节点 root 和一个值 key，删除二叉搜索树中的 key 对应的节点，并保证二叉搜索树的性质不变。返回二叉搜索树（有可能被更新）的根节点的引用。';
@@ -2081,7 +2081,7 @@ public:
 
     // 把二叉搜索树转换为累加树
     const convertBST = new ProblemModel();
-    convertBST.id = 120;
+    convertBST.id = 89;
     convertBST.title = '把二叉搜索树转换为累加树';
     convertBST.description =
       '给出二叉搜索树的根节点，该树的节点值各不相同，请你将其转换为累加树（Greater Sum Tree），使每个节点 node 的新值等于原树中大于或等于 node.val 的值之和。';
@@ -2109,7 +2109,7 @@ public:
 
     // 爬楼梯
     const climbStairs = new ProblemModel();
-    climbStairs.id = 10;
+    climbStairs.id = 90;
     climbStairs.title = '爬楼梯';
     climbStairs.description =
       '假设你正在爬楼梯。需要 n 阶你才能到达楼顶。\n\n每次你可以爬 1 或 2 个台阶。你有多少种不同的方法可以爬到楼顶呢？';
@@ -2128,7 +2128,7 @@ public:
 
     // 最大子数组和
     const maxSubArray = new ProblemModel();
-    maxSubArray.id = 141;
+    maxSubArray.id = 91;
     maxSubArray.title = '最大子数组和';
     maxSubArray.description =
       '给你一个整数数组 nums ，请你找出一个具有最大和的连续子数组（子数组最少包含一个元素），返回其最大和。';
@@ -2147,7 +2147,7 @@ public:
 
     // 打家劫舍
     const rob = new ProblemModel();
-    rob.id = 142;
+    rob.id = 92;
     rob.title = '打家劫舍';
     rob.description =
       '你是一个专业的小偷，计划偷窃沿街的房屋。每间房内都藏有一定的现金，影响你偷窃的唯一制约因素就是相邻的房屋装有相互连通的防盗系统，如果两间相邻的房屋在同一晚上被小偷闯入，系统会自动报警。';
@@ -2166,7 +2166,7 @@ public:
 
     // 最长递增子序列
     const lengthOfLIS = new ProblemModel();
-    lengthOfLIS.id = 143;
+    lengthOfLIS.id = 93;
     lengthOfLIS.title = '最长递增子序列';
     lengthOfLIS.description = '给你一个整数数组 nums ，找到其中最长严格递增子序列的长度。';
     lengthOfLIS.difficulty = ProblemDifficulty.MEDIUM;
@@ -2184,7 +2184,7 @@ public:
 
     // 零钱兑换
     const coinChange = new ProblemModel();
-    coinChange.id = 144;
+    coinChange.id = 94;
     coinChange.title = '零钱兑换';
     coinChange.description =
       '给你一个整数数组 coins ，表示不同面额的硬币；以及一个整数 amount ，表示总金额。计算并返回可以凑成总金额所需的最少的硬币个数。如果没有任何一种硬币组合能组成总金额，返回 -1 。';
@@ -2203,7 +2203,7 @@ public:
 
     // 最长公共子序列
     const longestCommonSubsequence = new ProblemModel();
-    longestCommonSubsequence.id = 145;
+    longestCommonSubsequence.id = 95;
     longestCommonSubsequence.title = '最长公共子序列';
     longestCommonSubsequence.description =
       '给定两个字符串 text1 和 text2，返回这两个字符串的最长公共子序列的长度。如果不存在公共子序列，返回 0 。';
@@ -2222,7 +2222,7 @@ public:
 
     // 编辑距离
     const minDistance = new ProblemModel();
-    minDistance.id = 146;
+    minDistance.id = 96;
     minDistance.title = '编辑距离';
     minDistance.description =
       '给你两个单词 word1 和 word2， 请返回将 word1 转换成 word2 所使用的最少操作数。你可以对一个单词进行如下三种操作：插入一个字符、删除一个字符、替换一个字符。';
@@ -2241,7 +2241,7 @@ public:
 
     // 不同路径
     const uniquePaths = new ProblemModel();
-    uniquePaths.id = 147;
+    uniquePaths.id = 97;
     uniquePaths.title = '不同路径';
     uniquePaths.description =
       '一个机器人位于一个 m x n 网格的左上角。机器人每次只能向下或者向右移动一步。机器人试图达到网格的右下角。问总共有多少条不同的路径？';
@@ -2260,7 +2260,7 @@ public:
 
     // 最小路径和
     const minPathSum = new ProblemModel();
-    minPathSum.id = 148;
+    minPathSum.id = 98;
     minPathSum.title = '最小路径和';
     minPathSum.description =
       '给定一个包含非负整数的 m x n 网格 grid ，请找出一条从左上角到右下角的路径，使得路径上的数字总和为最小。说明：每次只能向下或者向右移动一步。';
@@ -2279,7 +2279,7 @@ public:
 
     // 买卖股票的最佳时机
     const maxProfit = new ProblemModel();
-    maxProfit.id = 149;
+    maxProfit.id = 99;
     maxProfit.title = '买卖股票的最佳时机';
     maxProfit.description =
       '给定一个数组 prices ，它的第 i 个元素 prices[i] 表示一支给定股票第 i 天的价格。你只能选择某一天买入这只股票，并选择在未来的某一天卖出该股票。设计一个算法来计算你所能获取的最大利润。';
@@ -2298,7 +2298,7 @@ public:
 
     // 买卖股票的最佳时机II
     const maxProfitII = new ProblemModel();
-    maxProfitII.id = 150;
+    maxProfitII.id = 100;
     maxProfitII.title = '买卖股票的最佳时机II';
     maxProfitII.description =
       '给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。在每一天，你可以决定是否购买和/或出售股票。你在任何时候最多只能持有一股股票。你也可以先购买，然后在同一天出售。';
@@ -2317,7 +2317,7 @@ public:
 
     // 最长回文子序列
     const longestPalindromeSubseq = new ProblemModel();
-    longestPalindromeSubseq.id = 151;
+    longestPalindromeSubseq.id = 101;
     longestPalindromeSubseq.title = '最长回文子序列';
     longestPalindromeSubseq.description = '给你一个字符串 s ，找出其中最长的回文子序列，并返回该序列的长度。';
     longestPalindromeSubseq.difficulty = ProblemDifficulty.MEDIUM;
@@ -2335,7 +2335,7 @@ public:
 
     // 分割等和子集
     const canPartition = new ProblemModel();
-    canPartition.id = 152;
+    canPartition.id = 102;
     canPartition.title = '分割等和子集';
     canPartition.description =
       '给你一个只包含正整数的非空数组 nums 。请你判断是否可以将这个数组分割成两个子集，使得两个子集的元素和相等。';
@@ -2354,7 +2354,7 @@ public:
 
     // 目标和
     const findTargetSumWays = new ProblemModel();
-    findTargetSumWays.id = 153;
+    findTargetSumWays.id = 103;
     findTargetSumWays.title = '目标和';
     findTargetSumWays.description =
       '给你一个整数数组 nums 和一个整数 target 。向数组中的每个整数前添加 + 或 - ，然后串联起所有整数，可以构造一个表达式。返回可以通过上述方法构造的、运算结果等于 target 的不同表达式的数目。';
@@ -2373,7 +2373,7 @@ public:
 
     // 完全平方数
     const numSquares = new ProblemModel();
-    numSquares.id = 154;
+    numSquares.id = 104;
     numSquares.title = '完全平方数';
     numSquares.description =
       '给你一个整数 n ，返回和为 n 的完全平方数的最少数量。完全平方数是一个整数，其值等于另一个整数的平方；换句话说，其值等于一个整数自乘的积。';
@@ -2392,7 +2392,7 @@ public:
 
     // 单词拆分
     const wordBreak = new ProblemModel();
-    wordBreak.id = 155;
+    wordBreak.id = 105;
     wordBreak.title = '单词拆分';
     wordBreak.description =
       '给你一个字符串 s 和一个字符串列表 wordDict 作为字典。请你判断是否可以利用字典中出现的单词拼接出 s 。注意：不要求字典中出现的单词全部都使用，并且字典中的单词可以重复使用。';
@@ -2411,7 +2411,7 @@ public:
 
     // 乘积最大子数组
     const maxProduct = new ProblemModel();
-    maxProduct.id = 156;
+    maxProduct.id = 106;
     maxProduct.title = '乘积最大子数组';
     maxProduct.description =
       '给你一个整数数组 nums ，请你找出数组中乘积最大的非空连续子数组（该子数组中至少包含一个数字），并返回该子数组所对应的乘积。';
@@ -2430,7 +2430,7 @@ public:
 
     // 解码方法
     const numDecodings = new ProblemModel();
-    numDecodings.id = 157;
+    numDecodings.id = 107;
     numDecodings.title = '解码方法';
     numDecodings.description =
       '一条包含字母 A-Z 的消息通过以下映射进行了编码：A->1, B->2, ..., Z->26。要解码已编码的消息，所有数字必须基于上述映射的方法，反向映射回字母（可能有多种方法）。给你一个只含数字的非空字符串 s ，请计算并返回解码方法的总数。';
@@ -2449,7 +2449,7 @@ public:
 
     // 跳跃游戏
     const canJump = new ProblemModel();
-    canJump.id = 158;
+    canJump.id = 108;
     canJump.title = '跳跃游戏';
     canJump.description =
       '给定一个非负整数数组 nums ，你最初位于数组的第一个下标。数组中的每个元素代表你在该位置可以跳跃的最大长度。判断你是否能够到达最后一个下标。';
@@ -2468,7 +2468,7 @@ public:
 
     // 跳跃游戏II
     const jump = new ProblemModel();
-    jump.id = 159;
+    jump.id = 109;
     jump.title = '跳跃游戏II';
     jump.description =
       '给定一个长度为 n 的 0 索引整数数组 nums。初始位置为 nums[0]。每个元素 nums[i] 表示从索引 i 向前跳转的最大长度。换句话说，如果你在 nums[i] 处，你可以跳转到任意 nums[i + j] 处。返回到达 nums[n - 1] 的最小跳跃次数。';
@@ -2496,7 +2496,7 @@ public:
 
     // 两数之和 II - 输入有序数组
     const twoSumII = new ProblemModel();
-    twoSumII.id = 161;
+    twoSumII.id = 110;
     twoSumII.title = '两数之和 II - 输入有序数组';
     twoSumII.description =
       '给你一个下标从1开始的整数数组numbers，该数组已按非递减顺序排列，请你从数组中找出满足相加之和等于目标数target的两个数。';
@@ -2515,7 +2515,7 @@ public:
 
     // 三数之和
     const threeSum = new ProblemModel();
-    threeSum.id = 162;
+    threeSum.id = 111;
     threeSum.title = '三数之和';
     threeSum.description =
       '给你一个整数数组 nums ，判断是否存在三元组 [nums[i], nums[j], nums[k]] 满足 i != j、i != k 且 j != k ，同时还满足 nums[i] + nums[j] + nums[k] == 0 。请你返回所有和为 0 且不重复的三元组。';
@@ -2534,7 +2534,7 @@ public:
 
     // 盛最多水的容器
     const maxArea = new ProblemModel();
-    maxArea.id = 163;
+    maxArea.id = 112;
     maxArea.title = '盛最多水的容器';
     maxArea.description =
       '给定一个长度为 n 的整数数组 height 。有 n 条垂线，第 i 条线的两个端点是 (i, 0) 和 (i, height[i]) 。找出其中的两条线，使得它们与 x 轴共同构成的容器可以容纳最多的水。';
@@ -2553,7 +2553,7 @@ public:
 
     // 移除元素
     const removeElement = new ProblemModel();
-    removeElement.id = 164;
+    removeElement.id = 113;
     removeElement.title = '移除元素';
     removeElement.description =
       '给你一个数组 nums 和一个值 val，你需要原地移除所有数值等于 val 的元素，并返回移除后数组的新长度。不要使用额外的数组空间，你必须仅使用 O(1) 额外空间并原地修改输入数组。';
@@ -2572,7 +2572,7 @@ public:
 
     // 删除有序数组中的重复项
     const removeDuplicates = new ProblemModel();
-    removeDuplicates.id = 165;
+    removeDuplicates.id = 114;
     removeDuplicates.title = '删除有序数组中的重复项';
     removeDuplicates.description =
       '给你一个升序排列的数组 nums ，请你原地删除重复出现的元素，使每个元素只出现一次，返回删除后数组的新长度。元素的相对顺序应该保持一致。';
@@ -2591,7 +2591,7 @@ public:
 
     // 反转字符串
     const reverseString = new ProblemModel();
-    reverseString.id = 166;
+    reverseString.id = 115;
     reverseString.title = '反转字符串';
     reverseString.description =
       '编写一个函数，其作用是将输入的字符串反转过来。输入字符串以字符数组 s 的形式给出。不要给另外的数组分配额外的空间，你必须原地修改输入数组、使用 O(1) 的额外空间解决这一问题。';
@@ -2610,7 +2610,7 @@ public:
 
     // 验证回文串
     const isPalindrome = new ProblemModel();
-    isPalindrome.id = 167;
+    isPalindrome.id = 116;
     isPalindrome.title = '验证回文串';
     isPalindrome.description =
       '如果在将所有大写字符转换为小写字符、并移除所有非字母数字字符之后，短语正着读和反着读都一样。则可以认为该短语是一个回文串。给你一个字符串 s，如果它是回文串，返回 true ；否则，返回 false 。';
@@ -2629,7 +2629,7 @@ public:
 
     // 长度最小的子数组
     const minSubArrayLen = new ProblemModel();
-    minSubArrayLen.id = 168;
+    minSubArrayLen.id = 117;
     minSubArrayLen.title = '长度最小的子数组';
     minSubArrayLen.description =
       '给定一个含有 n 个正整数的数组和一个正整数 target 。找出该数组中满足其和 ≥ target 的长度最小的连续子数组，并返回其长度。如果不存在符合条件的子数组，返回 0 。';
@@ -2648,7 +2648,7 @@ public:
 
     // 四数之和
     const fourSum = new ProblemModel();
-    fourSum.id = 169;
+    fourSum.id = 118;
     fourSum.title = '四数之和';
     fourSum.description =
       '给你一个由 n 个整数组成的数组 nums ，和一个目标值 target 。请你找出并返回满足下述全部条件的、不重复的四元组。';
@@ -2667,7 +2667,7 @@ public:
 
     // 最接近的三数之和
     const threeSumClosest = new ProblemModel();
-    threeSumClosest.id = 170;
+    threeSumClosest.id = 119;
     threeSumClosest.title = '最接近的三数之和';
     threeSumClosest.description =
       '给你一个长度为 n 的整数数组 nums 和 一个目标值 target。请你从 nums 中选出三个整数，使它们的和与 target 最接近。返回这三个数的和。';
@@ -2686,7 +2686,7 @@ public:
 
     // 颜色分类
     const sortColors = new ProblemModel();
-    sortColors.id = 171;
+    sortColors.id = 120;
     sortColors.title = '颜色分类';
     sortColors.description =
       '给定一个包含红色、白色和蓝色、共 n 个元素的数组 nums ，原地对它们进行排序，使得相同颜色的元素相邻，并按照红色、白色、蓝色顺序排列。我们使用整数 0、1 和 2 分别表示红色、白色和蓝色。';
@@ -2705,7 +2705,7 @@ public:
 
     // 合并两个有序数组
     const merge = new ProblemModel();
-    merge.id = 172;
+    merge.id = 121;
     merge.title = '合并两个有序数组';
     merge.description =
       '给你两个按非递减顺序排列的整数数组 nums1 和 nums2，另有两个整数 m 和 n ，分别表示 nums1 和 nums2 中元素的数量。请你合并 nums2 到 nums1 中，使合并后的数组同样按非递减顺序排列。';
@@ -2724,7 +2724,7 @@ public:
 
     // 环形链表II
     const detectCycle = new ProblemModel();
-    detectCycle.id = 173;
+    detectCycle.id = 122;
     detectCycle.title = '环形链表II';
     detectCycle.description = '给定一个链表的头节点 head ，返回链表开始入环的第一个节点。如果链表无环，则返回 null。';
     detectCycle.difficulty = ProblemDifficulty.MEDIUM;
@@ -2742,7 +2742,7 @@ public:
 
     // 删除有序数组中的重复项II
     const removeDuplicatesII = new ProblemModel();
-    removeDuplicatesII.id = 174;
+    removeDuplicatesII.id = 123;
     removeDuplicatesII.title = '删除有序数组中的重复项II';
     removeDuplicatesII.description =
       '给你一个有序数组 nums ，请你原地删除重复出现的元素，使得出现次数超过两次的元素只出现两次，返回删除后数组的新长度。';
@@ -2761,7 +2761,7 @@ public:
 
     // 字符串的排列
     const checkInclusion = new ProblemModel();
-    checkInclusion.id = 175;
+    checkInclusion.id = 124;
     checkInclusion.title = '字符串的排列';
     checkInclusion.description =
       '给你两个字符串 s1 和 s2 ，写一个函数来判断 s2 是否包含 s1 的排列。如果是，返回 true ；否则，返回 false 。';
@@ -2780,7 +2780,7 @@ public:
 
     // 找到字符串中所有字母异位词
     const findAnagrams = new ProblemModel();
-    findAnagrams.id = 176;
+    findAnagrams.id = 125;
     findAnagrams.title = '找到字符串中所有字母异位词';
     findAnagrams.description =
       '给定两个字符串 s 和 p，找到 s 中所有 p 的异位词的子串，返回这些子串的起始索引。不考虑答案输出的顺序。';
@@ -2799,7 +2799,7 @@ public:
 
     // 最小覆盖子串
     const minWindow = new ProblemModel();
-    minWindow.id = 177;
+    minWindow.id = 126;
     minWindow.title = '最小覆盖子串';
     minWindow.description =
       '给你一个字符串 s 、一个字符串 t 。返回 s 中涵盖 t 所有字符的最小子串。如果 s 中不存在涵盖 t 所有字符的子串，则返回空字符串 "" 。';
@@ -2818,7 +2818,7 @@ public:
 
     // 无重复字符的最长子串
     const lengthOfLongestSubstring = new ProblemModel();
-    lengthOfLongestSubstring.id = 178;
+    lengthOfLongestSubstring.id = 127;
     lengthOfLongestSubstring.title = '无重复字符的最长子串';
     lengthOfLongestSubstring.description = '给定一个字符串 s ，请你找出其中不含有重复字符的最长子串的长度。';
     lengthOfLongestSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -2836,7 +2836,7 @@ public:
 
     // 接雨水
     const trap = new ProblemModel();
-    trap.id = 179;
+    trap.id = 128;
     trap.title = '接雨水';
     trap.description = '给定 n 个非负整数表示每个宽度为 1 的柱子的高度图，计算按此排列的柱子，下雨之后能够接多少雨水。';
     trap.difficulty = ProblemDifficulty.HARD;
@@ -2854,7 +2854,7 @@ public:
 
     // 回文子串
     const countSubstrings = new ProblemModel();
-    countSubstrings.id = 180;
+    countSubstrings.id = 129;
     countSubstrings.title = '回文子串';
     countSubstrings.description = '给你一个字符串 s ，请你统计并返回这个字符串中回文子串的数目。';
     countSubstrings.difficulty = ProblemDifficulty.MEDIUM;
@@ -2881,7 +2881,7 @@ public:
 
     // 二分查找
     const binarySearch = new ProblemModel();
-    binarySearch.id = 121;
+    binarySearch.id = 130;
     binarySearch.title = '二分查找';
     binarySearch.description =
       '给定一个n个元素有序的（升序）整型数组nums和一个目标值target，写一个函数搜索nums中的target，如果目标值存在返回下标，否则返回-1。';
@@ -2900,7 +2900,7 @@ public:
 
     // 搜索插入位置
     const searchInsert = new ProblemModel();
-    searchInsert.id = 181;
+    searchInsert.id = 131;
     searchInsert.title = '搜索插入位置';
     searchInsert.description =
       '给定一个排序数组和一个目标值，在数组中找到目标值，并返回其索引。如果目标值不存在于数组中，返回它将会被按顺序插入的位置。';
@@ -2919,7 +2919,7 @@ public:
 
     // 在排序数组中查找元素的第一个和最后一个位置
     const searchRange = new ProblemModel();
-    searchRange.id = 182;
+    searchRange.id = 132;
     searchRange.title = '在排序数组中查找元素的第一个和最后一个位置';
     searchRange.description =
       '给定一个按照升序排列的整数数组nums，和一个目标值target。找出给定目标值在数组中的开始位置和结束位置。如果数组中不存在目标值target，返回[-1, -1]。';
@@ -2938,7 +2938,7 @@ public:
 
     // 搜索旋转排序数组
     const searchRotated = new ProblemModel();
-    searchRotated.id = 183;
+    searchRotated.id = 133;
     searchRotated.title = '搜索旋转排序数组';
     searchRotated.description =
       '整数数组nums按升序排列，数组中的值互不相同。在传递给函数之前，nums在预先未知的某个下标k上进行了旋转。给你旋转后的数组nums和一个整数target，如果nums中存在这个目标值target，则返回它的下标，否则返回-1。';
@@ -2957,7 +2957,7 @@ public:
 
     // 寻找旋转排序数组中的最小值
     const findMin = new ProblemModel();
-    findMin.id = 184;
+    findMin.id = 134;
     findMin.title = '寻找旋转排序数组中的最小值';
     findMin.description =
       '已知一个长度为n的数组，预先按照升序排列，经由1到n次旋转后，得到输入数组。给你一个元素值互不相同的数组nums，它原来是一个升序排列的数组，并按上述情形进行了多次旋转。请你找出并返回数组中的最小元素。';
@@ -2976,7 +2976,7 @@ public:
 
     // 寻找峰值
     const findPeakElement = new ProblemModel();
-    findPeakElement.id = 185;
+    findPeakElement.id = 135;
     findPeakElement.title = '寻找峰值';
     findPeakElement.description =
       '峰值元素是指其值严格大于左右相邻值的元素。给你一个整数数组nums，找到峰值元素并返回其索引。数组可能包含多个峰值，在这种情况下，返回任何一个峰值所在位置即可。';
@@ -2995,7 +2995,7 @@ public:
 
     // 搜索二维矩阵
     const searchMatrix = new ProblemModel();
-    searchMatrix.id = 186;
+    searchMatrix.id = 136;
     searchMatrix.title = '搜索二维矩阵';
     searchMatrix.description =
       '编写一个高效的算法来判断m x n矩阵中，是否存在一个目标值。该矩阵具有如下特性：每行中的整数从左到右按升序排列。每行的第一个整数大于前一行的最后一个整数。';
@@ -3014,7 +3014,7 @@ public:
 
     // 搜索二维矩阵II
     const searchMatrixII = new ProblemModel();
-    searchMatrixII.id = 187;
+    searchMatrixII.id = 137;
     searchMatrixII.title = '搜索二维矩阵II';
     searchMatrixII.description =
       '编写一个高效的算法来搜索m x n矩阵matrix中的一个目标值target。该矩阵具有以下特性：每行的元素从左到右升序排列。每列的元素从上到下升序排列。';
@@ -3033,7 +3033,7 @@ public:
 
     // 寻找两个正序数组的中位数
     const findMedian = new ProblemModel();
-    findMedian.id = 188;
+    findMedian.id = 138;
     findMedian.title = '寻找两个正序数组的中位数';
     findMedian.description =
       '给定两个大小分别为m和n的正序（从小到大）数组nums1和nums2。请你找出并返回这两个正序数组的中位数。算法的时间复杂度应该为O(log (m+n))。';
@@ -3052,7 +3052,7 @@ public:
 
     // 第一个错误的版本
     const firstBadVersion = new ProblemModel();
-    firstBadVersion.id = 189;
+    firstBadVersion.id = 139;
     firstBadVersion.title = '第一个错误的版本';
     firstBadVersion.description =
       '你是产品经理，目前正在带领一个团队开发新的产品。不幸的是，你的产品的最新版本没有通过质量检测。由于每个版本都是基于之前的版本开发的，所以错误的版本之后的所有版本都是错误的。假设你有n个版本[1, 2, ..., n]，你想找出导致之后所有版本出错的第一个错误的版本。';
@@ -3071,7 +3071,7 @@ public:
 
     // 猜数字大小
     const guessNumber = new ProblemModel();
-    guessNumber.id = 190;
+    guessNumber.id = 140;
     guessNumber.title = '猜数字大小';
     guessNumber.description =
       '猜数字游戏的规则如下：每轮游戏，我都会从1到n随机选择一个数字。请你猜选出的数字。如果你猜错了，我会告诉你，你猜测的数字比我选出的数字是大了还是小了。你可以通过调用一个预先定义好的接口int guess(int num)来获取猜测结果。';
@@ -3090,7 +3090,7 @@ public:
 
     // 完全平方数
     const isPerfectSquare = new ProblemModel();
-    isPerfectSquare.id = 191;
+    isPerfectSquare.id = 141;
     isPerfectSquare.title = '有效的完全平方数';
     isPerfectSquare.description =
       '给定一个正整数num，编写一个函数，如果num是一个完全平方数，则返回true，否则返回false。进阶：不要使用任何内置的库函数，如sqrt。';
@@ -3109,7 +3109,7 @@ public:
 
     // 两数之和II - 输入有序数组
     const twoSumSorted = new ProblemModel();
-    twoSumSorted.id = 192;
+    twoSumSorted.id = 142;
     twoSumSorted.title = '两数之和II - 输入有序数组';
     twoSumSorted.description =
       '给你一个下标从1开始的整数数组numbers，该数组已按非递减顺序排列，请你从数组中找出满足相加之和等于目标数target的两个数。如果设这两个数分别是numbers[index1]和numbers[index2]，则1 <= index1 < index2 <= numbers.length。';
@@ -3128,7 +3128,7 @@ public:
 
     // 寻找比目标字母大的最小字母
     const nextGreatestLetter = new ProblemModel();
-    nextGreatestLetter.id = 193;
+    nextGreatestLetter.id = 143;
     nextGreatestLetter.title = '寻找比目标字母大的最小字母';
     nextGreatestLetter.description =
       '给你一个排序后的字符列表letters，列表中只包含小写英文字母。另给出一个目标字母target，请你寻找在这一有序列表里比目标字母大的最小字母。在比较时，字母是依照ASCII码顺序比较的。比如，目标字母target = "z"时，应该返回"a"。';
@@ -3147,7 +3147,7 @@ public:
 
     // 山脉数组的峰顶索引
     const peakIndexInMountainArray = new ProblemModel();
-    peakIndexInMountainArray.id = 194;
+    peakIndexInMountainArray.id = 144;
     peakIndexInMountainArray.title = '山脉数组的峰顶索引';
     peakIndexInMountainArray.description =
       '符合下列属性的数组arr称为山脉数组：arr.length >= 3，存在i（0 < i < arr.length - 1）使得：arr[0] < arr[1] < ... arr[i-1] < arr[i]，arr[i] > arr[i+1] > ... > arr[arr.length - 1]。给你由整数组成的山脉数组arr，返回任何满足arr[0] < arr[1] < ... arr[i-1] < arr[i] > arr[i+1] > ... > arr[arr.length - 1]的下标i。';
@@ -3166,7 +3166,7 @@ public:
 
     // 分割数组的最大值
     const splitArray = new ProblemModel();
-    splitArray.id = 195;
+    splitArray.id = 145;
     splitArray.title = '分割数组的最大值';
     splitArray.description =
       '给定一个非负整数数组nums和一个整数m，你需要将这个数组分成m个非空的连续子数组。设计一个算法使得这m个子数组各自和的最大值最小。';
@@ -3185,7 +3185,7 @@ public:
 
     // 在D天内送达包裹的能力
     const shipWithinDays = new ProblemModel();
-    shipWithinDays.id = 196;
+    shipWithinDays.id = 146;
     shipWithinDays.title = '在D天内送达包裹的能力';
     shipWithinDays.description =
       '传送带上的包裹必须在D天内从一个港口运送到另一个港口。传送带上的第i个包裹的重量为weights[i]。每一天，我们都会按给出重量的顺序往传送带上装载包裹。我们装载的重量不会超过船的最大运载能力。返回能在D天内将传送带上的所有包裹送达的船的最低运载能力。';
@@ -3204,7 +3204,7 @@ public:
 
     // 爱吃香蕉的珂珂
     const minEatingSpeed = new ProblemModel();
-    minEatingSpeed.id = 197;
+    minEatingSpeed.id = 147;
     minEatingSpeed.title = '爱吃香蕉的珂珂';
     minEatingSpeed.description =
       '珂珂喜欢吃香蕉。这里有N堆香蕉，第i堆中有piles[i]根香蕉。警卫已经离开了，将在H小时后回来。珂珂可以决定她吃香蕉的速度K（单位：根/小时）。每个小时，她将会选择一堆香蕉，从中吃掉K根。如果这堆香蕉少于K根，她将吃掉这堆的所有香蕉，然后这一小时内不会再吃更多的香蕉。珂珂喜欢慢慢吃，但仍然想在警卫回来前吃掉所有的香蕉。返回她可以在H小时内吃掉所有香蕉的最小速度K。';
@@ -3223,7 +3223,7 @@ public:
 
     // 制作m束花所需的最少天数
     const minDaysBloom = new ProblemModel();
-    minDaysBloom.id = 198;
+    minDaysBloom.id = 148;
     minDaysBloom.title = '制作m束花所需的最少天数';
     minDaysBloom.description =
       '给你一个整数数组bloomDay，以及两个整数m和k。现需要制作m束花。制作花束时，需要使用花园中相邻的k朵花。花园中有n朵花，第i朵花会在bloomDay[i]时盛开，当花盛开后，就可以用于制作花束。请你返回从花园中摘k朵相邻的花来制作m束花所需要的最少天数。如果不能制作出m束花则返回-1。';
@@ -3251,7 +3251,7 @@ public:
 
     // 有效的括号
     const validParentheses = new ProblemModel();
-    validParentheses.id = 161;
+    validParentheses.id = 149;
     validParentheses.title = '有效的括号';
     validParentheses.description =
       '给定一个只包括"("，")"，"{"，"}"，"["，"]"的字符串s，判断字符串是否有效。有效字符串需满足：左括号必须用相同类型的右括号闭合，左括号必须以正确的顺序闭合。';
@@ -3270,7 +3270,7 @@ public:
 
     // 最小栈
     const minStack = new ProblemModel();
-    minStack.id = 199;
+    minStack.id = 150;
     minStack.title = '最小栈';
     minStack.description =
       '设计一个支持push，pop，top操作，并能在常数时间内检索到最小元素的栈。实现MinStack类：MinStack()初始化堆栈对象。void push(int val)将元素val推入堆栈。void pop()删除堆栈顶部的元素。int top()获取堆栈顶部的元素。int getMin()获取堆栈中的最小元素。';
@@ -3289,7 +3289,7 @@ public:
 
     // 逆波兰表达式求值
     const evalRPN = new ProblemModel();
-    evalRPN.id = 200;
+    evalRPN.id = 151;
     evalRPN.title = '逆波兰表达式求值';
     evalRPN.description =
       '根据逆波兰表示法，求表达式的值。有效的算符包括+、-、*、/。每个运算对象可以是整数，也可以是另一个逆波兰表达式。注意两个整数之间的除法只保留整数部分。可以保证给定的逆波兰表达式总是有效的。换句话说，表达式总会得出有效数值且不存在除数为0的情况。';
@@ -3308,7 +3308,7 @@ public:
 
     // 每日温度
     const dailyTemperatures = new ProblemModel();
-    dailyTemperatures.id = 201;
+    dailyTemperatures.id = 152;
     dailyTemperatures.title = '每日温度';
     dailyTemperatures.description =
       '给定一个整数数组temperatures，表示每天的温度，返回一个数组answer，其中answer[i]是指在第i天之后，才会有更高的温度。如果气温在这之后都不会升高，请在该位置用0来代替。';
@@ -3327,7 +3327,7 @@ public:
 
     // 下一个更大元素I
     const nextGreaterElement = new ProblemModel();
-    nextGreaterElement.id = 202;
+    nextGreaterElement.id = 153;
     nextGreaterElement.title = '下一个更大元素I';
     nextGreaterElement.description =
       'nums1中数字x的下一个更大元素是指x在nums2中对应位置右边的第一个比x大的元素。给你两个没有重复元素的数组nums1和nums2，下标从0开始计数，其中nums1是nums2的子集。对于每个0 <= i < nums1.length，找出满足nums1[i] == nums2[j]的下标j，并且确定nums2[j]的下一个更大元素。如果不存在下一个更大元素，那么本次查询的答案是-1。';
@@ -3346,7 +3346,7 @@ public:
 
     // 下一个更大元素II
     const nextGreaterElementII = new ProblemModel();
-    nextGreaterElementII.id = 203;
+    nextGreaterElementII.id = 154;
     nextGreaterElementII.title = '下一个更大元素II';
     nextGreaterElementII.description =
       '给定一个循环数组nums（nums[nums.length - 1]的下一个元素是nums[0]），返回nums中每个元素的下一个更大元素。数字x的下一个更大元素是按数组遍历顺序，这个数字之后的第一个比它更大的数，这意味着你应该循环地搜索它的下一个更大的数。如果不存在，则输出-1。';
@@ -3365,7 +3365,7 @@ public:
 
     // 柱状图中最大的矩形
     const largestRectangle = new ProblemModel();
-    largestRectangle.id = 204;
+    largestRectangle.id = 155;
     largestRectangle.title = '柱状图中最大的矩形';
     largestRectangle.description =
       '给定n个非负整数，用来表示柱状图中各个柱子的高度。每个柱子彼此相邻，且宽度为1。求在该柱状图中，能够勾勒出来的矩形的最大面积。';
@@ -3384,7 +3384,7 @@ public:
 
     // 最大矩形
     const maximalRectangle = new ProblemModel();
-    maximalRectangle.id = 205;
+    maximalRectangle.id = 156;
     maximalRectangle.title = '最大矩形';
     maximalRectangle.description =
       '给定一个仅包含0和1、大小为rows x cols的二维二进制矩阵，找出只包含1的最大矩形，并返回其面积。';
@@ -3403,7 +3403,7 @@ public:
 
     // 去除重复字母
     const removeDuplicateLetters = new ProblemModel();
-    removeDuplicateLetters.id = 206;
+    removeDuplicateLetters.id = 157;
     removeDuplicateLetters.title = '去除重复字母';
     removeDuplicateLetters.description =
       '给你一个字符串s，请你去除字符串中重复的字母，使得每个字母只出现一次。需保证返回结果的字典序最小（要求不能打乱其他字符的相对位置）。';
@@ -3422,7 +3422,7 @@ public:
 
     // 单调递增的数字
     const monotoneIncreasingDigits = new ProblemModel();
-    monotoneIncreasingDigits.id = 207;
+    monotoneIncreasingDigits.id = 158;
     monotoneIncreasingDigits.title = '单调递增的数字';
     monotoneIncreasingDigits.description =
       '当且仅当每个相邻位数上的数字x和y满足x <= y时，我们称这个整数是单调递增的。给定一个整数n，返回小于或等于n的最大数字，且数字呈单调递增。';
@@ -3441,7 +3441,7 @@ public:
 
     // 验证栈序列
     const validateStackSequences = new ProblemModel();
-    validateStackSequences.id = 208;
+    validateStackSequences.id = 159;
     validateStackSequences.title = '验证栈序列';
     validateStackSequences.description =
       '给定pushed和popped两个序列，每个序列中的值都不重复，只有当它们可能是在最初空的栈上进行的推入push和弹出pop操作序列的结果时，才返回true；否则，返回false。';
@@ -3460,7 +3460,7 @@ public:
 
     // 基本计算器
     const basicCalculator = new ProblemModel();
-    basicCalculator.id = 209;
+    basicCalculator.id = 160;
     basicCalculator.title = '基本计算器';
     basicCalculator.description =
       '给你一个字符串表达式s，请你实现一个基本计算器来计算并返回它的值。注意:不允许使用任何将字符串作为数学表达式计算的内置函数，比如eval()。';
@@ -3479,7 +3479,7 @@ public:
 
     // 基本计算器II
     const basicCalculatorII = new ProblemModel();
-    basicCalculatorII.id = 210;
+    basicCalculatorII.id = 161;
     basicCalculatorII.title = '基本计算器II';
     basicCalculatorII.description =
       '给你一个字符串表达式s，请你实现一个基本计算器来计算并返回它的值。整数除法仅保留整数部分。你可以假设给定的表达式总是有效的。所有中间结果将在[-2^31, 2^31 - 1]的范围内。';
@@ -3498,7 +3498,7 @@ public:
 
     // 字符串解码
     const decodeString = new ProblemModel();
-    decodeString.id = 211;
+    decodeString.id = 162;
     decodeString.title = '字符串解码';
     decodeString.description =
       '给定一个经过编码的字符串，返回它解码后的字符串。编码规则为: k[encoded_string]，表示其中方括号内部的encoded_string正好重复k次。注意k保证为正整数。';
@@ -3517,7 +3517,7 @@ public:
 
     // 移掉K位数字
     const removeKdigits = new ProblemModel();
-    removeKdigits.id = 212;
+    removeKdigits.id = 163;
     removeKdigits.title = '移掉K位数字';
     removeKdigits.description =
       '给你一个以字符串表示的非负整数num和一个整数k，移除这个数中的k位数字，使得剩下的数字最小。请你返回这个最小的数字。';
@@ -3536,7 +3536,7 @@ public:
 
     // 接雨水
     const trapRainWater = new ProblemModel();
-    trapRainWater.id = 213;
+    trapRainWater.id = 164;
     trapRainWater.title = '接雨水';
     trapRainWater.description =
       '给定n个非负整数表示每个宽度为1的柱子的高度图，计算按此排列的柱子，下雨之后能够接多少雨水。';
@@ -3555,7 +3555,7 @@ public:
 
     // 滑动窗口最大值
     const maxSlidingWindow = new ProblemModel();
-    maxSlidingWindow.id = 214;
+    maxSlidingWindow.id = 165;
     maxSlidingWindow.title = '滑动窗口最大值';
     maxSlidingWindow.description =
       '给你一个整数数组nums，有一个大小为k的滑动窗口从数组的最左侧移动到数组的最右侧。你只可以看到在滑动窗口内的k个数字。滑动窗口每次只向右移动一位。返回滑动窗口中的最大值。';
@@ -3574,7 +3574,7 @@ public:
 
     // 最短无序连续子数组
     const findUnsortedSubarray = new ProblemModel();
-    findUnsortedSubarray.id = 215;
+    findUnsortedSubarray.id = 166;
     findUnsortedSubarray.title = '最短无序连续子数组';
     findUnsortedSubarray.description =
       '给你一个整数数组nums，你需要找出一个连续子数组，如果对这个子数组进行升序排序，那么整个数组都会变为升序排序。请你找出符合题意的最短子数组，并输出它的长度。';
@@ -3593,7 +3593,7 @@ public:
 
     // 132模式
     const find132pattern = new ProblemModel();
-    find132pattern.id = 216;
+    find132pattern.id = 167;
     find132pattern.title = '132模式';
     find132pattern.description =
       '给你一个整数数组nums，数组中共有n个整数。132模式的子序列由三个整数nums[i]、nums[j]和nums[k]组成，并同时满足：i < j < k和nums[i] < nums[k] < nums[j]。如果nums中存在132模式的子序列，返回true；否则，返回false。';
@@ -3612,7 +3612,7 @@ public:
 
     // 子数组的最小值之和
     const sumSubarrayMins = new ProblemModel();
-    sumSubarrayMins.id = 217;
+    sumSubarrayMins.id = 168;
     sumSubarrayMins.title = '子数组的最小值之和';
     sumSubarrayMins.description =
       '给定一个整数数组arr，找到min(b)的总和，其中b的范围为arr的每个（连续）子数组。由于答案可能很大，因此返回答案模10^9 + 7。';
@@ -3631,7 +3631,7 @@ public:
 
     // 最大宽度坡
     const maxWidthRamp = new ProblemModel();
-    maxWidthRamp.id = 218;
+    maxWidthRamp.id = 169;
     maxWidthRamp.title = '最大宽度坡';
     maxWidthRamp.description =
       '给定一个整数数组A，坡是元组(i, j)，其中i < j且A[i] <= A[j]。这样的坡的宽度为j - i。找出A中的坡的最大宽度，如果不存在，返回0。';
@@ -3659,7 +3659,7 @@ public:
 
     // 回文数
     const palindromeNumber = new ProblemModel();
-    palindromeNumber.id = 301;
+    palindromeNumber.id = 170;
     palindromeNumber.title = '回文数';
     palindromeNumber.description =
       '给你一个整数 x ，如果 x 是一个回文整数，返回 true ；否则，返回 false 。回文数是指正序（从左向右）和倒序（从右向左）读都是一样的整数。';
@@ -3678,7 +3678,7 @@ public:
 
     // 整数反转
     const reverseInteger = new ProblemModel();
-    reverseInteger.id = 302;
+    reverseInteger.id = 171;
     reverseInteger.title = '整数反转';
     reverseInteger.description =
       '给你一个 32 位的有符号整数 x ，返回将 x 中的数字部分反转后的结果。如果反转后整数超过 32 位的有符号整数的范围 [−2³¹,  2³¹ − 1] ，就返回 0。';
@@ -3697,7 +3697,7 @@ public:
 
     // 罗马数字转整数
     const romanToInt = new ProblemModel();
-    romanToInt.id = 303;
+    romanToInt.id = 172;
     romanToInt.title = '罗马数字转整数';
     romanToInt.description = '罗马数字包含以下七种字符: I, V, X, L, C, D 和 M。给定一个罗马数字，将其转换成整数。';
     romanToInt.difficulty = ProblemDifficulty.EASY;
@@ -3715,7 +3715,7 @@ public:
 
     // 整数转罗马数字
     const intToRoman = new ProblemModel();
-    intToRoman.id = 304;
+    intToRoman.id = 173;
     intToRoman.title = '整数转罗马数字';
     intToRoman.description = '罗马数字包含以下七种字符： I, V, X, L, C, D 和 M。给你一个整数，将其转为罗马数字。';
     intToRoman.difficulty = ProblemDifficulty.MEDIUM;
@@ -3733,7 +3733,7 @@ public:
 
     // 字符串相乘
     const multiplyStrings = new ProblemModel();
-    multiplyStrings.id = 305;
+    multiplyStrings.id = 174;
     multiplyStrings.title = '字符串相乘';
     multiplyStrings.description =
       '给定两个以字符串形式表示的非负整数 num1 和 num2，返回 num1 和 num2 的乘积，它们的乘积也表示为字符串形式。';
@@ -3752,7 +3752,7 @@ public:
 
     // 快乐数
     const happyNumber = new ProblemModel();
-    happyNumber.id = 306;
+    happyNumber.id = 175;
     happyNumber.title = '快乐数';
     happyNumber.description =
       '编写一个算法来判断一个数 n 是不是快乐数。快乐数定义为：对于一个正整数，每一次将该数替换为它每个位置上的数字的平方和，然后重复这个过程直到这个数变为 1（此时我们称这个数为快乐数），或是无限循环但始终变不到 1。如果可以变为 1，那么这个数就是快乐数。';
@@ -3771,7 +3771,7 @@ public:
 
     // 阶乘后的零
     const trailingZeroes = new ProblemModel();
-    trailingZeroes.id = 307;
+    trailingZeroes.id = 176;
     trailingZeroes.title = '阶乘后的零';
     trailingZeroes.description = '给定一个整数 n ，返回 n! 结果中尾随零的数量。';
     trailingZeroes.difficulty = ProblemDifficulty.EASY;
@@ -3789,7 +3789,7 @@ public:
 
     // 计算右移
     const rightShift = new ProblemModel();
-    rightShift.id = 308;
+    rightShift.id = 177;
     rightShift.title = '计算右移';
     rightShift.description = '给你两个整数 a 和 b ，不使用运算符 + 和 - ，计算并返回两整数之和。';
     rightShift.difficulty = ProblemDifficulty.EASY;
@@ -3807,7 +3807,7 @@ public:
 
     // 丑数
     const uglyNumber = new ProblemModel();
-    uglyNumber.id = 309;
+    uglyNumber.id = 178;
     uglyNumber.title = '丑数';
     uglyNumber.description =
       '丑数 就是只包含质因数 2、3 和 5 的正整数。给你一个整数 n ，请你判断 n 是否为 丑数 。如果是，返回 true ；否则，返回 false 。';
@@ -3826,7 +3826,7 @@ public:
 
     // 丑数II
     const uglyNumberII = new ProblemModel();
-    uglyNumberII.id = 310;
+    uglyNumberII.id = 179;
     uglyNumberII.title = '丑数 II';
     uglyNumberII.description = '给你一个整数 n ，请你找出并返回第 n 个 丑数 。丑数 就是只包含质因数 2、3 和 5 的正整数。';
     uglyNumberII.difficulty = ProblemDifficulty.MEDIUM;
@@ -3844,7 +3844,7 @@ public:
 
     // 超级丑数
     const superUglyNumber = new ProblemModel();
-    superUglyNumber.id = 311;
+    superUglyNumber.id = 180;
     superUglyNumber.title = '超级丑数';
     superUglyNumber.description =
       '超级丑数 是一个正整数，并满足其所有质因数都出现在质数数组 primes 中。给你一个整数 n 和一个整数数组 primes ，返回第 n 个 超级丑数 。';
@@ -3863,7 +3863,7 @@ public:
 
     // 各位相加
     const addDigits = new ProblemModel();
-    addDigits.id = 312;
+    addDigits.id = 181;
     addDigits.title = '各位相加';
     addDigits.description = '给定一个非负整数 num，反复将各个位上的数字相加，直到结果为一位数。返回这个结果。';
     addDigits.difficulty = ProblemDifficulty.EASY;
@@ -3881,7 +3881,7 @@ public:
 
     // 完全平方数
     const perfectSquares = new ProblemModel();
-    perfectSquares.id = 313;
+    perfectSquares.id = 182;
     perfectSquares.title = '完全平方数';
     perfectSquares.description =
       '给你一个整数 n ，返回 和为 n 的完全平方数的最少数量 。完全平方数 是一个整数，其值等于另一个整数的平方；换句话说，其值等于一个整数自乘的积。例如，1、4、9 和 16 都是完全平方数，而 3 和 11 不是。';
@@ -3900,7 +3900,7 @@ public:
 
     // 计数质数
     const countPrimes = new ProblemModel();
-    countPrimes.id = 314;
+    countPrimes.id = 183;
     countPrimes.title = '计数质数';
     countPrimes.description = '给定整数 n ，返回所有小于非负整数 n 的质数的数量。';
     countPrimes.difficulty = ProblemDifficulty.EASY;
@@ -3918,7 +3918,7 @@ public:
 
     // 同构字符串
     const isomorphicStrings = new ProblemModel();
-    isomorphicStrings.id = 315;
+    isomorphicStrings.id = 184;
     isomorphicStrings.title = '同构字符串';
     isomorphicStrings.description =
       '给定两个字符串 s 和 t ，判断它们是否是同构的。如果 s 中的字符可以按某种映射关系替换得到 t ，那么这两个字符串是同构的。每个出现的字符都应当映射到另一个字符，同时不改变字符的顺序。不同字符不能映射到同一个字符上，相同字符只能映射到同一个字符上，字符可以映射到自己本身。';
@@ -3937,7 +3937,7 @@ public:
 
     // 存在重复元素
     const containsDuplicate = new ProblemModel();
-    containsDuplicate.id = 316;
+    containsDuplicate.id = 185;
     containsDuplicate.title = '存在重复元素';
     containsDuplicate.description =
       '给你一个整数数组 nums 。如果任一值在数组中出现 至少两次 ，返回 true ；如果数组中每个元素互不相同，返回 false 。';
@@ -3956,7 +3956,7 @@ public:
 
     // 存在重复元素II
     const containsDuplicateII = new ProblemModel();
-    containsDuplicateII.id = 317;
+    containsDuplicateII.id = 186;
     containsDuplicateII.title = '存在重复元素 II';
     containsDuplicateII.description =
       '给你一个整数数组 nums 和一个整数 k ，判断数组中是否存在两个 不同的索引 i 和 j ，满足 nums[i] == nums[j] 且 abs(i - j) <= k 。如果存在，返回 true ；否则，返回 false 。';
@@ -3975,7 +3975,7 @@ public:
 
     // 存在重复元素III
     const containsDuplicateIII = new ProblemModel();
-    containsDuplicateIII.id = 318;
+    containsDuplicateIII.id = 187;
     containsDuplicateIII.title = '存在重复元素 III';
     containsDuplicateIII.description =
       '给你一个整数数组 nums 和两个整数 k 和 t 。判断数组中是否存在 两个不同的索引 i 和 j，使得 abs(nums[i] - nums[j]) <= t ，同时 abs(i - j) <= k 。如果存在则返回 true，不存在返回 false。';
@@ -3994,7 +3994,7 @@ public:
 
     // 缺失数字
     const missingNumber = new ProblemModel();
-    missingNumber.id = 319;
+    missingNumber.id = 188;
     missingNumber.title = '缺失数字';
     missingNumber.description =
       '给定一个包含 [0, n] 中 n 个数的数组 nums ，找出 [0, n] 这个范围内没有出现在数组中的那个数。';
@@ -4015,7 +4015,7 @@ public:
 
     // 两数之和
     const twoSumHash = new ProblemModel();
-    twoSumHash.id = 320;
+    twoSumHash.id = 189;
     twoSumHash.title = '两数之和（哈希表版）';
     twoSumHash.description =
       '给定一个整数数组 nums 和一个整数目标值 target，请你在该数组中找出和为目标值 target 的那两个整数，并返回它们的数组下标。你可以假设每种输入只会对应一个答案。但是，数组中同一个元素在答案里不能重复出现。你可以按任意顺序返回答案。';
@@ -4034,7 +4034,7 @@ public:
 
     // 字母异位词分组
     const groupAnagrams = new ProblemModel();
-    groupAnagrams.id = 321;
+    groupAnagrams.id = 190;
     groupAnagrams.title = '字母异位词分组';
     groupAnagrams.description =
       '给你一个字符串数组，请你将字母异位词组合在一起。可以按任意顺序返回结果列表。字母异位词是通过重新排列不同单词或短语的字母而形成的单词或短语，通常只使用所有原始字母一次。';
@@ -4053,7 +4053,7 @@ public:
 
     // 最长连续序列
     const longestConsecutive = new ProblemModel();
-    longestConsecutive.id = 322;
+    longestConsecutive.id = 191;
     longestConsecutive.title = '最长连续序列';
     longestConsecutive.description =
       '给定一个未排序的整数数组 nums ，找出数字连续的最长序列（不要求序列元素在原数组中连续）的长度。请你设计并实现时间复杂度为 O(n) 的算法解决此问题。';
@@ -4074,7 +4074,7 @@ public:
 
     // 全排列
     const permutations = new ProblemModel();
-    permutations.id = 323;
+    permutations.id = 192;
     permutations.title = '全排列';
     permutations.description = '给定一个不含重复数字的数组 nums ，返回其所有可能的全排列。你可以按任意顺序返回答案。';
     permutations.difficulty = ProblemDifficulty.MEDIUM;
@@ -4092,7 +4092,7 @@ public:
 
     // 子集
     const subsets = new ProblemModel();
-    subsets.id = 324;
+    subsets.id = 193;
     subsets.title = '子集';
     subsets.description =
       '给你一个整数数组 nums ，数组中的元素互不相同。返回该数组所有可能的子集（幂集）。解集不能包含重复的子集。你可以按任意顺序返回解集。';
@@ -4111,7 +4111,7 @@ public:
 
     // N皇后
     const nQueens = new ProblemModel();
-    nQueens.id = 325;
+    nQueens.id = 194;
     nQueens.title = 'N 皇后';
     nQueens.description =
       'n 皇后问题研究的是如何将 n 个皇后放置在 n×n 的棋盘上，并且使皇后彼此之间不能相互攻击。给你一个整数 n ，返回所有不同的 n 皇后问题的解决方案。每一种解法包含一个不同的 n 皇后问题的棋盘配置，其中 \'Q\' 和 \'.\' 分别代表了皇后和空位。';
@@ -4132,7 +4132,7 @@ public:
 
     // 买卖股票的最佳时机II
     const maxProfitII = new ProblemModel();
-    maxProfitII.id = 326;
+    maxProfitII.id = 195;
     maxProfitII.title = '买卖股票的最佳时机 II';
     maxProfitII.description =
       '给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。在每一天，你可以决定是否购买和/或出售股票。你在任何时候最多只能持有一股股票。你也可以先购买，然后在同一天出售。返回你能获得的最大利润。';
@@ -4151,7 +4151,7 @@ public:
 
     // 跳跃游戏
     const canJump = new ProblemModel();
-    canJump.id = 327;
+    canJump.id = 196;
     canJump.title = '跳跃游戏';
     canJump.description =
       '给定一个非负整数数组 nums ，你最初位于数组的第一个下标。数组中的每个元素代表你在该位置可以跳跃的最大长度。判断你是否能够到达最后一个下标。';
@@ -4170,7 +4170,7 @@ public:
 
     // 分发饼干
     const findContentChildren = new ProblemModel();
-    findContentChildren.id = 328;
+    findContentChildren.id = 197;
     findContentChildren.title = '分发饼干';
     findContentChildren.description =
       '假设你是一位很棒的家长，想要给你的孩子们一些小饼干。但是，每个孩子最多只能给一块饼干。对每个孩子 i，都有一个胃口值 g[i]，这是能让孩子们满足胃口的饼干的最小尺寸；并且每块饼干 j，都有一个尺寸 s[j] 。如果 s[j] >= g[i]，我们可以将这块饼干 j 分配给孩子 i ，这个孩子会得到满足。你的目标是尽可能满足越多数量的孩子，并输出这个最大数值。';
@@ -4191,7 +4191,7 @@ public:
 
     // 位1的个数
     const hammingWeight = new ProblemModel();
-    hammingWeight.id = 329;
+    hammingWeight.id = 198;
     hammingWeight.title = '位1的个数';
     hammingWeight.description =
       '编写一个函数，输入是一个无符号整数（以二进制串的形式），返回其二进制表达式中数字位数为 \'1\' 的个数（也被称为汉明重量）。';
@@ -4210,7 +4210,7 @@ public:
 
     // 颠倒二进制位
     const reverseBits = new ProblemModel();
-    reverseBits.id = 330;
+    reverseBits.id = 199;
     reverseBits.title = '颠倒二进制位';
     reverseBits.description = '颠倒给定的 32 位无符号整数的二进制位。';
     reverseBits.difficulty = ProblemDifficulty.EASY;
@@ -4228,7 +4228,7 @@ public:
 
     // 只出现一次的数字
     const singleNumber = new ProblemModel();
-    singleNumber.id = 331;
+    singleNumber.id = 200;
     singleNumber.title = '只出现一次的数字';
     singleNumber.description =
       '给定一个非空整数数组，除了某个元素只出现一次以外，其余每个元素均出现两次。找出那个只出现了一次的元素。';
@@ -4249,7 +4249,7 @@ public:
 
     // 设计哈希映射
     const designHashMap = new ProblemModel();
-    designHashMap.id = 332;
+    designHashMap.id = 201;
     designHashMap.title = '设计哈希映射';
     designHashMap.description =
       '不使用任何内建的哈希表库设计一个哈希映射（HashMap）。实现 MyHashMap 类：MyHashMap() 用空映射初始化对象；void put(int key, int value) 向 HashMap 插入一个键值对 (key, value)；int get(int key) 返回特定的 key 所映射的 value；void remove(key) 如果映射中存在 key 的映射，则移除 key 和它所对应的 value。';
@@ -4268,7 +4268,7 @@ public:
 
     // 最小栈
     const minStack = new ProblemModel();
-    minStack.id = 333;
+    minStack.id = 202;
     minStack.title = '最小栈';
     minStack.description =
       '设计一个支持 push ，pop ，top 操作，并能在常数时间内检索到最小元素的栈。实现 MinStack 类：MinStack() 初始化堆栈对象；void push(int val) 将元素val推入堆栈；void pop() 删除堆栈顶部的元素；int top() 获取堆栈顶部的元素；int getMin() 获取堆栈中的最小元素。';
@@ -4287,7 +4287,7 @@ public:
 
     // LRU缓存
     const lruCache = new ProblemModel();
-    lruCache.id = 334;
+    lruCache.id = 203;
     lruCache.title = 'LRU 缓存';
     lruCache.description =
       '请你设计并实现一个满足 LRU (最近最少使用) 缓存约束的数据结构。实现 LRUCache 类：LRUCache(int capacity) 以正整数作为容量 capacity 初始化 LRU 缓存；int get(int key) 如果关键字 key 存在于缓存中，则返回关键字的值，否则返回 -1；void put(int key, int value) 如果关键字已经存在，则变更其数据值；如果关键字不存在，则插入该组「关键字-值」。当缓存容量达到上限时，它应该在写入新数据之前删除最久未使用的数据值，从而为新的数据值留出空间。';
@@ -4308,7 +4308,7 @@ public:
 
     // 归并排序
     const mergeSort = new ProblemModel();
-    mergeSort.id = 335;
+    mergeSort.id = 204;
     mergeSort.title = '归并排序';
     mergeSort.description = '给你一个整数数组 nums，请你将该数组升序排列。要求使用归并排序算法实现。';
     mergeSort.difficulty = ProblemDifficulty.MEDIUM;
@@ -4326,7 +4326,7 @@ public:
 
     // 快速排序
     const quickSort = new ProblemModel();
-    quickSort.id = 336;
+    quickSort.id = 205;
     quickSort.title = '快速排序';
     quickSort.description = '给你一个整数数组 nums，请你将该数组升序排列。要求使用快速排序算法实现。';
     quickSort.difficulty = ProblemDifficulty.MEDIUM;
@@ -4344,7 +4344,7 @@ public:
 
     // 最大子数组和
     const maxSubArray = new ProblemModel();
-    maxSubArray.id = 337;
+    maxSubArray.id = 206;
     maxSubArray.title = '最大子数组和';
     maxSubArray.description =
       '给你一个整数数组 nums ，请你找出一个具有最大和的连续子数组（子数组最少包含一个元素），返回其最大和。';
@@ -4365,7 +4365,7 @@ public:
 
     // 无重复字符的最长子串
     const lengthOfLongestSubstring = new ProblemModel();
-    lengthOfLongestSubstring.id = 338;
+    lengthOfLongestSubstring.id = 207;
     lengthOfLongestSubstring.title = '无重复字符的最长子串';
     lengthOfLongestSubstring.description = '给定一个字符串 s ，请你找出其中不含有重复字符的最长子串的长度。';
     lengthOfLongestSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -4383,7 +4383,7 @@ public:
 
     // 最小覆盖子串
     const minWindow = new ProblemModel();
-    minWindow.id = 339;
+    minWindow.id = 208;
     minWindow.title = '最小覆盖子串';
     minWindow.description =
       '给你一个字符串 s 、一个字符串 t 。返回 s 中涵盖 t 所有字符的最小子串。如果 s 中不存在涵盖 t 所有字符的子串，则返回空字符串 "" 。';
@@ -4402,7 +4402,7 @@ public:
 
     // 长度最小的子数组
     const minSubArrayLen = new ProblemModel();
-    minSubArrayLen.id = 340;
+    minSubArrayLen.id = 209;
     minSubArrayLen.title = '长度最小的子数组';
     minSubArrayLen.description =
       '给定一个含有 n 个正整数的数组和一个正整数 target 。找出该数组中满足其和 ≥ target 的长度最小的连续子数组 [numsl, numsl+1, ..., numsr-1, numsr] ，并返回其长度。如果不存在符合条件的子数组，返回 0 。';
@@ -4423,7 +4423,7 @@ public:
 
     // 区域和检索 - 数组不可变
     const numArray = new ProblemModel();
-    numArray.id = 341;
+    numArray.id = 210;
     numArray.title = '区域和检索 - 数组不可变';
     numArray.description =
       '给定一个整数数组 nums，处理以下类型的多个查询：计算索引 left 和 right （包含 left 和 right）之间的 nums 元素的和 ，其中 left <= right 。实现 NumArray 类：NumArray(int[] nums) 使用数组 nums 初始化对象；int sumRange(int left, int right) 返回数组 nums 中索引 left 和 right 之间的元素的总和 ，包含 left 和 right 两点。';
@@ -4442,7 +4442,7 @@ public:
 
     // 二维区域和检索 - 矩阵不可变
     const numMatrix = new ProblemModel();
-    numMatrix.id = 342;
+    numMatrix.id = 211;
     numMatrix.title = '二维区域和检索 - 矩阵不可变';
     numMatrix.description =
       '给定一个二维矩阵 matrix，以下类型的多个请求：计算其子矩形范围内元素的总和，该子矩阵的左上角为 (row1, col1) ，右下角为 (row2, col2) 。实现 NumMatrix 类：NumMatrix(int[][] matrix) 给定整数矩阵 matrix 进行初始化；int sumRegion(int row1, int col1, int row2, int col2) 返回左上角 (row1, col1) 、右下角 (row2, col2) 所描述的子矩阵的元素总和。';
@@ -4461,7 +4461,7 @@ public:
 
     // 和为K的子数组
     const subarraySum = new ProblemModel();
-    subarraySum.id = 343;
+    subarraySum.id = 212;
     subarraySum.title = '和为K的子数组';
     subarraySum.description = '给你一个整数数组 nums 和一个整数 k ，请你统计并返回该数组中和为 k 的连续子数组的个数。';
     subarraySum.difficulty = ProblemDifficulty.MEDIUM;
@@ -4481,7 +4481,7 @@ public:
 
     // 每日温度
     const dailyTemperatures = new ProblemModel();
-    dailyTemperatures.id = 344;
+    dailyTemperatures.id = 213;
     dailyTemperatures.title = '每日温度';
     dailyTemperatures.description =
       '给定一个整数数组 temperatures ，表示每天的温度，返回一个数组 answer ，其中 answer[i] 是指在第 i 天之后，才会有更高的温度。如果气温在这之后都不会升高，请在该位置用 0 来代替。';
@@ -4500,7 +4500,7 @@ public:
 
     // 下一个更大元素 I
     const nextGreaterElement = new ProblemModel();
-    nextGreaterElement.id = 345;
+    nextGreaterElement.id = 214;
     nextGreaterElement.title = '下一个更大元素 I';
     nextGreaterElement.description =
       'nums1 中数字 x 的下一个更大元素是指 x 在 nums2 中对应位置右边的第一个比 x 大的元素。给你两个没有重复元素的数组 nums1 和 nums2 ，下标从 0 开始计数，其中nums1 是 nums2 的子集。对于每个 0 <= i < nums1.length ，找出满足 nums1[i] == nums2[j] 的下标 j ，并且在 nums2 中确定 nums2[j] 的下一个更大元素。如果不存在下一个更大元素，那么本次查询的答案是 -1 。';
@@ -4519,7 +4519,7 @@ public:
 
     // 柱状图中最大的矩形
     const largestRectangleArea = new ProblemModel();
-    largestRectangleArea.id = 346;
+    largestRectangleArea.id = 215;
     largestRectangleArea.title = '柱状图中最大的矩形';
     largestRectangleArea.description =
       '给定 n 个非负整数，用来表示柱状图中各个柱子的高度。每个柱子彼此相邻，且宽度为 1 。求在该柱状图中，能够勾勒出来的矩形的最大面积。';
@@ -4540,7 +4540,7 @@ public:
 
     // 实现 Trie (前缀树)
     const implementTrie = new ProblemModel();
-    implementTrie.id = 347;
+    implementTrie.id = 216;
     implementTrie.title = '实现 Trie (前缀树)';
     implementTrie.description =
       'Trie（发音类似 "try"）或者说前缀树是一种树形数据结构，用于高效地存储和检索字符串数据集中的键。这一数据结构有相当多的应用情景，例如自动补完和拼写检查。请你实现 Trie 类：Trie() 初始化前缀树对象。void insert(String word) 向前缀树中插入字符串 word 。boolean search(String word) 如果字符串 word 在前缀树中，返回 true；否则，返回 false 。boolean startsWith(String prefix) 如果之前已经插入的字符串 word 的前缀之一为 prefix ，返回 true ；否则，返回 false 。';
@@ -4559,7 +4559,7 @@ public:
 
     // 单词搜索 II
     const findWords = new ProblemModel();
-    findWords.id = 348;
+    findWords.id = 217;
     findWords.title = '单词搜索 II';
     findWords.description =
       '给定一个 m x n 二维字符网格 board 和一个单词列表 words，找出所有同时在二维网格和字典中出现的单词。单词必须按照字母顺序，通过相邻的单元格内的字母构成，其中"相邻"单元格是那些水平相邻或垂直相邻的单元格。同一个单元格内的字母在一个单词中不允许被重复使用。';
@@ -4578,7 +4578,7 @@ public:
 
     // 最长公共前缀
     const longestCommonPrefix = new ProblemModel();
-    longestCommonPrefix.id = 349;
+    longestCommonPrefix.id = 218;
     longestCommonPrefix.title = '最长公共前缀';
     longestCommonPrefix.description =
       '编写一个函数来查找字符串数组中的最长公共前缀。如果不存在公共前缀，返回空字符串 ""。';
@@ -4599,7 +4599,7 @@ public:
 
     // 岛屿数量
     const numIslands = new ProblemModel();
-    numIslands.id = 350;
+    numIslands.id = 219;
     numIslands.title = '岛屿数量';
     numIslands.description =
       '给你一个由 \'1\'（陆地）和 \'0\'（水）组成的的二维网格，请你计算网格中岛屿的数量。岛屿总是被水包围，并且每座岛屿只能由水平方向和/或竖直方向上相邻的陆地连接形成。此外，你可以假设该网格的四条边均被水包围。';
@@ -4618,7 +4618,7 @@ public:
 
     // 课程表
     const canFinish = new ProblemModel();
-    canFinish.id = 351;
+    canFinish.id = 220;
     canFinish.title = '课程表';
     canFinish.description =
       '你这个学期必须选修 numCourses 门课程，记为 0 到 numCourses - 1 。在选修某些课程之前需要一些先修课程。 先修课程按数组 prerequisites 给出，其中 prerequisites[i] = [ai, bi] ，表示如果要学习课程 ai 则 必须 先学习课程 bi 。例如，先修课程对 [0, 1] 表示：想要学习课程 0 ，你需要先完成课程 1 。请你判断是否可能完成所有课程的学习？';
@@ -4637,7 +4637,7 @@ public:
 
     // 克隆图
     const cloneGraph = new ProblemModel();
-    cloneGraph.id = 352;
+    cloneGraph.id = 221;
     cloneGraph.title = '克隆图';
     cloneGraph.description =
       '给你无向连通图中一个节点的引用，请你返回该图的深拷贝（克隆）。图中的每个节点都包含它的值 val（int） 和其邻居的列表（list[Node]）。';
@@ -4658,7 +4658,7 @@ public:
 
     // 合并区间
     const mergeIntervals = new ProblemModel();
-    mergeIntervals.id = 353;
+    mergeIntervals.id = 222;
     mergeIntervals.title = '合并区间';
     mergeIntervals.description =
       '以数组 intervals 表示若干个区间的集合，其中单个区间为 intervals[i] = [starti, endi] 。请你合并所有重叠的区间，并返回一个不重叠的区间数组，该数组需恰好覆盖输入中的所有区间。';
@@ -4677,7 +4677,7 @@ public:
 
     // 数组中的第K个最大元素
     const findKthLargest = new ProblemModel();
-    findKthLargest.id = 354;
+    findKthLargest.id = 223;
     findKthLargest.title = '数组中的第K个最大元素';
     findKthLargest.description =
       '给定整数数组 nums 和整数 k，请返回数组中第 k 个最大的元素。请注意，你需要找的是数组排序后的第 k 个最大的元素，而不是第 k 个不同的元素。';
@@ -4696,7 +4696,7 @@ public:
 
     // 颜色分类
     const sortColors = new ProblemModel();
-    sortColors.id = 355;
+    sortColors.id = 224;
     sortColors.title = '颜色分类';
     sortColors.description =
       '给定一个包含红色、白色和蓝色、共 n 个元素的数组 nums ，原地对它们进行排序，使得相同颜色的元素相邻，并按照红色、白色、蓝色顺序排列。我们使用整数 0、1 和 2 分别表示红色、白色和蓝色。必须在不使用库的sort函数的情况下解决这个问题。';
@@ -4724,7 +4724,7 @@ public:
 
     // 有效的字母异位词
     const isAnagram = new ProblemModel();
-    isAnagram.id = 401;
+    isAnagram.id = 225;
     isAnagram.title = '有效的字母异位词';
     isAnagram.description = '给定两个字符串 s 和 t ，编写一个函数来判断 t 是否是 s 的字母异位词。';
     isAnagram.difficulty = ProblemDifficulty.EASY;
@@ -4751,7 +4751,7 @@ public:
 
     // 全排列
     const permute = new ProblemModel();
-    permute.id = 501;
+    permute.id = 226;
     permute.title = '全排列';
     permute.description = '给定一个不含重复数字的数组 nums ，返回其所有可能的全排列。你可以按任意顺序返回答案。';
     permute.difficulty = ProblemDifficulty.MEDIUM;
@@ -4778,7 +4778,7 @@ public:
 
     // 买卖股票的最佳时机 II
     const maxProfitII = new ProblemModel();
-    maxProfitII.id = 601;
+    maxProfitII.id = 227;
     maxProfitII.title = '买卖股票的最佳时机 II';
     maxProfitII.description =
       '给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。在每一天，你可以决定是否购买和/或出售股票。你在任何时候最多只能持有一股股票。你也可以先购买，然后在同一天出售。';
@@ -4806,7 +4806,7 @@ public:
 
     // 位1的个数
     const hammingWeight = new ProblemModel();
-    hammingWeight.id = 701;
+    hammingWeight.id = 228;
     hammingWeight.title = '位1的个数';
     hammingWeight.description =
       '编写一个函数，输入是一个无符号整数（以二进制串的形式），返回其二进制表达式中数字位数为 1 的个数。';
@@ -4834,7 +4834,7 @@ public:
 
     // LRU 缓存
     const lruCache = new ProblemModel();
-    lruCache.id = 801;
+    lruCache.id = 229;
     lruCache.title = 'LRU 缓存';
     lruCache.description = '请你设计并实现一个满足 LRU (最近最少使用) 缓存约束的数据结构。';
     lruCache.difficulty = ProblemDifficulty.MEDIUM;
@@ -4861,7 +4861,7 @@ public:
 
     // 归并排序
     const mergeSort = new ProblemModel();
-    mergeSort.id = 901;
+    mergeSort.id = 230;
     mergeSort.title = '归并排序';
     mergeSort.description =
       '给你一个整数数组 nums，请你将该数组升序排列。你必须在不使用任何内建的排序函数的情况下解决这个问题。';
@@ -4889,7 +4889,7 @@ public:
 
     // 长度最小的子数组
     const minSubArrayLen = new ProblemModel();
-    minSubArrayLen.id = 1001;
+    minSubArrayLen.id = 231;
     minSubArrayLen.title = '长度最小的子数组';
     minSubArrayLen.description =
       '给定一个含有 n 个正整数的数组和一个正整数 target 。找出该数组中满足其和 ≥ target 的长度最小的连续子数组，并返回其长度。';
@@ -4917,7 +4917,7 @@ public:
 
     // 和为K的子数组
     const subarraySum = new ProblemModel();
-    subarraySum.id = 1101;
+    subarraySum.id = 232;
     subarraySum.title = '和为K的子数组';
     subarraySum.description = '给你一个整数数组 nums 和一个整数 k ，请你统计并返回该数组中和为 k 的连续子数组的个数。';
     subarraySum.difficulty = ProblemDifficulty.MEDIUM;
@@ -4935,7 +4935,7 @@ public:
 
     // 区域和检索 - 数组不可变
     const rangeSum = new ProblemModel();
-    rangeSum.id = 1102;
+    rangeSum.id = 233;
     rangeSum.title = '区域和检索 - 数组不可变';
     rangeSum.description =
       '给定一个整数数组 nums，处理以下类型的多个查询: 计算索引 left 和 right （包含left 和 right）之间的 nums 元素的和，其中 left <= right。';
@@ -4954,7 +4954,7 @@ public:
 
     // 二维区域和检索
     const rangeSum2D = new ProblemModel();
-    rangeSum2D.id = 1103;
+    rangeSum2D.id = 234;
     rangeSum2D.title = '二维区域和检索 - 矩阵不可变';
     rangeSum2D.description =
       '给定一个二维矩阵 matrix，以下类型的多个请求：计算其子矩形范围内元素的总和，该子矩形的左上角为 (row1, col1) ，右下角为 (row2, col2) 。';
@@ -4982,7 +4982,7 @@ public:
 
     // 每日温度
     const dailyTemperatures = new ProblemModel();
-    dailyTemperatures.id = 1201;
+    dailyTemperatures.id = 235;
     dailyTemperatures.title = '每日温度';
     dailyTemperatures.description =
       '给定一个整数数组 temperatures ，表示每天的温度，返回一个数组 answer ，其中 answer[i] 是指在第 i 天之后，才会有更高的温度。如果气温在这之后都不会升高，请在该位置用 0 来代替。';
@@ -5001,7 +5001,7 @@ public:
 
     // 下一个更大元素 I
     const nextGreater = new ProblemModel();
-    nextGreater.id = 1202;
+    nextGreater.id = 236;
     nextGreater.title = '下一个更大元素 I';
     nextGreater.description =
       'nums1 中数字 x 的 下一个更大元素 是指 x 在 nums2 中对应位置 右侧 的 第一个 比 x 大的元素。给你两个 没有重复元素 的数组 nums1 和 nums2，下标从 0 开始计数，其中 nums1 是 nums2 的子集。';
@@ -5020,7 +5020,7 @@ public:
 
     // 柱状图中最大的矩形
     const largestRectangle = new ProblemModel();
-    largestRectangle.id = 1203;
+    largestRectangle.id = 237;
     largestRectangle.title = '柱状图中最大的矩形';
     largestRectangle.description =
       '给定 n 个非负整数，用来表示柱状图中各个柱子的高度。每个柱子的宽度为 1 。求在该柱状图中，能够勾勒出来的矩形的最大面积。';
@@ -5048,7 +5048,7 @@ public:
 
     // 实现 Trie (前缀树)
     const trie = new ProblemModel();
-    trie.id = 1301;
+    trie.id = 238;
     trie.title = '实现 Trie (前缀树)';
     trie.description =
       'Trie（发音类似 "try"）或者说前缀树是一种树形数据结构，用于高效地存储和检索字符串数据集中的键。这一数据结构有相当多的应用情景，例如自动补完和拼写检查。';
@@ -5067,7 +5067,7 @@ public:
 
     // 单词搜索 II
     const wordSearch2 = new ProblemModel();
-    wordSearch2.id = 1302;
+    wordSearch2.id = 239;
     wordSearch2.title = '单词搜索 II';
     wordSearch2.description =
       '给定一个 m x n 二维字符网格 board 和一个单词（字符串）列表 words，找出所有同时在二维网格和字典中出现的单词。';
@@ -5086,7 +5086,7 @@ public:
 
     // 添加与删除单词 - 数据结构设计
     const wordDictionary = new ProblemModel();
-    wordDictionary.id = 1303;
+    wordDictionary.id = 240;
     wordDictionary.title = '添加与删除单词 - 数据结构设计';
     wordDictionary.description =
       '请你设计一个数据结构，支持添加新单词和查找字符串是否与任何先前添加的字符串匹配。查找可以包含文字字符或正则表达式字符"."。';
@@ -5105,7 +5105,7 @@ public:
 
     // 单词替换
     const replaceWords = new ProblemModel();
-    replaceWords.id = 1304;
+    replaceWords.id = 241;
     replaceWords.title = '单词替换';
     replaceWords.description =
       '在英语中，我们有一个叫做词根的概念，可以词根后面添加其他一些词组成另一个较长的单词——我们称这个单词为继承词。给定一个由许多词根组成的词典和一个用空格分隔单词组成的句子。你需要将句子中的所有继承词用词根替换掉。';
@@ -5124,7 +5124,7 @@ public:
 
     // 最大异或对
     const maxXor = new ProblemModel();
-    maxXor.id = 1305;
+    maxXor.id = 242;
     maxXor.title = '数组中两个数的最大异或值';
     maxXor.description = '给你一个整数数组 nums ，返回 nums[i] XOR nums[j] 的最大运算结果，其中 0 ≤ i ≤ j < n 。';
     maxXor.difficulty = ProblemDifficulty.MEDIUM;
@@ -5142,7 +5142,7 @@ public:
 
     // 自动补全系统
     const autoComplete = new ProblemModel();
-    autoComplete.id = 1306;
+    autoComplete.id = 243;
     autoComplete.title = '搜索推荐系统';
     autoComplete.description =
       '给你一个产品数组 products 和一个字符串 searchWord ，products 数组中每个产品都是一个字符串。请你设计一个推荐系统，在依次输入单词 searchWord 的每一个字母后，推荐最多三个长度相同或更长的产品。';
@@ -5161,7 +5161,7 @@ public:
 
     // 单词频率
     const wordFrequency = new ProblemModel();
-    wordFrequency.id = 1307;
+    wordFrequency.id = 244;
     wordFrequency.title = '实现一个魔法字典';
     wordFrequency.description =
       '设计一个使用单词列表进行初始化的数据结构，单词列表中的单词互不相同。如果给出一个单词，请判定能否只将这个单词中一个字母换成另一个字母，使得所形成的新单词存在于你构建的字典中。';
@@ -5180,7 +5180,7 @@ public:
 
     // 短编码
     const shortEncoding = new ProblemModel();
-    shortEncoding.id = 1308;
+    shortEncoding.id = 245;
     shortEncoding.title = '单词的压缩编码';
     shortEncoding.description =
       '单词数组 words 的有效编码由任意助记字符串 s 和下标数组 indices 组成，且满足：words[i] = s[indices[i]...indices[i]+words[i].length-1]';
@@ -5199,7 +5199,7 @@ public:
 
     // 最长公共前缀
     const longestPrefix = new ProblemModel();
-    longestPrefix.id = 1309;
+    longestPrefix.id = 246;
     longestPrefix.title = '键值映射';
     longestPrefix.description =
       '实现一个 MapSum 类，支持两个方法，insert 和 sum：MapSum() 初始化 MapSum 对象；void insert(String key, int val) 插入 key-val 键值对，字符串表示键 key ，整数表示值 val；int sum(string prefix) 返回所有以该前缀 prefix 开头的键 key 的值的总和。';
@@ -5218,7 +5218,7 @@ public:
 
     // 连接词
     const concatenated = new ProblemModel();
-    concatenated.id = 1310;
+    concatenated.id = 247;
     concatenated.title = '连接词';
     concatenated.description =
       '给你一个不含重复单词的字符串数组 words ，请你找出并返回 words 中的所有连接词。连接词定义为：一个完全由数组中的至少两个较短单词组成的字符串。';
@@ -5246,7 +5246,7 @@ public:
 
     // 岛屿数量
     const numIslands = new ProblemModel();
-    numIslands.id = 1401;
+    numIslands.id = 248;
     numIslands.title = '岛屿数量';
     numIslands.description =
       '给你一个由 "1"（陆地）和 "0"（水）组成的的二维网格，请你计算网格中岛屿的数量。岛屿总是被水包围，并且每座岛屿只能由水平方向和/或竖直方向上相邻的陆地连接形成。';
@@ -5265,7 +5265,7 @@ public:
 
     // 课程表
     const canFinish = new ProblemModel();
-    canFinish.id = 1402;
+    canFinish.id = 249;
     canFinish.title = '课程表';
     canFinish.description =
       '你这个学期必须选修 numCourses 门课程，记为 0 到 numCourses - 1 。在选修某些课程之前需要一些先修课程。 先修课程和课程之间的关系是：[0, 1] 表示如果要学习课程 0 ，你需要先完成课程 1 。请你判断是否可能完成所有课程的学习？';
@@ -5284,7 +5284,7 @@ public:
 
     // 克隆图
     const cloneGraph = new ProblemModel();
-    cloneGraph.id = 1403;
+    cloneGraph.id = 250;
     cloneGraph.title = '克隆图';
     cloneGraph.description = '给你无向 连通 图中一个节点的引用，请你返回该图的 深拷贝（克隆）。';
     cloneGraph.difficulty = ProblemDifficulty.MEDIUM;
@@ -5311,7 +5311,7 @@ public:
 
     // 1506. 有序数组的平方（LeetCode 977）
     const sortedSquares = new ProblemModel();
-    sortedSquares.id = 1506;
+    sortedSquares.id = 251;
     sortedSquares.title = '有序数组的平方';
     sortedSquares.description =
       '给你一个按 非递减顺序 排序的整数数组 nums，返回 每个数字的平方 组成的新数组，要求也按 非递减顺序 排序。';
@@ -5330,7 +5330,7 @@ public:
 
     // 1508. 螺旋矩阵（LeetCode 54）
     const spiralOrder = new ProblemModel();
-    spiralOrder.id = 1508;
+    spiralOrder.id = 252;
     spiralOrder.title = '螺旋矩阵';
     spiralOrder.description = '给你一个 m 行 n 列的矩阵 matrix ，请按照 顺时针螺旋顺序 ，返回矩阵中的所有元素。';
     spiralOrder.difficulty = ProblemDifficulty.MEDIUM;
@@ -5348,7 +5348,7 @@ public:
 
     // 1509. 反转字符串（LeetCode 344）
     const reverseString = new ProblemModel();
-    reverseString.id = 1509;
+    reverseString.id = 253;
     reverseString.title = '反转字符串';
     reverseString.description =
       '编写一个函数，其作用是将输入的字符串反转过来。输入字符串以字符数组 s 的形式给出。\n\n不要给另外的数组分配额外的空间，你必须原地修改输入数组、使用 O(1) 的额外空间解决这一问题。';
@@ -5368,7 +5368,7 @@ public:
 
     // 1511. 字符串中的第一个唯一字符（LeetCode 387）
     const firstUniqChar = new ProblemModel();
-    firstUniqChar.id = 1511;
+    firstUniqChar.id = 254;
     firstUniqChar.title = '字符串中的第一个唯一字符';
     firstUniqChar.description = '给定一个字符串 s ，找到 它的第一个不重复的字符，并返回它的索引 。如果不存在，则返回 -1 。';
     firstUniqChar.difficulty = ProblemDifficulty.EASY;
@@ -5386,7 +5386,7 @@ public:
 
     // 1512. 验证回文串（LeetCode 125）
     const isPalindrome = new ProblemModel();
-    isPalindrome.id = 1512;
+    isPalindrome.id = 255;
     isPalindrome.title = '验证回文串';
     isPalindrome.description =
       '如果在将所有大写字符转换为小写字符、并移除所有非字母数字字符之后，短语正着读和反着读都一样，则可以认为该短语是一个 回文串 。\n\n字母和数字都属于字母数字字符。给你一个字符串 s，如果它是 回文串 ，返回 true ；否则，返回 false 。';
@@ -5405,7 +5405,7 @@ public:
 
     // 1513. 实现 strStr()（LeetCode 28）
     const strStr = new ProblemModel();
-    strStr.id = 1513;
+    strStr.id = 256;
     strStr.title = '实现 strStr()';
     strStr.description =
       '实现 strStr() 函数。给你两个字符串 haystack 和 needle ，请你在 haystack 字符串中找出 needle 字符串出现的第一个位置（下标从 0 开始）。如果不存在，则返回  -1 。\n\n说明：当 needle 是空字符串时，我们应当返回 0 。';
@@ -5425,7 +5425,7 @@ public:
 
     // 1535. 二分查找（LeetCode 704）
     const search = new ProblemModel();
-    search.id = 1535;
+    search.id = 257;
     search.title = ' 二分查找 ';
     search.description =
       ' 给定一个 n 个元素有序的（升序）整型数组 nums 和一个目标值 target ，写一个函数搜索 nums 中的 target，如果目标值存在返回下标，否则返回 -1。';
@@ -5444,7 +5444,7 @@ public:
     problems.push(search);
     // 1536. x 的平方根（LeetCode 69）
     const mySqrt = new ProblemModel();
-    mySqrt.id = 1536;
+    mySqrt.id = 258;
     mySqrt.title = 'x 的平方根 ';
     mySqrt.description =
       ' 给你一个非负整数 x ，计算并返回 x 的 算术平方根 。由于返回类型是整数，结果只保留 整数部分 ，小数部分将被 舍去 。\n\n 注意：不允许使用任何内置指数函数和算符，例如 pow (x, 0.5) 或者 x **0.5 。';
@@ -5461,7 +5461,7 @@ public:
     problems.push(mySqrt);
     // 1538. 寻找旋转排序数组中的最小值（LeetCode 153）
     const findMin = new ProblemModel();
-    findMin.id = 1538;
+    findMin.id = 259;
     findMin.title = ' 寻找旋转排序数组中的最小值 ';
     findMin.description =
       ' 已知一个长度为 n 的数组，预先按照升序排列，经由 1 到 n 次 旋转 后，得到输入数组。例如，原数组 nums = [0,1,2,4,5,6,7] 在变化后可能得到：若旋转 4 次，则可以得到 [4,5,6,7,0,1,2]；若旋转 7 次，则可以得到 [0,1,2,4,5,6,7]。\n\n 给你一个元素值 互不相同 的数组 nums ，它原来是一个升序排列的数组，并按上述情形进行了多次旋转。请你找出并返回数组中的 最小元素 。你必须设计一个时间复杂度为 O (log n) 的算法。';
@@ -5478,7 +5478,7 @@ public:
     problems.push(findMin);
     // 1540. 两数相加（LeetCode 2）
     const addTwoNumbers = new ProblemModel();
-    addTwoNumbers.id = 1540;
+    addTwoNumbers.id = 260;
     addTwoNumbers.title = ' 两数相加 ';
     addTwoNumbers.description =
       ' 给你两个 非空 的链表，表示两个非负的整数。它们每位数字都是按照 逆序 的方式存储的，并且每个节点只能存储 一位 数字。请你将两个数相加，并以相同形式返回一个表示和的链表。你可以假设除了数字 0 之外，这两个数都不会以 0 开头。';
@@ -5494,7 +5494,7 @@ public:
     problems.push(addTwoNumbers);
     // 1541. 无重复字符的最长子串（LeetCode 3）
     const lengthOfLongestSubstring = new ProblemModel();
-    lengthOfLongestSubstring.id = 1541;
+    lengthOfLongestSubstring.id = 261;
     lengthOfLongestSubstring.title = ' 无重复字符的最长子串 ';
     lengthOfLongestSubstring.description = ' 给定一个字符串 s ，请你找出其中不含有重复字符的 最长子串 的长度。';
     lengthOfLongestSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -5510,7 +5510,7 @@ public:
     problems.push(lengthOfLongestSubstring);
     // 1544. 最接近的三数之和（LeetCode 16）
     const threeSumClosest = new ProblemModel();
-    threeSumClosest.id = 1544;
+    threeSumClosest.id = 262;
     threeSumClosest.title = ' 最接近的三数之和 ';
     threeSumClosest.description =
       ' 给你一个长度为 n 的整数数组 nums 和 一个目标值 target。请你从 nums 中选出三个整数，使它们的和与 target 最接近。返回这三个数的和。假定每组输入只存在恰好一个解。';
@@ -5528,7 +5528,7 @@ public:
 
     // 1554. 分发饼干（LeetCode 455）
     const findContentChildren = new ProblemModel();
-    findContentChildren.id = 1554;
+    findContentChildren.id = 263;
     findContentChildren.title = '分发饼干';
     findContentChildren.description = '假设你是一位很棒的家长，想要给你的孩子们一些小饼干。但是，每个孩子最多只能给一块饼干。对每个孩子 i，都有一个胃口值 g[i]，这是能让孩子们满足胃口的饼干的最小尺寸；并且每块饼干 j，都有一个尺寸 s[j] 。如果 s[j] >= g[i]，我们可以将这个饼干 j 分配给孩子 i ，这个孩子会得到满足。你的目标是尽可能满足越多数量的孩子，并输出这个最大数值。';
     findContentChildren.difficulty = ProblemDifficulty.EASY;
@@ -5545,7 +5545,7 @@ public:
 
     // 1555. 跳跃游戏（LeetCode 55）
     const canJump = new ProblemModel();
-    canJump.id = 1555;
+    canJump.id = 264;
     canJump.title = '跳跃游戏';
     canJump.description = '给定一个非负整数数组 nums ，你最初位于数组的 第一个下标 。数组中的每个元素代表你在该位置可以跳跃的最大长度。判断你是否能够到达最后一个下标。';
     canJump.difficulty = ProblemDifficulty.MEDIUM;
@@ -5562,7 +5562,7 @@ public:
 
     // 1558. 从前序与中序遍历序列构造二叉树（LeetCode 105）
     const buildTree = new ProblemModel();
-    buildTree.id = 1558;
+    buildTree.id = 265;
     buildTree.title = '从前序与中序遍历序列构造二叉树';
     buildTree.description = '给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的先序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。';
     buildTree.difficulty = ProblemDifficulty.MEDIUM;
@@ -5580,7 +5580,7 @@ public:
 
     // 1563. LRU 缓存（LeetCode 146）
     const LRUCache = new ProblemModel();
-    LRUCache.id = 1563;
+    LRUCache.id = 266;
     LRUCache.title = 'LRU 缓存';
     LRUCache.description = '请你设计并实现一个满足  LRU (最近最少使用) 缓存 约束的数据结构。实现 LRUCache 类：LRUCache(int capacity) 以 正整数 作为容量 capacity 初始化 LRU 缓存；int get(int key) 如果关键字 key 存在于缓存中，则获取关键字的值，否则返回 -1 ；void put(int key, int value) 如果关键字 key 已经存在，则变更其数据值；如果不存在，则向缓存中插入该组 key-value 。如果插入操作导致关键字数量超过 capacity ，则应该 逐出 最久未使用的关键字。函数 get 和 put 必须以 O(1) 的平均时间复杂度运行。';
     LRUCache.difficulty = ProblemDifficulty.MEDIUM;
@@ -5597,7 +5597,7 @@ public:
 
     // 1568. 盛最多水的容器（LeetCode 11）
     const maxArea = new ProblemModel();
-    maxArea.id = 1568;
+    maxArea.id = 267;
     maxArea.title = '盛最多水的容器';
     maxArea.description = '给定一个长度为 n 的整数数组 height 。有 n 条垂线，第 i 条线的两个端点是 (i, 0) 和 (i, height[i]) 。找出其中的两条线，使得它们与 x 轴共同构成的容器可以容纳最多的水。返回容器可以储存的最大水量。说明：你不能倾斜容器。';
     maxArea.difficulty = ProblemDifficulty.MEDIUM;
@@ -5614,7 +5614,7 @@ public:
 
     // 1569. 零钱兑换（LeetCode 322）
     const coinChange = new ProblemModel();
-    coinChange.id = 1569;
+    coinChange.id = 268;
     coinChange.title = '零钱兑换';
     coinChange.description = '给你一个整数数组 coins ，表示不同面额的硬币；以及一个整数 amount ，表示总金额。计算并返回可以凑成总金额所需的 最少的硬币个数 。如果没有任何一种硬币组合能组成总金额，返回 -1 。你可以认为每种硬币的数量是无限的。';
     coinChange.difficulty = ProblemDifficulty.MEDIUM;
@@ -5631,7 +5631,7 @@ public:
 
     // 1570. 编辑距离（LeetCode 72）
     const minDistance = new ProblemModel();
-    minDistance.id = 1570;
+    minDistance.id = 269;
     minDistance.title = '编辑距离';
     minDistance.description = '给你两个单词 word1 和 word2， 请返回将 word1 转换成 word2 所使用的最少操作数 。你可以对一个单词进行如下三种操作：1. 插入一个字符；2. 删除一个字符；3. 替换一个字符。';
     minDistance.difficulty = ProblemDifficulty.HARD;
@@ -5648,7 +5648,7 @@ public:
 
     // 1571. 拓扑排序（LeetCode 207）
     const canFinish = new ProblemModel();
-    canFinish.id = 1571;
+    canFinish.id = 270;
     canFinish.title = '课程表';
     canFinish.description = '你这个学期必须选修 numCourses 门课程，记为 0 到 numCourses - 1。在选修某些课程之前需要一些先修课程，例如，想要学习课程 0 ，你需要先完成课程 1 ，我们用一个匹配来表示：[0,1]。给定课程总数以及它们的先决条件，请你判断是否可能完成所有课程的学习？';
     canFinish.difficulty = ProblemDifficulty.MEDIUM;
@@ -5665,7 +5665,7 @@ public:
 
     // 1572. 位1的个数（LeetCode 191）
     const hammingWeight = new ProblemModel();
-    hammingWeight.id = 1572;
+    hammingWeight.id = 271;
     hammingWeight.title = '位1的个数';
     hammingWeight.description = '编写一个函数，输入是一个无符号整数（以二进制串的形式），返回其二进制表达式中数字位数为 \'1\' 的个数（也被称为汉明重量）。';
     hammingWeight.difficulty = ProblemDifficulty.EASY;
@@ -5682,7 +5682,7 @@ public:
 
     // 1573. 找不同（LeetCode 389）
     const findTheDifference = new ProblemModel();
-    findTheDifference.id = 1573;
+    findTheDifference.id = 272;
     findTheDifference.title = '找不同';
     findTheDifference.description = '给定两个字符串 s 和 t，它们只包含小写字母。字符串 t 由字符串 s 随机重排，然后在随机位置添加一个字母。请找出在 t 中被添加的字母。';
     findTheDifference.difficulty = ProblemDifficulty.EASY;
@@ -5700,7 +5700,7 @@ public:
 
     // 1575. Pow(x, n)（LeetCode 50）
     const myPow = new ProblemModel();
-    myPow.id = 1575;
+    myPow.id = 273;
     myPow.title = 'Pow(x, n)';
     myPow.description = '实现 pow(x, n) ，即计算 x 的整数 n 次幂函数（即，x^n）。';
     myPow.difficulty = ProblemDifficulty.MEDIUM;
@@ -5718,7 +5718,7 @@ public:
 
     // 1577. 二叉树的最近公共祖先（LeetCode 236）
     const lowestCommonAncestorBT = new ProblemModel();
-    lowestCommonAncestorBT.id = 1577;
+    lowestCommonAncestorBT.id = 274;
     lowestCommonAncestorBT.title = '二叉树的最近公共祖先';
     lowestCommonAncestorBT.description = '给定一个二叉树, 找到该树中两个指定节点的最近公共祖先。百度百科中最近公共祖先的定义为：“对于有根树 T 的两个结点 p、q，最近公共祖先表示为一个结点 x，满足 x 是 p、q 的祖先且 x 的深度尽可能大（一个节点也可以是它自己的祖先）。”';
     lowestCommonAncestorBT.difficulty = ProblemDifficulty.MEDIUM;
@@ -5735,7 +5735,7 @@ public:
 
     // 1578. 字符串转换整数 (atoi)（LeetCode 8）
     const myAtoi = new ProblemModel();
-    myAtoi.id = 1578;
+    myAtoi.id = 275;
     myAtoi.title = '字符串转换整数 (atoi)';
     myAtoi.description = '请你来实现一个 myAtoi(string s) 函数，使其能将字符串转换成一个 32 位有符号整数（类似 C/C++ 中的 atoi 函数）。函数 myAtoi(string s) 的算法如下：1. 读入字符串并丢弃无用的前导空格；2. 检查下一个字符（假设还未到字符末尾）为正还是负号，读取该字符（如果有）。 确定最终结果的符号，如果两者都不存在，则假定结果为正。3. 读入下一个字符，直到到达下一个非数字字符或到达输入的结尾。字符串的其余部分将被忽略。4. 将前面步骤读入的这些数字转换为整数（即，"123" -> 123， "0032" -> 32）。如果没有读入数字，则整数为 0 。必要时更改符号（从步骤 2 开始）。5. 如果整数数超过 32 位有符号整数范围 [−2^31,  2^31 − 1] ，需要截断这个整数，使其保持在这个范围内。具体来说，小于 −2^31 的整数应该被固定为 −2^31 ，大于 2^31 − 1 的整数应该被固定为 2^31 − 1 。6. 返回这个整数。';
     myAtoi.difficulty = ProblemDifficulty.MEDIUM;
@@ -5753,7 +5753,7 @@ public:
 
     // 1580. 打家劫舍（LeetCode 198）
     const rob = new ProblemModel();
-    rob.id = 1580;
+    rob.id = 276;
     rob.title = '打家劫舍';
     rob.description = '你是一个专业的小偷，计划偷窃沿街的房屋。每间房内都藏有一定的现金，影响你偷窃的唯一制约因素就是相邻的房屋装有相互连通的防盗系统，如果两间相邻的房屋在同一晚上被小偷闯入，系统会自动报警。给定一个代表每个房屋存放金额的非负整数数组，计算你 不触动警报装置的情况下 ，一夜之内能够偷窃到的最高金额。';
     rob.difficulty = ProblemDifficulty.EASY;
@@ -5768,27 +5768,11 @@ public:
     rob.explanation = '动态规划解法：①边界处理：若nums为空：return 0；若长度为1：return nums[0]；②初始化dp数组：dp[0] = nums[0]；dp[1] = Math.max(nums[0], nums[1])；③迭代计算：for(let i=2; i<nums.length; i++) { dp[i] = Math.max(dp[i-1], dp[i-2] + nums[i])；}；④返回dp[nums.length-1]。空间优化：可用两个变量存储dp[i-1]和dp[i-2]，空间复杂度O(1)。时间复杂度O(n)，通过状态转移方程记录最优解。';
     rob.hint = '关键是「状态转移方程」，当前房屋的最大收益=max(不偷当前房, 偷当前房+前前房收益)';
     problems.push(rob);
-    // 1581. 最长回文子串（LeetCode 5）
-    const longestPalindrome = new ProblemModel();
-    longestPalindrome.id = 1581;
-    longestPalindrome.title = '最长回文子串';
-    longestPalindrome.description = '给你一个字符串 s，找到 s 中最长的回文子串。如果字符串的反序与原始字符串相同，则该字符串称为回文字符串。';
-    longestPalindrome.difficulty = ProblemDifficulty.MEDIUM;
-    longestPalindrome.category = ProblemCategory.STRING;
-    longestPalindrome.choices = [
-      { id: 'A', text: '中心扩展法，以每个字符和字符间隙为中心向两边扩展', isCorrect: true },
-      { id: 'B', text: '动态规划，dp[i][j]表示s[i..j]是否为回文子串', isCorrect: false },
-      { id: 'C', text: '暴力枚举所有子串，检查是否为回文并记录最长', isCorrect: false },
-      { id: 'D', text: 'Manacher算法，线性时间复杂度的最优解', isCorrect: false }
-    ];
-    longestPalindrome.explanation = '中心扩展解法：①初始化最长回文子串的起始索引和长度；②遍历字符串每个字符，以当前字符为中心（奇数长度）和当前字符与下一个字符之间为中心（偶数长度）进行扩展；③扩展时检查左右字符是否相等，更新最长回文子串的位置和长度；④最终截取并返回最长回文子串。时间复杂度O(n²)，空间复杂度O(1)，实现简单且效率优于动态规划的O(n²)空间复杂度。';
-    longestPalindrome.hint = '核心是「回文的中心对称性」，考虑奇数和偶数长度两种情况';
-    problems.push(longestPalindrome);
 
 
     // 1584. 全排列（LeetCode 46）
     const permute = new ProblemModel();
-    permute.id = 1584;
+    permute.id = 278;
     permute.title = '全排列';
     permute.description = '给定一个不含重复数字的数组 nums ，返回其 所有可能的全排列 。你可以 按任意顺序 返回答案。';
     permute.difficulty = ProblemDifficulty.MEDIUM;
@@ -5805,7 +5789,7 @@ public:
 
     // 1585. 单词搜索（LeetCode 79）
     const exist = new ProblemModel();
-    exist.id = 1585;
+    exist.id = 279;
     exist.title = '单词搜索';
     exist.description = '给定一个 m x n 二维字符网格 board 和一个字符串单词 word 。如果 word 存在于网格中，返回 true ；否则，返回 false 。单词必须按照字母顺序，通过相邻的单元格内的字母构成，其中“相邻”单元格是那些水平相邻或垂直相邻的单元格。同一个单元格内的字母不允许被重复使用。';
     exist.difficulty = ProblemDifficulty.MEDIUM;
@@ -5822,7 +5806,7 @@ public:
 
     // 1586. 最大子数组和（LeetCode 53）
     const maxSubArray = new ProblemModel();
-    maxSubArray.id = 1586;
+    maxSubArray.id = 280;
     maxSubArray.title = '最大子数组和';
     maxSubArray.description = '给你一个整数数组 nums ，请你找出一个具有最大和的连续子数组（子数组最少包含一个元素），返回其最大和。子数组 是数组中的一个连续部分。';
     maxSubArray.difficulty = ProblemDifficulty.EASY;
@@ -5839,7 +5823,7 @@ public:
 
     // 1587. 寻找两个正序数组的中位数（LeetCode 4）
     const findMedianSortedArrays = new ProblemModel();
-    findMedianSortedArrays.id = 1587;
+    findMedianSortedArrays.id = 281;
     findMedianSortedArrays.title = '寻找两个正序数组的中位数';
     findMedianSortedArrays.description = '给定两个大小分别为 m 和 n 的正序（从小到大）数组 nums1 和 nums2。请你找出并返回这两个正序数组的 中位数 。算法的时间复杂度应该为 O(log (m+n)) 。';
     findMedianSortedArrays.difficulty = ProblemDifficulty.HARD;
@@ -5857,7 +5841,7 @@ public:
 
     // 1590. 最小覆盖子串（LeetCode 76）
     const minWindow = new ProblemModel();
-    minWindow.id = 1590;
+    minWindow.id = 282;
     minWindow.title = '最小覆盖子串';
     minWindow.description = '给你一个字符串 s 、一个字符串 t 。返回 s 中涵盖 t 所有字符的最小子串。如果 s 中不存在涵盖 t 所有字符的子串，则返回空字符串 "" 。';
     minWindow.difficulty = ProblemDifficulty.HARD;
@@ -5874,7 +5858,7 @@ public:
 
     // 1592. 比特位计数（LeetCode 338）
     const countBits = new ProblemModel();
-    countBits.id = 1592;
+    countBits.id = 283;
     countBits.title = '比特位计数';
     countBits.description = '给你一个整数 n ，对于 0 ≤ i ≤ n 中的每个 i ，计算其二进制表示中 1 的个数 ，返回一个长度为 n + 1 的数组 ans 作为答案。';
     countBits.difficulty = ProblemDifficulty.EASY;
@@ -5891,7 +5875,7 @@ public:
 
     // 1593. 丑数 II（LeetCode 264）
     const nthUglyNumber = new ProblemModel();
-    nthUglyNumber.id = 1593;
+    nthUglyNumber.id = 284;
     nthUglyNumber.title = '丑数 II';
     nthUglyNumber.description = '给你一个整数 n ，请你找出并返回第 n 个 丑数 。丑数 就是只包含质因数 2、3 和/或 5 的正整数。';
     nthUglyNumber.difficulty = ProblemDifficulty.MEDIUM;
@@ -5908,7 +5892,7 @@ public:
 
     // 1594. 最大正方形（LeetCode 221）
     const maximalSquare = new ProblemModel();
-    maximalSquare.id = 1594;
+    maximalSquare.id = 285;
     maximalSquare.title = '最大正方形';
     maximalSquare.description = '在一个由 \'0\' 和 \'1\' 组成的二维矩阵内，找到只包含 \'1\' 的最大正方形，并返回其面积。';
     maximalSquare.difficulty = ProblemDifficulty.MEDIUM;
@@ -5925,7 +5909,7 @@ public:
 
     // 1595. 从前序遍历构造二叉搜索树（LeetCode 1008）
     const bstFromPreorder = new ProblemModel();
-    bstFromPreorder.id = 1595;
+    bstFromPreorder.id = 286;
     bstFromPreorder.title = '从前序遍历构造二叉搜索树';
     bstFromPreorder.description = '给定一个整数数组，它表示BST(即 二叉搜索树 )的 先序遍历 ，构造树并返回其根。保证 对于给定的测试用例，总能构造出满足要求的 BST。二叉搜索树是一棵二叉树，其中每个节点， Node.left 的任何后代的值 严格小于 Node.val ， Node.right 的任何后代的值 严格大于 Node.val。先序遍历是遍历方式之一，它遵循 根-左-右 的访问顺序。';
     bstFromPreorder.difficulty = ProblemDifficulty.MEDIUM;
@@ -5941,7 +5925,7 @@ public:
     problems.push(bstFromPreorder);
     // 1596. 最长重复子数组（LeetCode 718）
     const findLength = new ProblemModel();
-    findLength.id = 1596;
+    findLength.id = 287;
     findLength.title = '最长重复子数组';
     findLength.description = '给两个整数数组 nums1 和 nums2 ，返回 两个数组中 公共的 、长度最长的子数组的长度 。子数组是指数组中连续的元素序列。';
     findLength.difficulty = ProblemDifficulty.MEDIUM;
@@ -5958,7 +5942,7 @@ public:
 
     // 1599. 最大数（LeetCode 179）
     const largestNumber = new ProblemModel();
-    largestNumber.id = 1599;
+    largestNumber.id = 288;
     largestNumber.title = '最大数';
     largestNumber.description = '给定一组非负整数 nums，重新排列每个数的顺序（每个数不可拆分）使之组成一个最大的整数。注意：输出结果可能非常大，所以你需要返回一个字符串而不是整数。';
     largestNumber.difficulty = ProblemDifficulty.MEDIUM;
@@ -5977,7 +5961,7 @@ public:
 
     // 1602. 旋转图像（LeetCode 48）
     const rotate = new ProblemModel();
-    rotate.id = 1602;
+    rotate.id = 289;
     rotate.title = '旋转图像';
     rotate.description = '给定一个 n × n 的二维矩阵 matrix 表示一个图像。请你将图像顺时针旋转 90 度。你必须在 原地 旋转图像，这意味着你需要直接修改输入的二维矩阵。请不要 使用另一个矩阵来旋转图像。';
     rotate.difficulty = ProblemDifficulty.MEDIUM;
@@ -5995,7 +5979,7 @@ public:
 
     // 1604. 不同路径（LeetCode 62）
     const uniquePaths = new ProblemModel();
-    uniquePaths.id = 1604;
+    uniquePaths.id = 290;
     uniquePaths.title = '不同路径';
     uniquePaths.description = '一个机器人位于一个 m x n 网格的左上角 （起始点在下图中标记为 “Start” ）。机器人每次只能向下或者向右移动一步。机器人试图达到网格的右下角（在下图中标记为 “Finish”）。问总共有多少条不同的路径？';
     uniquePaths.difficulty = ProblemDifficulty.MEDIUM;
@@ -6012,7 +5996,7 @@ public:
 
     // 1605. 岛屿数量（LeetCode 200）
     const numIslands = new ProblemModel();
-    numIslands.id = 1605;
+    numIslands.id = 291;
     numIslands.title = '岛屿数量';
     numIslands.description = '给你一个由 \'1\'（陆地）和 \'0\'（水）组成的的二维网格，请你计算网格中岛屿的数量。岛屿总是被水包围，并且每座岛屿只能由水平方向和/或竖直方向上相邻的陆地连接形成。此外，你可以假设该网格的四条边均被水包围。';
     numIslands.difficulty = ProblemDifficulty.MEDIUM;
@@ -6029,7 +6013,7 @@ public:
 
     // 1606. 打家劫舍 III（LeetCode 337）
     const robIII = new ProblemModel();
-    robIII.id = 1606;
+    robIII.id = 292;
     robIII.title = '打家劫舍 III';
     robIII.description = '小偷又发现了一个新的可行窃的地区。这个地区只有一个入口，我们称之为 root 。除了 root 之外，每栋房子有且只有一个“父“房子与之相连。一番侦察之后，聪明的小偷意识到“这个地方的所有房屋的排列类似于一棵二叉树”。 如果 两个直接相连的房子在同一天晚上被打劫 ，房屋将自动报警。给定二叉树的 root 。返回 在不触动警报的情况下 ，小偷能够盗取的最高金额 。';
     robIII.difficulty = ProblemDifficulty.MEDIUM;
@@ -6046,7 +6030,7 @@ public:
 
     // 1607. 零钱兑换 II（LeetCode 518）
     const change = new ProblemModel();
-    change.id = 1607;
+    change.id = 293;
     change.title = '零钱兑换 II';
     change.description = '给你一个整数数组 coins 表示不同面额的硬币，另给一个整数 amount 表示总金额。请你计算并返回可以凑成总金额的硬币组合数。如果任何硬币组合都无法凑出总金额，返回 0 。假设每一种面额的硬币有无限个。 题目数据保证结果符合 32 位带符号整数。';
     change.difficulty = ProblemDifficulty.MEDIUM;
@@ -6063,7 +6047,7 @@ public:
 
     // 1608. 合并区间（LeetCode 56）
     const merge = new ProblemModel();
-    merge.id = 1608;
+    merge.id = 294;
     merge.title = '合并区间';
     merge.description = '以数组 intervals 表示若干个区间的集合，其中单个区间为 intervals[i] = [starti, endi] 。请你合并所有重叠的区间，并返回 一个不重叠的区间数组，该数组需恰好覆盖输入中的所有区间 。';
     merge.difficulty = ProblemDifficulty.MEDIUM;
@@ -6080,7 +6064,7 @@ public:
 
     // 1609. 子集 II（LeetCode 90）
     const subsetsWithDup = new ProblemModel();
-    subsetsWithDup.id = 1609;
+    subsetsWithDup.id = 295;
     subsetsWithDup.title = '子集 II';
     subsetsWithDup.description = '给你一个整数数组 nums ，其中可能包含重复元素，请你返回该数组所有可能的子集（幂集）。解集 不能 包含重复的子集。返回的解集中，子集可以按 任意顺序 排列。';
     subsetsWithDup.difficulty = ProblemDifficulty.MEDIUM;
@@ -6097,7 +6081,7 @@ public:
 
     // 1610. 目标和（LeetCode 494）
     const findTargetSumWays = new ProblemModel();
-    findTargetSumWays.id = 1610;
+    findTargetSumWays.id = 296;
     findTargetSumWays.title = '目标和';
     findTargetSumWays.description = '给你一个整数数组 nums 和一个整数 target 。向数组中的每个整数前添加 \'+\' 或 \'-\' ，然后串联起所有整数，可以构造一个 表达式 。例如，nums = [2, 1] ，可以在 2 前添加 \'+\' ，在 1 前添加 \'-\' ，得到表达式 "+2-1" 。返回可以通过上述方法构造的、运算结果等于 target 的不同 表达式 的数目。';
     findTargetSumWays.difficulty = ProblemDifficulty.MEDIUM;
@@ -6114,7 +6098,7 @@ public:
 
     // 1611. 滑动窗口最大值（LeetCode 239）
     const maxSlidingWindow = new ProblemModel();
-    maxSlidingWindow.id = 1611;
+    maxSlidingWindow.id = 297;
     maxSlidingWindow.title = '滑动窗口最大值';
     maxSlidingWindow.description = '给你一个整数数组 nums，有一个大小为 k 的滑动窗口从数组的最左侧移动到数组的最右侧。你只可以看到在滑动窗口内的 k 个数字。滑动窗口每次只向右移动一位。返回 滑动窗口中的最大值 。';
     maxSlidingWindow.difficulty = ProblemDifficulty.HARD;
@@ -6131,7 +6115,7 @@ public:
 
     // 1612. 最长递增子序列（LeetCode 300）
     const lengthOfLIS = new ProblemModel();
-    lengthOfLIS.id = 1612;
+    lengthOfLIS.id = 298;
     lengthOfLIS.title = '最长递增子序列';
     lengthOfLIS.description = '给你一个整数数组 nums ，找到其中最长严格递增子序列的长度。子序列 是由数组派生而来的序列，删除（或不删除）数组中的元素而不改变其余元素的顺序。例如，[3,6,2,7] 是数组 [0,3,1,6,2,2,7] 的子序列。';
     lengthOfLIS.difficulty = ProblemDifficulty.MEDIUM;
@@ -6148,7 +6132,7 @@ public:
 
     // 1613. 二叉树的直径（LeetCode 543）
     const diameterOfBinaryTree = new ProblemModel();
-    diameterOfBinaryTree.id = 1613;
+    diameterOfBinaryTree.id = 299;
     diameterOfBinaryTree.title = '二叉树的直径';
     diameterOfBinaryTree.description = '给定一棵二叉树，你需要计算它的直径长度。一棵二叉树的直径长度是任意两个结点路径长度中的最大值。这条路径可能穿过也可能不穿过根结点。';
     diameterOfBinaryTree.difficulty = ProblemDifficulty.EASY;
@@ -6165,7 +6149,7 @@ public:
 
     // 1614. 用栈实现队列（LeetCode 232）
     const MyQueue = new ProblemModel();
-    MyQueue.id = 1614;
+    MyQueue.id = 300;
     MyQueue.title = '用栈实现队列';
     MyQueue.description = '请你仅使用两个栈实现先入先出队列。队列应当支持一般队列支持的所有操作（push、pop、peek、empty）：实现 MyQueue 类：void push(int x) 将元素 x 推到队列的末尾；int pop() 从队列的开头移除并返回元素；int peek() 返回队列开头的元素；boolean empty() 如果队列为空，返回 true ，否则返回 false 。说明：你 只能 使用标准的栈操作 —— 也就是只有 push to top, peek/pop from top, size, 和 is empty 操作是合法的。你所使用的语言也许不支持栈。你可以使用 list 或 deque（双端队列）来模拟一个栈，只要是标准的栈操作即可。';
     MyQueue.difficulty = ProblemDifficulty.EASY;
@@ -6182,7 +6166,7 @@ public:
 
     // 1615. 用队列实现栈（LeetCode 225）
     const MyStack = new ProblemModel();
-    MyStack.id = 1615;
+    MyStack.id = 301;
     MyStack.title = '用队列实现栈';
     MyStack.description = '请你仅使用两个队列实现一个后入先出（LIFO）的栈，并支持普通栈的全部四种操作（push、top、pop 和 empty）。实现 MyStack 类：void push(int x) 将元素 x 压入栈顶。int pop() 移除并返回栈顶元素。int top() 返回栈顶元素。boolean empty() 如果栈是空的，返回 true ；否则，返回 false 。注意：你只能使用队列的基本操作 —— 也就是 push to back、peek/pop from front、size 和 is empty 这些操作。你所使用的语言也许不支持队列。你可以使用 list （列表）或者 deque（双端队列）来模拟一个队列 , 只要是标准的队列操作即可。';
     MyStack.difficulty = ProblemDifficulty.EASY;
@@ -6199,7 +6183,7 @@ public:
 
     // 1616. 字符串相加（LeetCode 415）
     const addStrings = new ProblemModel();
-    addStrings.id = 1616;
+    addStrings.id = 302;
     addStrings.title = '字符串相加';
     addStrings.description = '给定两个字符串形式的非负整数 num1 和 num2 ，计算它们的和并同样以字符串形式返回。你不能使用任何内建的用于处理大整数的库（比如 BigInteger）， 也不能直接将输入的字符串转换为整数形式。';
     addStrings.difficulty = ProblemDifficulty.EASY;
@@ -6216,7 +6200,7 @@ public:
 
     // 1617. 两数相加 II（LeetCode 445）
     const addTwoNumbersII = new ProblemModel();
-    addTwoNumbersII.id = 1617;
+    addTwoNumbersII.id = 303;
     addTwoNumbersII.title = '两数相加 II';
     addTwoNumbersII.description = '给你两个 非空 链表来代表两个非负整数。数字最高位位于链表开始位置。它们的每个节点只存储一位数字。将这两数相加会返回一个新的链表。你可以假设除了数字 0 之外，这两个数字都不会以零开头。';
     addTwoNumbersII.difficulty = ProblemDifficulty.MEDIUM;
@@ -6233,7 +6217,7 @@ public:
 
     // 1618. 字符串相乘（LeetCode 43）
     const multiply = new ProblemModel();
-    multiply.id = 1618;
+    multiply.id = 304;
     multiply.title = '字符串相乘';
     multiply.description = '给定两个以字符串形式表示的非负整数 num1 和 num2，返回 num1 和 num2 的乘积，它们的乘积也表示为字符串形式。注意：不能使用任何内置的 BigInteger 库或直接将输入转换为整数。';
     multiply.difficulty = ProblemDifficulty.MEDIUM;
@@ -6250,7 +6234,7 @@ public:
 
     // 1619. 路径总和 III（LeetCode 437）
     const pathSumIII = new ProblemModel();
-    pathSumIII.id = 1619;
+    pathSumIII.id = 305;
     pathSumIII.title = '路径总和 III';
     pathSumIII.description = '给定一个二叉树的根节点 root ，和一个整数 targetSum ，求该二叉树里节点值之和等于 targetSum 的 路径 的数目。路径 不需要从根节点开始，也不需要在叶子节点结束，但是路径方向必须是向下的（只能从父节点到子节点）。';
     pathSumIII.difficulty = ProblemDifficulty.MEDIUM;
@@ -6267,7 +6251,7 @@ public:
 
     // 1620. 三数之和（LeetCode 15）
     const threeSum = new ProblemModel();
-    threeSum.id = 1620;
+    threeSum.id = 306;
     threeSum.title = '三数之和';
     threeSum.description = '给你一个包含 n 个整数的数组 nums，判断 nums 中是否存在三个元素 a，b，c ，使得 a + b + c = 0 ？请你找出所有和为 0 且不重复的三元组。注意：答案中不可以包含重复的三元组。';
     threeSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -6284,7 +6268,7 @@ public:
 
     // 1622. 移除链表元素（LeetCode 203）
     const removeElements = new ProblemModel();
-    removeElements.id = 1622;
+    removeElements.id = 307;
     removeElements.title = '移除链表元素';
     removeElements.description = '给你一个链表的头节点 head 和一个整数 val ，请你删除链表中所有满足 Node.val == val 的节点，并返回 新的头节点 。';
     removeElements.difficulty = ProblemDifficulty.EASY;
@@ -6301,7 +6285,7 @@ public:
 
     // 1623. 反转链表 II（LeetCode 92）
     const reverseBetween = new ProblemModel();
-    reverseBetween.id = 1623;
+    reverseBetween.id = 308;
     reverseBetween.title = '反转链表 II';
     reverseBetween.description = '给你单链表的头指针 head 和两个整数 left 和 right ，其中 left <= right 。请你反转从位置 left 到位置 right 的链表节点，返回 反转后的链表 。';
     reverseBetween.difficulty = ProblemDifficulty.MEDIUM;
@@ -6318,7 +6302,7 @@ public:
 
     // 1624. 环形链表（LeetCode 141）
     const hasCycle = new ProblemModel();
-    hasCycle.id = 1624;
+    hasCycle.id = 309;
     hasCycle.title = '环形链表';
     hasCycle.description = '给你一个链表的头节点 head ，判断链表中是否有环。如果链表中有某个节点，可以通过连续跟踪 next 指针再次到达，则链表中存在环。 为了表示给定链表中的环，评测系统内部使用整数 pos 来表示链表尾连接到链表中的位置（索引从 0 开始）。注意：pos 不作为参数进行传递 。仅仅是为了标识链表的实际情况。如果链表中存在环，则返回 true 。 否则，返回 false 。';
     hasCycle.difficulty = ProblemDifficulty.EASY;
@@ -6335,7 +6319,7 @@ public:
 
     // 1625. 环形链表 II（LeetCode 142）
     const detectCycle = new ProblemModel();
-    detectCycle.id = 1625;
+    detectCycle.id = 310;
     detectCycle.title = '环形链表 II';
     detectCycle.description = '给定一个链表的头节点  head ，返回链表开始入环的第一个节点。 如果链表无环，则返回 null。如果链表中有某个节点，可以通过连续跟踪 next 指针再次到达，则链表中存在环。 为了表示给定链表中的环，评测系统内部使用整数 pos 来表示链表尾连接到链表中的位置（索引从 0 开始）。如果 pos 是 -1，则在该链表中没有环。注意：pos 不作为参数进行传递，仅仅是为了标识链表的实际情况。不允许修改 链表。';
     detectCycle.difficulty = ProblemDifficulty.MEDIUM;
@@ -6352,7 +6336,7 @@ public:
 
     // 1626. 相交链表（LeetCode 160）
     const getIntersectionNode = new ProblemModel();
-    getIntersectionNode.id = 1626;
+    getIntersectionNode.id = 311;
     getIntersectionNode.title = '相交链表';
     getIntersectionNode.description = '给你两个单链表的头节点 headA 和 headB ，请你找出并返回两个单链表相交的起始节点。如果两个链表不存在相交节点，返回 null 。图示两个链表在节点 c1 开始相交：题目数据 保证 整个链式结构中不存在环。注意，函数返回结果后，链表必须 保持其原始结构 。';
     getIntersectionNode.difficulty = ProblemDifficulty.EASY;
@@ -6369,7 +6353,7 @@ public:
 
     // 1627. 二叉搜索树中的搜索（LeetCode 700）
     const searchBST = new ProblemModel();
-    searchBST.id = 1627;
+    searchBST.id = 312;
     searchBST.title = '二叉搜索树中的搜索';
     searchBST.description = '给定二叉搜索树（BST）的根节点 root 和一个整数值 val。你需要在 BST 中找到节点值等于 val 的节点。返回以该节点为根的子树。如果节点不存在，则返回 null 。';
     searchBST.difficulty = ProblemDifficulty.EASY;
@@ -6387,7 +6371,7 @@ public:
 
     // 1629. 删除二叉搜索树中的节点（LeetCode 450）
     const deleteNode = new ProblemModel();
-    deleteNode.id = 1629;
+    deleteNode.id = 313;
     deleteNode.title = '删除二叉搜索树中的节点';
     deleteNode.description = '给定一个二叉搜索树的根节点 root 和一个值 key，删除二叉搜索树中的 key 对应的节点，并保证二叉搜索树的性质不变。返回二叉搜索树（有可能被更新）的根节点的引用。一般来说，删除节点可分为两个步骤：1. 首先找到需要删除的节点；2. 如果找到了，删除它。';
     deleteNode.difficulty = ProblemDifficulty.MEDIUM;
@@ -6404,7 +6388,7 @@ public:
 
     // 1630. 实现 Trie (前缀树)（LeetCode 208）
     const Trie = new ProblemModel();
-    Trie.id = 1630;
+    Trie.id = 314;
     Trie.title = '实现 Trie (前缀树)';
     Trie.description = 'Trie（发音类似 "try"）或者说 前缀树 是一种树形数据结构，用于高效地存储和检索字符串数据集中的键。这一数据结构有相当多的应用情景，例如自动补完和拼写检查。请你实现 Trie 类：Trie() 初始化前缀树对象。void insert(String word) 向前缀树中插入字符串 word 。boolean search(String word) 如果字符串 word 在前缀树中，返回 true（即，在检索之前已经插入）；否则，返回 false 。boolean startsWith(String prefix) 如果之前已经插入的字符串 word 的前缀之一为 prefix ，返回 true ；否则，返回 false 。';
     Trie.difficulty = ProblemDifficulty.MEDIUM;
@@ -6420,7 +6404,7 @@ public:
     problems.push(Trie);
     // 1631. 爬楼梯（LeetCode 70）
     const climbStairs = new ProblemModel();
-    climbStairs.id = 1631;
+    climbStairs.id = 315;
     climbStairs.title = '爬楼梯';
     climbStairs.description = '假设你正在爬楼梯。需要 n 阶你才能到达楼顶。每次你可以爬 1 或 2 个台阶。你有多少种不同的方法可以爬到楼顶呢？';
     climbStairs.difficulty = ProblemDifficulty.EASY;
@@ -6437,7 +6421,7 @@ public:
 
     // 1632. 买卖股票的最佳时机（LeetCode 121）
     const maxProfitI = new ProblemModel();
-    maxProfitI.id = 1632;
+    maxProfitI.id = 316;
     maxProfitI.title = '买卖股票的最佳时机';
     maxProfitI.description = '给定一个数组 prices ，它的第 i 个元素 prices[i] 表示一支给定股票第 i 天的价格。你只能选择 某一天 买入这只股票，并选择在 未来的某一个不同的日子 卖出该股票。设计一个算法来计算你所能获取的最大利润。返回你可以从这笔交易中获取的最大利润。如果你不能获取任何利润，返回 0 。';
     maxProfitI.difficulty = ProblemDifficulty.EASY;
@@ -6454,7 +6438,7 @@ public:
 
     // 1633. 买卖股票的最佳时机 II（LeetCode 122）
     const maxProfitII = new ProblemModel();
-    maxProfitII.id = 1633;
+    maxProfitII.id = 317;
     maxProfitII.title = '买卖股票的最佳时机 II';
     maxProfitII.description = '给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。在每一天，你可以决定是否购买和/或出售股票。你在任何时候 最多 只能持有 一股 股票。你也可以先购买，然后在 同一天 出售。返回 你能获得的 最大 利润 。';
     maxProfitII.difficulty = ProblemDifficulty.EASY;
@@ -6471,7 +6455,7 @@ public:
 
     // 1634. 有效的括号（LeetCode 20）
     const isValid = new ProblemModel();
-    isValid.id = 1634;
+    isValid.id = 318;
     isValid.title = '有效的括号';
     isValid.description = '给定一个只包括 \'(\'，\')\'，\'{\'，\'}\'，\'[\'，\']\' 的字符串 s ，判断字符串是否有效。有效字符串需满足：1. 左括号必须用相同类型的右括号闭合。2. 左括号必须以正确的顺序闭合。';
     isValid.difficulty = ProblemDifficulty.EASY;
@@ -6488,7 +6472,7 @@ public:
 
     // 1635. 合并两个有序链表（LeetCode 21）
     const mergeTwoLists = new ProblemModel();
-    mergeTwoLists.id = 1635;
+    mergeTwoLists.id = 319;
     mergeTwoLists.title = '合并两个有序链表';
     mergeTwoLists.description = '将两个升序链表合并为一个新的 升序 链表并返回。新链表是通过拼接给定的两个链表的所有节点组成的。';
     mergeTwoLists.difficulty = ProblemDifficulty.EASY;
@@ -6505,7 +6489,7 @@ public:
 
     // 1637. 二叉树的最大深度（LeetCode 104）
     const maxDepth = new ProblemModel();
-    maxDepth.id = 1637;
+    maxDepth.id = 320;
     maxDepth.title = '二叉树的最大深度';
     maxDepth.description = '给定一个二叉树，找出其最大深度。二叉树的深度为根节点到最远叶子节点的最长路径上的节点数。说明: 叶子节点是指没有子节点的节点。';
     maxDepth.difficulty = ProblemDifficulty.EASY;
@@ -6522,7 +6506,7 @@ public:
 
     // 1638. 对称二叉树（LeetCode 101）
     const isSymmetric = new ProblemModel();
-    isSymmetric.id = 1638;
+    isSymmetric.id = 321;
     isSymmetric.title = '对称二叉树';
     isSymmetric.description = '给你一个二叉树的根节点 root ， 检查它是否轴对称。';
     isSymmetric.difficulty = ProblemDifficulty.EASY;
@@ -6539,7 +6523,7 @@ public:
 
     // 1640. 二叉树的最近公共祖先（LeetCode 236）
     const lowestCommonAncestor = new ProblemModel();
-    lowestCommonAncestor.id = 1640;
+    lowestCommonAncestor.id = 322;
     lowestCommonAncestor.title = '二叉树的最近公共祖先';
     lowestCommonAncestor.description = '给定一个二叉树, 找到该树中两个指定节点的最近公共祖先。百度百科中最近公共祖先的定义为：“对于有根树 T 的两个节点 p、q，最近公共祖先表示为一个节点 x，满足 x 是 p、q 的祖先且 x 的深度尽可能大（一个节点也可以是它自己的祖先）。”';
     lowestCommonAncestor.difficulty = ProblemDifficulty.MEDIUM;
@@ -6556,7 +6540,7 @@ public:
 
     // 1641. 二叉搜索树的最近公共祖先（LeetCode 235）
     const lowestCommonAncestorBST = new ProblemModel();
-    lowestCommonAncestorBST.id = 1641;
+    lowestCommonAncestorBST.id = 323;
     lowestCommonAncestorBST.title = '二叉搜索树的最近公共祖先';
     lowestCommonAncestorBST.description = '给定一个二叉搜索树, 找到该树中两个指定节点的最近公共祖先。百度百科中最近公共祖先的定义为：“对于有根树 T 的两个节点 p、q，最近公共祖先表示为一个节点 x，满足 x 是 p、q 的祖先且 x 的深度尽可能大（一个节点也可以是它自己的祖先）。” 二叉搜索树有以下特性：节点的左子树只包含小于当前节点的数。节点的右子树只包含大于当前节点的数。所有左子树和右子树自身也是二叉搜索树。';
     lowestCommonAncestorBST.difficulty = ProblemDifficulty.EASY;
@@ -6573,7 +6557,7 @@ public:
 
     // 1642. 路径总和（LeetCode 112）
     const hasPathSum = new ProblemModel();
-    hasPathSum.id = 1642;
+    hasPathSum.id = 324;
     hasPathSum.title = '路径总和';
     hasPathSum.description = '给你二叉树的根节点 root 和一个表示目标和的整数 targetSum 。判断该树中是否存在 根节点到叶子节点 的路径，这条路径上所有节点值相加等于目标和 targetSum 。如果存在，返回 true ；否则，返回 false 。叶子节点 是指没有子节点的节点。';
     hasPathSum.difficulty = ProblemDifficulty.EASY;
@@ -6590,7 +6574,7 @@ public:
 
     // 1643. 二叉树的所有路径（LeetCode 257）
     const binaryTreePaths = new ProblemModel();
-    binaryTreePaths.id = 1643;
+    binaryTreePaths.id = 325;
     binaryTreePaths.title = '二叉树的所有路径';
     binaryTreePaths.description = '给你一个二叉树的根节点 root ，按 任意顺序 ，返回所有从根节点到叶子节点的路径。叶子节点 是指没有子节点的节点。';
     binaryTreePaths.difficulty = ProblemDifficulty.EASY;
@@ -6607,7 +6591,7 @@ public:
 
     // 1644. 翻转二叉树（LeetCode 226）
     const invertTree = new ProblemModel();
-    invertTree.id = 1644;
+    invertTree.id = 326;
     invertTree.title = '翻转二叉树';
     invertTree.description = '给你一棵二叉树的根节点 root ，翻转这棵二叉树，并返回其根节点。';
     invertTree.difficulty = ProblemDifficulty.EASY;
@@ -6624,7 +6608,7 @@ public:
 
     // 1645. 相同的树（LeetCode 100）
     const isSameTree = new ProblemModel();
-    isSameTree.id = 1645;
+    isSameTree.id = 327;
     isSameTree.title = '相同的树';
     isSameTree.description = '给你两棵二叉树的根节点 p 和 q ，编写一个函数来检验这两棵树是否相同。如果两个树在结构上相同，并且节点具有相同的值，则认为它们是相同的。';
     isSameTree.difficulty = ProblemDifficulty.EASY;
@@ -6641,7 +6625,7 @@ public:
 
     // 1646. 对称的二叉树（LeetCode 剑指 Offer 28）
     const isSymmetricTree = new ProblemModel();
-    isSymmetricTree.id = 1646;
+    isSymmetricTree.id = 328;
     isSymmetricTree.title = '对称的二叉树';
     isSymmetricTree.description = '请实现一个函数，用来判断一棵二叉树是不是对称的。如果一棵二叉树和它的镜像一样，那么它是对称的。';
     isSymmetricTree.difficulty = ProblemDifficulty.EASY;
@@ -6659,7 +6643,7 @@ public:
 
     // 1648. 平衡二叉树（LeetCode 110）
     const isBalanced = new ProblemModel();
-    isBalanced.id = 1648;
+    isBalanced.id = 329;
     isBalanced.title = '平衡二叉树';
     isBalanced.description = '给定一个二叉树，判断它是否是高度平衡的二叉树。本题中，一棵高度平衡二叉树定义为：一个二叉树每个节点 的左右两个子树的高度差的绝对值不超过 1 。';
     isBalanced.difficulty = ProblemDifficulty.EASY;
@@ -6676,7 +6660,7 @@ public:
 
     // 1649. 二叉树的最小深度（LeetCode 111）
     const minDepth = new ProblemModel();
-    minDepth.id = 1649;
+    minDepth.id = 330;
     minDepth.title = '二叉树的最小深度';
     minDepth.description = '给定一个二叉树，找出其最小深度。最小深度是从根节点到最近叶子节点的最短路径上的节点数量。说明：叶子节点是指没有子节点的节点。';
     minDepth.difficulty = ProblemDifficulty.EASY;
@@ -6693,7 +6677,7 @@ public:
 
     // 1650. 左叶子之和（LeetCode 404）
     const sumOfLeftLeaves = new ProblemModel();
-    sumOfLeftLeaves.id = 1650;
+    sumOfLeftLeaves.id = 331;
     sumOfLeftLeaves.title = '左叶子之和';
     sumOfLeftLeaves.description = '给定二叉树的根节点 root ，返回所有左叶子之和。';
     sumOfLeftLeaves.difficulty = ProblemDifficulty.EASY;
@@ -6711,7 +6695,7 @@ public:
 
     // 1652. 二叉搜索树的范围和（LeetCode 938）
     const rangeSumBST = new ProblemModel();
-    rangeSumBST.id = 1652;
+    rangeSumBST.id = 332;
     rangeSumBST.title = '二叉搜索树的范围和';
     rangeSumBST.description = '给定二叉搜索树的根结点 root，返回值位于范围 [low, high] 之间的所有结点的值的和。';
     rangeSumBST.difficulty = ProblemDifficulty.EASY;
@@ -6729,7 +6713,7 @@ public:
 
     // 1654. 二叉树中第二小的节点（LeetCode 671）
     const findSecondMinimumValue = new ProblemModel();
-    findSecondMinimumValue.id = 1654;
+    findSecondMinimumValue.id = 333;
     findSecondMinimumValue.title = '二叉树中第二小的节点';
     findSecondMinimumValue.description = '给定一个非空特殊的二叉树，每个节点都是正数，并且每个节点的子节点数量只能为 2 或 0。如果一个节点有两个子节点的话，那么该节点的值等于两个子节点中较小的一个。更正式地说，即 root.val = min(root.left.val, root.right.val) 总成立。找出二叉树中第二小的值。如果第二小的值不存在，输出 -1 。';
     findSecondMinimumValue.difficulty = ProblemDifficulty.EASY;
@@ -6746,7 +6730,7 @@ public:
 
     // 1655. 二叉树的右视图（LeetCode 199）
     const rightSideView = new ProblemModel();
-    rightSideView.id = 1655;
+    rightSideView.id = 334;
     rightSideView.title = '二叉树的右视图';
     rightSideView.description = '给定一个二叉树的 根节点 root，想象自己站在它的右侧，按照从顶部到底部的顺序，返回从右侧所能看到的节点值。';
     rightSideView.difficulty = ProblemDifficulty.MEDIUM;
@@ -6763,7 +6747,7 @@ public:
 
     // 1656. 从前序与中序遍历序列构造二叉树（LeetCode 105）
     const buildTreePreIn = new ProblemModel();
-    buildTreePreIn.id = 1656;
+    buildTreePreIn.id = 335;
     buildTreePreIn.title = '从前序与中序遍历序列构造二叉树';
     buildTreePreIn.description = '给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的先序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。';
     buildTreePreIn.difficulty = ProblemDifficulty.MEDIUM;
@@ -6780,7 +6764,7 @@ public:
 
     // 1657. 从中序与后序遍历序列构造二叉树（LeetCode 106）
     const buildTreeInPost = new ProblemModel();
-    buildTreeInPost.id = 1657;
+    buildTreeInPost.id = 336;
     buildTreeInPost.title = '从中序与后序遍历序列构造二叉树';
     buildTreeInPost.description = '给定两个整数数组 inorder 和 postorder ，其中 inorder 是二叉树的中序遍历， postorder 是同一棵树的后序遍历，请你构造并返回这颗 二叉树 。';
     buildTreeInPost.difficulty = ProblemDifficulty.MEDIUM;
@@ -6797,7 +6781,7 @@ public:
 
     // 1658. 把二叉搜索树转换为累加树（LeetCode 538）
     const convertBST = new ProblemModel();
-    convertBST.id = 1658;
+    convertBST.id = 337;
     convertBST.title = '把二叉搜索树转换为累加树';
     convertBST.description = '给出二叉 搜索 树的根节点，该树的节点值各不相同，请你将其转换为累加树（Greater Sum Tree），使每个节点 node 的新值等于原树中大于或等于 node.val 的值之和。提醒一下，二叉搜索树满足下列约束条件：节点的左子树仅包含键 小于 节点键的节点。节点的右子树仅包含键 大于 节点键的节点。左右子树也必须是二叉搜索树。';
     convertBST.difficulty = ProblemDifficulty.MEDIUM;
@@ -6814,7 +6798,7 @@ public:
 
     // 1659. 二叉搜索树迭代器（LeetCode 173）
     const BSTIterator = new ProblemModel();
-    BSTIterator.id = 1659;
+    BSTIterator.id = 338;
     BSTIterator.title = '二叉搜索树迭代器';
     BSTIterator.description = '实现一个二叉搜索树迭代器类BSTIterator ，表示一个按中序遍历二叉搜索树（BST）的迭代器：BSTIterator(TreeNode root) 初始化 BSTIterator 类的一个对象。BST 的根节点会作为构造函数的参数传入。指针初始位置在 BST 中最左的元素处。boolean hasNext() 如果向指针右侧遍历存在数字，则返回 true ；否则返回 false 。int next() 将指针向右移动，然后返回指针处的数字。注意：指针初始位置在 BST 中最左的元素处。你可以假设 next() 调用总是有效的，也就是说，当调用 next() 时，BST 的中序遍历中至少存在一个下一个数字。';
     BSTIterator.difficulty = ProblemDifficulty.MEDIUM;
@@ -6831,7 +6815,7 @@ public:
 
     // 1660. 二叉树的序列化与反序列化（LeetCode 297）
     const Codec = new ProblemModel();
-    Codec.id = 1660;
+    Codec.id = 339;
     Codec.title = '二叉树的序列化与反序列化';
     Codec.description = '序列化是将一个数据结构或者对象转换为连续的比特位的操作，进而可以将转换后的数据存储在一个文件或者内存中，同时也可以通过网络传输到另一个计算机环境，采取相反方式重构得到原数据。请设计一个算法来实现二叉树的序列化与反序列化。这里不限定你的序列 / 反序列化算法执行逻辑，你只需要保证一个二叉树可以被序列化为一个字符串并且将这个字符串反序列化为原始的树结构。';
     Codec.difficulty = ProblemDifficulty.HARD;
@@ -6848,7 +6832,7 @@ public:
 
     // 1662. 寻找峰值（LeetCode 162）
     const findPeakElement = new ProblemModel();
-    findPeakElement.id = 1662;
+    findPeakElement.id = 340;
     findPeakElement.title = '寻找峰值';
     findPeakElement.description = '峰值元素是指其值严格大于左右相邻值的元素。给你一个整数数组 nums，找到峰值元素并返回其索引。数组可能包含多个峰值，在这种情况下，返回 任何一个峰值 所在位置即可。你可以假设 nums[-1] = nums[n] = -∞ 。你必须实现时间复杂度为 O(log n) 的算法来解决此问题。';
     findPeakElement.difficulty = ProblemDifficulty.MEDIUM;
@@ -6865,7 +6849,7 @@ public:
 
     // 1663. 搜索旋转排序数组（LeetCode 33）
     const searchRotated = new ProblemModel();
-    searchRotated.id = 1663;
+    searchRotated.id = 341;
     searchRotated.title = '搜索旋转排序数组';
     searchRotated.description = '整数数组 nums 按升序排列，数组中的值 互不相同 。在传递给函数之前，nums 在预先未知的某个下标 k（0 <= k < nums.length）上进行了 旋转，使数组变为 [nums[k], nums[k+1], ..., nums[n-1], nums[0], nums[1], ..., nums[k-1]]（下标 从 0 开始 计数）。例如， [0,1,2,4,5,6,7] 在下标 3 处经旋转后可能变为 [4,5,6,7,0,1,2] 。给你 旋转后 的数组 nums 和一个整数 target ，如果 nums 中存在这个目标值 target ，则返回它的下标，否则返回 -1 。你必须设计一个时间复杂度为 O(log n) 的算法解决此问题。';
     searchRotated.difficulty = ProblemDifficulty.MEDIUM;
@@ -6882,7 +6866,7 @@ public:
 
     // 1664. 搜索二维矩阵（LeetCode 74）
     const searchMatrix = new ProblemModel();
-    searchMatrix.id = 1664;
+    searchMatrix.id = 342;
     searchMatrix.title = '搜索二维矩阵';
     searchMatrix.description = '编写一个高效的算法来判断 m x n 矩阵中，是否存在一个目标值。该矩阵具有如下特性：每行中的整数从左到右按升序排列。每行的第一个整数大于前一行的最后一个整数。';
     searchMatrix.difficulty = ProblemDifficulty.MEDIUM;
@@ -6899,7 +6883,7 @@ public:
 
     // 1665. 在排序数组中查找元素的第一个和最后一个位置（LeetCode 34）
     const searchRange = new ProblemModel();
-    searchRange.id = 1665;
+    searchRange.id = 343;
     searchRange.title = '在排序数组中查找元素的第一个和最后一个位置';
     searchRange.description = '给你一个按照非递减顺序排列的整数数组 nums，和一个目标值 target。请你找出给定目标值在数组中的开始位置和结束位置。如果数组中不存在目标值 target，返回 [-1, -1]。你必须设计并实现时间复杂度为 O(log n) 的算法解决此问题。';
     searchRange.difficulty = ProblemDifficulty.MEDIUM;
@@ -6916,7 +6900,7 @@ public:
 
     // 1666. 多数元素（LeetCode 169）
     const majorityElement = new ProblemModel();
-    majorityElement.id = 1666;
+    majorityElement.id = 344;
     majorityElement.title = '多数元素';
     majorityElement.description = '给定一个大小为 n 的数组 nums ，返回其中的多数元素。多数元素是指在数组中出现次数 大于 ⌊ n/2 ⌋ 的元素。你可以假设数组是非空的，并且给定的数组总是存在多数元素。';
     majorityElement.difficulty = ProblemDifficulty.EASY;
@@ -6933,7 +6917,7 @@ public:
 
     // 1667. 缺失的第一个正数（LeetCode 41）
     const firstMissingPositive = new ProblemModel();
-    firstMissingPositive.id = 1667;
+    firstMissingPositive.id = 345;
     firstMissingPositive.title = '缺失的第一个正数';
     firstMissingPositive.description = '给你一个未排序的整数数组 nums ，请你找出其中没有出现的最小的正整数。请你实现时间复杂度为 O(n) 并且只使用常数级别额外空间的解决方案。';
     firstMissingPositive.difficulty = ProblemDifficulty.HARD;
@@ -6950,7 +6934,7 @@ public:
 
     // 1668. 寻找重复数（LeetCode 287）
     const findDuplicate = new ProblemModel();
-    findDuplicate.id = 1668;
+    findDuplicate.id = 346;
     findDuplicate.title = '寻找重复数';
     findDuplicate.description = '给定一个包含 n + 1 个整数的数组 nums ，其数字都在 [1, n] 范围内（包括 1 和 n），可知至少存在一个重复的整数。假设 nums 只有 一个重复的整数 ，找出 这个重复的数 。你设计的解决方案必须 不修改 数组 nums 且只用常量级 O(1) 的额外空间。';
     findDuplicate.difficulty = ProblemDifficulty.MEDIUM;
@@ -6967,7 +6951,7 @@ public:
 
     // 1670. 移除元素（LeetCode 27）
     const removeElement = new ProblemModel();
-    removeElement.id = 1670;
+    removeElement.id = 347;
     removeElement.title = '移除元素';
     removeElement.description = '给你一个数组 nums 和一个值 val，你需要 原地 移除所有数值等于 val 的元素，并返回移除后数组的新长度。不要使用额外的数组空间，你必须仅使用 O(1) 额外空间并 原地 修改输入数组。元素的顺序可以改变。你不需要考虑数组中超出新长度后面的元素。';
     removeElement.difficulty = ProblemDifficulty.EASY;
@@ -6984,7 +6968,7 @@ public:
 
     // 1671. 移除重复元素（LeetCode 26）
     const removeDuplicates = new ProblemModel();
-    removeDuplicates.id = 1671;
+    removeDuplicates.id = 348;
     removeDuplicates.title = '移除重复元素';
     removeDuplicates.description = '给你一个 升序排列 的数组 nums ，请你 原地 删除重复出现的元素，使每个元素 只出现一次 ，返回删除后数组的新长度。元素的 相对顺序 应该保持 一致 。由于在某些语言中不能改变数组的长度，所以必须将结果放在数组nums的第一部分。更规范地说，如果在删除重复项之后有 k 个元素，那么 nums 的前 k 个元素应该保存最终结果。不需要考虑数组中超出新长度后面的元素。';
     removeDuplicates.difficulty = ProblemDifficulty.EASY;
@@ -7001,7 +6985,7 @@ public:
 
     // 1672. 移除重复元素 II（LeetCode 80）
     const removeDuplicatesII = new ProblemModel();
-    removeDuplicatesII.id = 1672;
+    removeDuplicatesII.id = 349;
     removeDuplicatesII.title = '移除重复元素 II';
     removeDuplicatesII.description = '给你一个有序数组 nums ，请你 原地 删除重复出现的元素，使得出现次数超过两次的元素只出现两次 ，返回删除后数组的新长度。不要使用额外的数组空间，你必须在 原地 修改输入数组 并在使用 O(1) 额外空间的条件下完成。';
     removeDuplicatesII.difficulty = ProblemDifficulty.MEDIUM;
@@ -7018,7 +7002,7 @@ public:
 
     // 1673. 移动零（LeetCode 283）
     const moveZeroes = new ProblemModel();
-    moveZeroes.id = 1673;
+    moveZeroes.id = 350;
     moveZeroes.title = '移动零';
     moveZeroes.description = '给定一个数组 nums，编写一个函数将所有 0 移动到数组的末尾，同时保持非零元素的相对顺序。请注意 ，必须在不复制数组的情况下原地对数组进行操作。';
     moveZeroes.difficulty = ProblemDifficulty.EASY;
@@ -7035,7 +7019,7 @@ public:
 
     // 1674. 加一（LeetCode 66）
     const plusOne = new ProblemModel();
-    plusOne.id = 1674;
+    plusOne.id = 351;
     plusOne.title = '加一';
     plusOne.description = '给定一个由 整数 组成的 非空 数组所表示的非负整数，在该数的基础上加一。最高位数字存放在数组的首位， 数组中每个元素只存储单个数字。你可以假设除了整数 0 之外，这个整数不会以零开头。';
     plusOne.difficulty = ProblemDifficulty.EASY;
@@ -7052,7 +7036,7 @@ public:
 
     // 1675. 合并两个有序数组（LeetCode 88）
     const mergeArrays = new ProblemModel();
-    mergeArrays.id = 1675;
+    mergeArrays.id = 352;
     mergeArrays.title = '合并两个有序数组';
     mergeArrays.description = '给你两个按 非递减顺序 排列的整数数组 nums1 和 nums2，另有两个整数 m 和 n ，分别表示 nums1 和 nums2 中的元素数目。请你 合并 nums2 到 nums1 中，使合并后的数组同样按 非递减顺序 排列。注意：最终，合并后数组不应由函数返回，而是存储在数组 nums1 中。为了应对这种情况，nums1 的初始长度为 m + n，其中前 m 个元素表示应合并的元素，后 n 个元素为 0 ，应忽略。nums2 的长度为 n 。';
     mergeArrays.difficulty = ProblemDifficulty.EASY;
@@ -7069,7 +7053,7 @@ public:
 
     // 1676. 两数之和（LeetCode 1）
     const twoSum = new ProblemModel();
-    twoSum.id = 1676;
+    twoSum.id = 353;
     twoSum.title = '两数之和';
     twoSum.description = '给定一个整数数组 nums 和一个目标值 target，请你在该数组中找出和为目标值的那 两个 整数，并返回他们的数组下标。你可以假设每种输入只会对应一个答案。但是，数组中同一个元素在答案里不能重复出现。';
     twoSum.difficulty = ProblemDifficulty.EASY;
@@ -7086,7 +7070,7 @@ public:
 
     // 1677. 三数之和（LeetCode 15）- 重复题目，此处为示例延续，实际应避免
     const threeSumAgain = new ProblemModel();
-    threeSumAgain.id = 1677;
+    threeSumAgain.id = 354;
     threeSumAgain.title = '三数之和（重复示例）';
     threeSumAgain.description = '给你一个包含 n 个整数的数组 nums，判断 nums 中是否存在三个元素 a，b，c ，使得 a + b + c = 0 ？请你找出所有和为 0 且不重复的三元组。';
     threeSumAgain.difficulty = ProblemDifficulty.MEDIUM;
@@ -7105,7 +7089,7 @@ public:
     // 一、递归类（17题）
     // 1. 斐波那契数列
     const fibonacci = new ProblemModel();
-    fibonacci.id = 3001;
+    fibonacci.id = 355;
     fibonacci.title = '斐波那契数列';
     fibonacci.description = '斐波那契数列定义为：F(0)=0，F(1)=1，F(n)=F(n-1)+F(n-2)（n≥2）。给定n，用递归求F(n)的值。';
     fibonacci.difficulty = ProblemDifficulty.EASY;
@@ -7122,7 +7106,7 @@ public:
 
     // 2. 阶乘计算
     const factorial = new ProblemModel();
-    factorial.id = 3002;
+    factorial.id = 356;
     factorial.title = '阶乘计算';
     factorial.description = '阶乘定义为n! = n × (n-1) × ... × 1，0! = 1。给定非负整数n，用递归求n!的值。';
     factorial.difficulty = ProblemDifficulty.EASY;
@@ -7139,7 +7123,7 @@ public:
 
     // 3. 汉诺塔问题
     const hanota = new ProblemModel();
-    hanota.id = 3003;
+    hanota.id = 357;
     hanota.title = '汉诺塔问题';
     hanota.description = '有A、B、C三根柱子，A上有n个圆盘（上小下大）。每次只能移动一个圆盘，且大盘不能放在小盘上。用递归实现将所有圆盘从A移到C的步骤。';
     hanota.difficulty = ProblemDifficulty.MEDIUM;
@@ -7156,7 +7140,7 @@ public:
 
     // 4. 反转链表（递归版）
     const reverseListRecursive = new ProblemModel();
-    reverseListRecursive.id = 3004;
+    reverseListRecursive.id = 358;
     reverseListRecursive.title = '反转链表（递归版）';
     reverseListRecursive.description = '给你单链表的头节点head，请用递归方法将链表反转，并返回反转后的链表头节点。';
     reverseListRecursive.difficulty = ProblemDifficulty.MEDIUM;
@@ -7174,7 +7158,7 @@ public:
 
     // 7. 二叉树的中序遍历（递归）
     const inorderTraversal = new ProblemModel();
-    inorderTraversal.id = 3007;
+    inorderTraversal.id = 359;
     inorderTraversal.title = '二叉树的中序遍历（递归）';
     inorderTraversal.description = '给你二叉树的根节点root，返回它节点值的中序遍历（左→根→右）。要求用递归实现。';
     inorderTraversal.difficulty = ProblemDifficulty.EASY;
@@ -7191,7 +7175,7 @@ public:
 
     // 8. 二叉树的后序遍历（递归）
     const postorderTraversal = new ProblemModel();
-    postorderTraversal.id = 3008;
+    postorderTraversal.id = 360;
     postorderTraversal.title = '二叉树的后序遍历（递归）';
     postorderTraversal.description = '给你二叉树的根节点root，返回它节点值的后序遍历（左→右→根）。要求用递归实现。';
     postorderTraversal.difficulty = ProblemDifficulty.EASY;
@@ -7208,7 +7192,7 @@ public:
 
     // 10. 子集（无重复元素）
     const subsets = new ProblemModel();
-    subsets.id = 3010;
+    subsets.id = 361;
     subsets.title = '子集（无重复元素）';
     subsets.description = '给你一个整数数组nums，数组中的元素互不相同。返回该数组所有可能的子集（幂集）。解集不能包含重复的子集。';
     subsets.difficulty = ProblemDifficulty.MEDIUM;
@@ -7225,7 +7209,7 @@ public:
 
     // 12. 组合（从n选k）
     const combine = new ProblemModel();
-    combine.id = 3012;
+    combine.id = 362;
     combine.title = '组合（从n选k）';
     combine.description = '给定两个整数n和k，返回范围[1, n]中所有可能的k个数的组合。你可以按任何顺序返回答案。';
     combine.difficulty = ProblemDifficulty.MEDIUM;
@@ -7240,26 +7224,9 @@ public:
     combine.hint = '通过「控制起始索引」避免重复组合，每次选择的数字必须大于上一个';
     problems.push(combine);
 
-    // 13. 组合总和
-    const combinationSum = new ProblemModel();
-    combinationSum.id = 3013;
-    combinationSum.title = '组合总和';
-    combinationSum.description = '给你一个无重复元素的整数数组candidates和一个目标整数target，找出candidates中可以使数字和为目标数target的所有不同组合。candidates中的数字可以无限制重复被选取。';
-    combinationSum.difficulty = ProblemDifficulty.MEDIUM;
-    combinationSum.category = ProblemCategory.RECURSION;
-    combinationSum.choices = [
-      { id: 'A', text: '排序后递归回溯，每次选择当前或之后的元素（避免重复组合），目标递减至0时加入结果', isCorrect: true },
-      { id: 'B', text: '不排序，递归允许任意选择，最后去重', isCorrect: false },
-      { id: 'C', text: '动态规划，记录每个目标值的组合方式', isCorrect: false },
-      { id: 'D', text: 'BFS层序遍历，每层添加一个元素', isCorrect: false }
-    ];
-    combinationSum.explanation = '回溯解法：①排序数组（便于剪枝）；②递归函数参数为当前组合、起始索引、剩余目标；③遍历元素从start开始（避免重复组合），若元素>剩余目标则跳过（剪枝）；④选择元素加入组合，递归（目标-元素），回溯移除元素。时间复杂度O(S)（S为所有可行解的长度和），空间复杂度O(target)（递归栈深度）。';
-    combinationSum.hint = '「排序+控制起始索引」是去重关键，允许重复选同一元素但需按顺序';
-    problems.push(combinationSum);
-
     // 14. 组合总和II
     const combinationSum2 = new ProblemModel();
-    combinationSum2.id = 3014;
+    combinationSum2.id = 364;
     combinationSum2.title = '组合总和II';
     combinationSum2.description = '给定一个候选人编号的集合candidates和一个目标数target，找出candidates中所有可以使数字和为target的组合。candidates中的每个数字在每个组合中只能使用一次。注意：解集不能包含重复的组合。';
     combinationSum2.difficulty = ProblemDifficulty.MEDIUM;
@@ -7276,7 +7243,7 @@ public:
 
     // 15. 全排列II（有重复元素）
     const permuteUnique = new ProblemModel();
-    permuteUnique.id = 3015;
+    permuteUnique.id = 365;
     permuteUnique.title = '全排列II（有重复元素）';
     permuteUnique.description = '给定一个可包含重复数字的序列nums，按任意顺序返回所有不重复的全排列。';
     permuteUnique.difficulty = ProblemDifficulty.MEDIUM;
@@ -7293,7 +7260,7 @@ public:
 
     // 16. 电话号码的字母组合
     const letterCombinations = new ProblemModel();
-    letterCombinations.id = 3016;
+    letterCombinations.id = 366;
     letterCombinations.title = '电话号码的字母组合';
     letterCombinations.description = '给定一个仅包含数字2-9的字符串，返回所有它能表示的字母组合。答案可以按任意顺序返回。数字到字母的映射与电话按键相同（2→"abc"，3→"def"，...，9→"wxyz"）。';
     letterCombinations.difficulty = ProblemDifficulty.MEDIUM;
@@ -7310,7 +7277,7 @@ public:
 
     // 17. 括号生成
     const generateParenthesis = new ProblemModel();
-    generateParenthesis.id = 3017;
+    generateParenthesis.id = 367;
     generateParenthesis.title = '括号生成';
     generateParenthesis.description = '数字n代表生成括号的对数，请你设计一个函数，用于能够生成所有可能的并且有效的括号组合。';
     generateParenthesis.difficulty = ProblemDifficulty.MEDIUM;
@@ -7328,7 +7295,7 @@ public:
 
     // 19. 前K个高频元素
     const topKFrequent = new ProblemModel();
-    topKFrequent.id = 3019;
+    topKFrequent.id = 368;
     topKFrequent.title = '前K个高频元素';
     topKFrequent.description = '给你一个整数数组nums和一个整数k，请你返回其中出现频率前k高的元素。你可以按任意顺序返回答案。';
     topKFrequent.difficulty = ProblemDifficulty.MEDIUM;
@@ -7345,7 +7312,7 @@ public:
 
     // 20. 数据流中的第K大元素
     const KthLargest = new ProblemModel();
-    KthLargest.id = 3020;
+    KthLargest.id = 369;
     KthLargest.title = '数据流中的第K大元素';
     KthLargest.description = '设计一个找到数据流中第k大元素的类（class）。注意是排序后的第k大元素，不是第k个不同的元素。请实现KthLargest类：KthLargest(int k, int[] nums) 使用整数k和整数流nums初始化对象；int add(int val) 将val插入数据流nums后，返回当前数据流中第k大的元素。';
     KthLargest.difficulty = ProblemDifficulty.EASY;
@@ -7362,7 +7329,7 @@ public:
 
     // 21. 数据流的中位数
     const MedianFinder = new ProblemModel();
-    MedianFinder.id = 3021;
+    MedianFinder.id = 370;
     MedianFinder.title = '数据流的中位数';
     MedianFinder.description = '中位数是有序列表中间的数。如果列表长度是偶数，中位数则是中间两个数的平均值。设计一个支持以下两种操作的数据结构：void addNum(int num) - 从数据流中添加一个整数到数据结构中；double findMedian() - 返回目前所有元素的中位数。';
     MedianFinder.difficulty = ProblemDifficulty.HARD;
@@ -7379,7 +7346,7 @@ public:
 
     // 22. 合并K个排序链表
     const mergeKLists = new ProblemModel();
-    mergeKLists.id = 3022;
+    mergeKLists.id = 371;
     mergeKLists.title = '合并K个排序链表';
     mergeKLists.description = '给你一个链表数组，每个链表都已经按升序排列。请你将所有链表合并到一个升序链表中，返回合并后的链表。';
     mergeKLists.difficulty = ProblemDifficulty.HARD;
@@ -7396,7 +7363,7 @@ public:
 
     // 23. 最接近原点的K个点
     const kClosest = new ProblemModel();
-    kClosest.id = 3023;
+    kClosest.id = 372;
     kClosest.title = '最接近原点的K个点';
     kClosest.description = '给定一个数组points，其中points[i] = [x_i, y_i]表示X-Y平面上的一个点，并且是一个整数k，请返回离原点(0,0)最近的k个点。这里，平面上两点之间的距离是欧几里德距离（√(x₁² + y₁²)）。你可以按任何顺序返回答案。';
     kClosest.difficulty = ProblemDifficulty.MEDIUM;
@@ -7413,7 +7380,7 @@ public:
 
     // 24. 查找和最小的K对数字
     const kSmallestPairs = new ProblemModel();
-    kSmallestPairs.id = 3024;
+    kSmallestPairs.id = 373;
     kSmallestPairs.title = '查找和最小的K对数字';
     kSmallestPairs.description = '给定两个以升序排列的整数数组nums1和nums2，以及一个整数k。定义一对值(u,v)，其中第一个元素来自nums1，第二个元素来自nums2。请找到和最小的k对数字(u1,v1), (u2,v2) ..., (uk,vk)。';
     kSmallestPairs.difficulty = ProblemDifficulty.MEDIUM;
@@ -7430,7 +7397,7 @@ public:
 
     // 25. 第K个最小的素数分数
     const kthSmallestPrimeFraction = new ProblemModel();
-    kthSmallestPrimeFraction.id = 3025;
+    kthSmallestPrimeFraction.id = 374;
     kthSmallestPrimeFraction.title = '第K个最小的素数分数';
     kthSmallestPrimeFraction.description = '给你一个按递增顺序排序的数组arr，其中每个元素都是一个素数。请你找出arr中第k个最小的分数a/b，其中a和b是数组中的元素，且a < b。';
     kthSmallestPrimeFraction.difficulty = ProblemDifficulty.HARD;
@@ -7447,7 +7414,7 @@ public:
 
     // 26. 任务调度器
     const leastInterval = new ProblemModel();
-    leastInterval.id = 3026;
+    leastInterval.id = 375;
     leastInterval.title = '任务调度器';
     leastInterval.description = '给你一个用字符数组tasks表示的CPU需要执行的任务列表。其中每个字母表示一种不同种类的任务。任务可以以任意顺序执行，并且每个任务都可以在1个单位时间内执行完。在任何一个单位时间，CPU可以完成一个任务，或者处于待命状态。然而，两个相同种类的任务之间必须有长度为n的冷却时间，因此至少有n个单位时间内CPU在执行不同的任务，或者在待命。返回完成所有任务所需要的最短时间。';
     leastInterval.difficulty = ProblemDifficulty.MEDIUM;
@@ -7464,7 +7431,7 @@ public:
 
     // 27. 重构字符串
     const reorganizeString = new ProblemModel();
-    reorganizeString.id = 3027;
+    reorganizeString.id = 376;
     reorganizeString.title = '重构字符串';
     reorganizeString.description = '给定一个字符串s，检查是否能重新排布其中的字母，使得两相邻的字符不同。返回任意可行的结果。如果不可行，返回空字符串。';
     reorganizeString.difficulty = ProblemDifficulty.MEDIUM;
@@ -7481,7 +7448,7 @@ public:
 
     // 28. 相对名次
     const findRelativeRanks = new ProblemModel();
-    findRelativeRanks.id = 3028;
+    findRelativeRanks.id = 377;
     findRelativeRanks.title = '相对名次';
     findRelativeRanks.description = '给你一个长度为n的整数数组score，其中score[i]是第i位运动员在比赛中的得分。所有得分都 互不相同 。运动员将根据得分 从高到低 获得名次，其中名次第1的运动员得分最高，名次第2的运动员得分第2高，依此类推。名次有三个特殊名称：第1名是"Gold Medal"，第2名是"Silver Medal"，第3名是"Bronze Medal"。其余的名次用它们的排名编号表示（即第4名是"4"，第5名是"5"，以此类推）。返回一个长度为n的字符串数组answer，其中answer[i]是第i位运动员的名次。';
     findRelativeRanks.difficulty = ProblemDifficulty.EASY;
@@ -7498,7 +7465,7 @@ public:
 
     // 29. 最大堆的实现
     const MaxHeap = new ProblemModel();
-    MaxHeap.id = 3029;
+    MaxHeap.id = 378;
     MaxHeap.title = '最大堆的实现';
     MaxHeap.description = '实现一个最大堆类，支持以下操作：1. 插入元素；2. 删除并返回堆顶元素（最大值）；3. 获取堆顶元素；4. 判断堆是否为空；5. 获取堆的大小。';
     MaxHeap.difficulty = ProblemDifficulty.MEDIUM;
@@ -7515,7 +7482,7 @@ public:
 
     // 30. 最小堆的实现
     const MinHeap = new ProblemModel();
-    MinHeap.id = 3030;
+    MinHeap.id = 379;
     MinHeap.title = '最小堆的实现';
     MinHeap.description = '实现一个最小堆类，支持以下操作：1. 插入元素；2. 删除并返回堆顶元素（最小值）；3. 获取堆顶元素；4. 判断堆是否为空；5. 获取堆的大小。';
     MinHeap.difficulty = ProblemDifficulty.MEDIUM;
@@ -7532,7 +7499,7 @@ public:
 
     // 31. 堆排序（升序，用最大堆）
     const heapSortAsc = new ProblemModel();
-    heapSortAsc.id = 3031;
+    heapSortAsc.id = 380;
     heapSortAsc.title = '堆排序（升序，用最大堆）';
     heapSortAsc.description = '实现堆排序算法，对数组进行升序排序，要求使用最大堆实现。';
     heapSortAsc.difficulty = ProblemDifficulty.MEDIUM;
@@ -7549,7 +7516,7 @@ public:
 
     // 32. 堆排序（降序，用最小堆）
     const heapSortDesc = new ProblemModel();
-    heapSortDesc.id = 3032;
+    heapSortDesc.id = 381;
     heapSortDesc.title = '堆排序（降序，用最小堆）';
     heapSortDesc.description = '实现堆排序算法，对数组进行降序排序，要求使用最小堆实现。';
     heapSortDesc.difficulty = ProblemDifficulty.MEDIUM;
@@ -7566,7 +7533,7 @@ public:
 
     // 33. 找出第K大的异或坐标值
     const kthLargestValue = new ProblemModel();
-    kthLargestValue.id = 3033;
+    kthLargestValue.id = 382;
     kthLargestValue.title = '找出第K大的异或坐标值';
     kthLargestValue.description = '给你一个二维矩阵matrix和一个整数k，矩阵大小为m x n由非负整数组成。坐标(i,j)的「异或坐标值」定义为：matrix[0][0] XOR matrix[0][1] XOR ... XOR matrix[0][j] XOR matrix[1][0] XOR ... XOR matrix[i][j]（即从(0,0)到(i,j)的异或和）。请你找出matrix的所有异或坐标值中第k大的值。';
     kthLargestValue.difficulty = ProblemDifficulty.MEDIUM;
@@ -7583,7 +7550,7 @@ public:
 
     // 34. 吃苹果的最大数目
     const eatenApples = new ProblemModel();
-    eatenApples.id = 3034;
+    eatenApples.id = 383;
     eatenApples.title = '吃苹果的最大数目';
     eatenApples.description = '有一棵特殊的苹果树，一连n天，每天都可以长出若干个苹果。在第i天，树上会长出apples[i]个苹果，这些苹果会在days[i]天后（也就是说，第i + days[i]天）过期，过期的苹果不能吃。每天，你可以吃一个苹果，如果有多个苹果，你要选择最快要过期的那个。请你返回你可以吃掉的苹果的最大数目。';
     eatenApples.difficulty = ProblemDifficulty.MEDIUM;
@@ -7602,7 +7569,7 @@ public:
     // 三、队列类（16题）
     // 35. 用队列实现栈
     const MyStackByQueue = new ProblemModel();
-    MyStackByQueue.id = 3035;
+    MyStackByQueue.id = 384;
     MyStackByQueue.title = '用队列实现栈';
     MyStackByQueue.description = '请你仅使用两个队列实现一个后入先出（LIFO）的栈，并支持普通栈的全部四种操作（push、top、pop和empty）。实现MyStack类：void push(int x) 将元素x压入栈顶；int pop() 移除并返回栈顶元素；int top() 返回栈顶元素；boolean empty() 如果栈是空的，返回true；否则，返回false。';
     MyStackByQueue.difficulty = ProblemDifficulty.EASY;
@@ -7619,7 +7586,7 @@ public:
 
     // 36. 用栈实现队列
     const MyQueueByStack = new ProblemModel();
-    MyQueueByStack.id = 3036;
+    MyQueueByStack.id = 385;
     MyQueueByStack.title = '用栈实现队列';
     MyQueueByStack.description = '请你仅使用两个栈实现先入先出队列。队列应当支持一般队列支持的所有操作（push、pop、peek、empty）：void push(int x) 将元素x推到队列的末尾；int pop() 从队列的开头移除并返回元素；int peek() 返回队列开头的元素；boolean empty() 如果队列为空，返回true；否则，返回false。';
     MyQueueByStack.difficulty = ProblemDifficulty.EASY;
@@ -7636,7 +7603,7 @@ public:
 
     // 37. 循环队列的实现
     const MyCircularQueue = new ProblemModel();
-    MyCircularQueue.id = 3037;
+    MyCircularQueue.id = 386;
     MyCircularQueue.title = '循环队列的实现';
     MyCircularQueue.description = '设计你的循环队列实现。循环队列是一种线性数据结构，其操作表现基于FIFO（先进先出）原则并且队尾被连接在队首之后以形成一个循环。它也被称为"环形缓冲器"。循环队列的一个好处是我们可以利用这个队列之前用过的空间。在一个普通队列里，一旦一个队列满了，我们就不能插入下一个元素，即使在队列前面仍有空间。但是使用循环队列，我们能使用这些空间去存储新的值。你的实现应该支持如下操作：MyCircularQueue(k) 构造器，设置队列长度为k；boolean enQueue(int value) 向循环队列插入一个元素。如果成功插入则返回真；boolean deQueue() 从循环队列中删除一个元素。如果成功删除则返回真；int Front() 获取队首元素。如果队列为空，返回-1；int Rear() 获取队尾元素。如果队列为空，返回-1；boolean isEmpty() 检查循环队列是否为空；boolean isFull() 检查循环队列是否为满。';
     MyCircularQueue.difficulty = ProblemDifficulty.MEDIUM;
@@ -7653,7 +7620,7 @@ public:
 
     // 38. 设计循环双端队列
     const MyCircularDeque = new ProblemModel();
-    MyCircularDeque.id = 3038;
+    MyCircularDeque.id = 387;
     MyCircularDeque.title = '设计循环双端队列';
     MyCircularDeque.description = '设计实现双端队列。你的实现需要支持以下操作：MyCircularDeque(k)：构造函数,双端队列的大小为k；boolean insertFront(int value)：将一个元素添加到双端队列头部。如果操作成功返回true；boolean insertLast(int value)：将一个元素添加到双端队列尾部。如果操作成功返回true；boolean deleteFront()：从双端队列头部删除一个元素。如果操作成功返回true；boolean deleteLast()：从双端队列尾部删除一个元素。如果操作成功返回true；int getFront()：从双端队列头部获得一个元素。如果双端队列为空，返回-1；int getRear()：获得双端队列的最后一个元素。如果双端队列为空，返回-1；boolean isEmpty()：检查双端队列是否为空；boolean isFull()：检查双端队列是否满了。';
     MyCircularDeque.difficulty = ProblemDifficulty.MEDIUM;
@@ -7670,7 +7637,7 @@ public:
 
     // 39. 最近的请求次数
     const RecentCounter = new ProblemModel();
-    RecentCounter.id = 3039;
+    RecentCounter.id = 388;
     RecentCounter.title = '最近的请求次数';
     RecentCounter.description = '写一个RecentCounter类来计算特定时间范围内最近的请求。请实现RecentCounter类：RecentCounter() 初始化计数器，请求数为0；int ping(int t) 在时间t添加一个新请求，其中t表示以毫秒为单位的时间，并返回过去3000毫秒内发生的所有请求数（包括新请求）。确切地说，返回在[t-3000, t]内发生的请求数。';
     RecentCounter.difficulty = ProblemDifficulty.EASY;
@@ -7688,7 +7655,7 @@ public:
 
     // 41. 二叉树的层序遍历II（自底向上）
     const levelOrderBottom = new ProblemModel();
-    levelOrderBottom.id = 3041;
+    levelOrderBottom.id = 389;
     levelOrderBottom.title = '二叉树的层序遍历II（自底向上）';
     levelOrderBottom.description = '给你二叉树的根节点root，返回其节点值 自底向上的层序遍历 。（即按从叶子节点所在层到根节点所在的层，逐层从左向右遍历）。';
     levelOrderBottom.difficulty = ProblemDifficulty.MEDIUM;
@@ -7705,7 +7672,7 @@ public:
 
     // 43. 课程表II（拓扑排序，BFS）
     const findOrder = new ProblemModel();
-    findOrder.id = 3043;
+    findOrder.id = 390;
     findOrder.title = '课程表II（拓扑排序，BFS）';
     findOrder.description = '现在你总共有numCourses门课需要学习，记为0到numCourses-1。给你一个数组prerequisites，其中prerequisites[i] = [ai, bi]，表示在选修课程ai之前必须先选修bi。请你返回一个可以学完所有课程的顺序。可能会有多个正确的顺序，你只要返回任意一个就可以了。如果不可能完成所有课程，返回一个空数组。';
     findOrder.difficulty = ProblemDifficulty.MEDIUM;
@@ -7722,7 +7689,7 @@ public:
 
     // 44. 岛屿数量（BFS版）
     const numIslandsBFS = new ProblemModel();
-    numIslandsBFS.id = 3044;
+    numIslandsBFS.id = 391;
     numIslandsBFS.title = '岛屿数量（BFS版）';
     numIslandsBFS.description = '给你一个由\'1\'（陆地）和\'0\'（水）组成的的二维网格，请你计算网格中岛屿的数量。岛屿总是被水包围，并且每座岛屿只能由水平方向和/或竖直方向上相邻的陆地连接形成。此外，你可以假设该网格的四条边均被水包围。要求用BFS实现。';
     numIslandsBFS.difficulty = ProblemDifficulty.MEDIUM;
@@ -7739,7 +7706,7 @@ public:
 
     // 45. 打开转盘锁
     const openLock = new ProblemModel();
-    openLock.id = 3045;
+    openLock.id = 392;
     openLock.title = '打开转盘锁';
     openLock.description = '你有一个带有四个圆形拨轮的转盘锁。每个拨轮都有10个数字：\'0\'-\'9\'。每个拨轮可以自由旋转：例如把\'9\'变为\'0\'，\'0\'变为\'9\'。每次旋转都只能旋转一个拨轮的一位数字。锁的初始数字为\'0000\'，一个代表四个拨轮的数字的字符串。列表deadends包含了一组死亡数字，一旦拨轮的数字和列表里的任何一个元素相同，这个锁将会被永久锁定，无法再被旋转。字符串target代表可以解锁的数字，请给出解锁需要的最小旋转次数，如果无论如何不能解锁，返回-1。';
     openLock.difficulty = ProblemDifficulty.MEDIUM;
@@ -7756,7 +7723,7 @@ public:
 
     // 46. 完全平方数（BFS求最少步数）
     const numSquares = new ProblemModel();
-    numSquares.id = 3046;
+    numSquares.id = 393;
     numSquares.title = '完全平方数（BFS求最少步数）';
     numSquares.description = '给你一个整数n，返回和为n的完全平方数的最少数量。完全平方数是一个整数，其值等于另一个整数的平方；换句话说，其值等于n²，其中n是整数。例如，1、4、9和16都是完全平方数，而3和11不是。要求用BFS实现。';
     numSquares.difficulty = ProblemDifficulty.MEDIUM;
@@ -7773,7 +7740,7 @@ public:
 
     // 47. 单词接龙
     const ladderLength = new ProblemModel();
-    ladderLength.id = 3047;
+    ladderLength.id = 394;
     ladderLength.title = '单词接龙';
     ladderLength.description = '字典wordList中从单词beginWord和endWord的转换序列是一个按下述规格形成的序列beginWord -> s1 -> s2 -> ... -> sk：每一对相邻的单词只差一个字母；对于1 <= i <= k时，每个si都在wordList中；注意，beginWord不需要在wordList中；sk == endWord。给你两个单词beginWord和endWord和一个字典wordList，返回从beginWord到endWord的最短转换序列中的单词数目。如果不存在这样的转换序列，返回0。';
     ladderLength.difficulty = ProblemDifficulty.HARD;
@@ -7790,7 +7757,7 @@ public:
 
     // 48. 滑动窗口的平均值
     const MovingAverage = new ProblemModel();
-    MovingAverage.id = 3048;
+    MovingAverage.id = 395;
     MovingAverage.title = '滑动窗口的平均值';
     MovingAverage.description = '给定一个整数数据流和一个窗口大小，根据该滑动窗口的大小，计算滑动窗口里所有数字的平均值。实现MovingAverage类：MovingAverage(int size) 用窗口大小size初始化对象；double next(int val) 成员函数next每次调用的时候都会往滑动窗口增加一个整数，请计算并返回数据流中最后size个值的移动平均值，即滑动窗口里所有数字的平均值。';
     MovingAverage.difficulty = ProblemDifficulty.EASY;
@@ -7807,7 +7774,7 @@ public:
 
     // 49. 设计前中后队列
     const FrontMiddleBackQueue = new ProblemModel();
-    FrontMiddleBackQueue.id = 3049;
+    FrontMiddleBackQueue.id = 396;
     FrontMiddleBackQueue.title = '设计前中后队列';
     FrontMiddleBackQueue.description = '设计一个队列，支持在前，中，后三个位置的push和pop操作。请实现FrontMiddleBack类：FrontMiddleBack() 初始化队列；void pushFront(int val) 将val添加到队列的前面；void pushMiddle(int val) 将val添加到队列的中间；void pushBack(int val) 将val添加到队列的后面；int popFront() 将队列前面的元素移除并返回；如果队列是空的，返回-1；int popMiddle() 将队列中间的元素移除并返回；如果队列是空的，返回-1；int popBack() 将队列后面的元素移除并返回；如果队列是空的，返回-1。请注意，当有两个中间位置时，选择靠前面的位置进行操作。例如：[1, 2, 3, 4] 的中间位置是索引1和2，选择索引1。';
     FrontMiddleBackQueue.difficulty = ProblemDifficulty.MEDIUM;
@@ -7824,7 +7791,7 @@ public:
 
     // 50. 用两个队列实现栈（优化版）
     const MyStackOptimal = new ProblemModel();
-    MyStackOptimal.id = 3050;
+    MyStackOptimal.id = 397;
     MyStackOptimal.title = '用两个队列实现栈（优化版）';
     MyStackOptimal.description = '请你仅使用两个队列实现一个后入先出（LIFO）的栈，并优化pop操作的时间复杂度。支持普通栈的全部四种操作（push、top、pop和empty）。';
     MyStackOptimal.difficulty = ProblemDifficulty.EASY;
@@ -7840,42 +7807,42 @@ public:
     problems.push(MyStackOptimal);
 
     // 4002. 除自身以外数组的乘积
-    const productExceptSelf = new ProblemModel ();productExceptSelf.id = 4002;productExceptSelf.title = ' 除自身以外数组的乘积 ';productExceptSelf.description = ' 给你一个整数数组 nums，返回数组 answer，其中 answer [i] 等于 nums 中除 nums [i] 之外其余各元素的乘积。题目数据 保证 数组 nums 之中任意元素的全部前缀元素和后缀的乘积都在 32 位 整数范围内。请 不要使用除法，且在 O (n) 时间复杂度、O (1) 额外空间复杂度内完成此题（输出数组不计入额外空间）。';productExceptSelf.difficulty = ProblemDifficulty.MEDIUM;productExceptSelf.category = ProblemCategory.ARRAY;productExceptSelf.choices = [{ id: 'A', text: ' 左右乘积数组优化：用输出数组存前缀积，再从后向前计算后缀积并相乘 ', isCorrect: true },{ id: 'B', text: ' 计算总乘积，再除以每个元素（无法处理 0）', isCorrect: false },{ id: 'C', text: ' 双重循环，每个元素遍历计算其他元素乘积 ', isCorrect: false },{ id: 'D', text: ' 前缀积数组 + 后缀积数组，两者相乘（额外空间 O (n)）', isCorrect: false }];productExceptSelf.explanation = ' 空间优化解法：①初始化 answer 数组，answer [0]=1；②计算前缀积：遍历 i 从 1 到 n-1：answer [i] = answer [i-1] * nums [i-1]；③初始化后缀积变量 suffix=1；④从后向前遍历 i 从 n-1 到 0：answer [i] *= suffix；suffix *= nums [i]；⑤返回 answer。时间复杂度 O (n)，空间复杂度 O (1)（输出数组不计入）。';productExceptSelf.hint = ' 关键是「拆分乘积为前缀 + 后缀」，用输出数组复用空间，避免额外存储 ';problems.push (productExceptSelf);
+    const productExceptSelf = new ProblemModel ();productExceptSelf.id = 398;productExceptSelf.title = ' 除自身以外数组的乘积 ';productExceptSelf.description = ' 给你一个整数数组 nums，返回数组 answer，其中 answer [i] 等于 nums 中除 nums [i] 之外其余各元素的乘积。题目数据 保证 数组 nums 之中任意元素的全部前缀元素和后缀的乘积都在 32 位 整数范围内。请 不要使用除法，且在 O (n) 时间复杂度、O (1) 额外空间复杂度内完成此题（输出数组不计入额外空间）。';productExceptSelf.difficulty = ProblemDifficulty.MEDIUM;productExceptSelf.category = ProblemCategory.ARRAY;productExceptSelf.choices = [{ id: 'A', text: ' 左右乘积数组优化：用输出数组存前缀积，再从后向前计算后缀积并相乘 ', isCorrect: true },{ id: 'B', text: ' 计算总乘积，再除以每个元素（无法处理 0）', isCorrect: false },{ id: 'C', text: ' 双重循环，每个元素遍历计算其他元素乘积 ', isCorrect: false },{ id: 'D', text: ' 前缀积数组 + 后缀积数组，两者相乘（额外空间 O (n)）', isCorrect: false }];productExceptSelf.explanation = ' 空间优化解法：①初始化 answer 数组，answer [0]=1；②计算前缀积：遍历 i 从 1 到 n-1：answer [i] = answer [i-1] * nums [i-1]；③初始化后缀积变量 suffix=1；④从后向前遍历 i 从 n-1 到 0：answer [i] *= suffix；suffix *= nums [i]；⑤返回 answer。时间复杂度 O (n)，空间复杂度 O (1)（输出数组不计入）。';productExceptSelf.hint = ' 关键是「拆分乘积为前缀 + 后缀」，用输出数组复用空间，避免额外存储 ';problems.push (productExceptSelf);
     // 4005. 插入区间
-    const insertInterval = new ProblemModel ();insertInterval.id = 4005;insertInterval.title = ' 插入区间 ';insertInterval.description = ' 给你一个 无重叠的 ，按照区间起始端点排序的区间列表。在列表中插入一个新的区间，你需要确保列表中的区间仍然有序且不重叠（如果有必要的话，可以合并区间）。';insertInterval.difficulty = ProblemDifficulty.MEDIUM;insertInterval.category = ProblemCategory.ARRAY;insertInterval.choices = [{id: 'A', text: ' 遍历 + 合并：先加所有在新区间前的区间，再合并重叠区间，最后加剩余区间 ', isCorrect: true},{ id: 'B', text: ' 添加新区间后重新排序合并（时间 O (n log n)）', isCorrect: false },{ id: 'C', text: ' 二分查找新区间位置，再合并 ', isCorrect: false },{ id: 'D', text: ' 暴力比较所有区间，逐个合并 ', isCorrect: false }];insertInterval.explanation = ' 遍历解法：①初始化 result；②遍历 intervals：若当前区间 end < newInterval [0]（在新区间前）：加入 result；③else if 当前区间 start > newInterval [1]（在新区间后）：加入 newInterval 和剩余区间，返回 result；④else（重叠）：更新 newInterval = [min (start), max (end)]；⑤遍历结束后加入 newInterval；⑥返回 result。时间复杂度 O (n)，空间复杂度 O (n)。';insertInterval.hint = ' 利用原区间有序特性，分「前、重叠、后」三部分处理，避免全量排序 ';problems.push (insertInterval);
+    const insertInterval = new ProblemModel ();insertInterval.id = 399;insertInterval.title = ' 插入区间 ';insertInterval.description = ' 给你一个 无重叠的 ，按照区间起始端点排序的区间列表。在列表中插入一个新的区间，你需要确保列表中的区间仍然有序且不重叠（如果有必要的话，可以合并区间）。';insertInterval.difficulty = ProblemDifficulty.MEDIUM;insertInterval.category = ProblemCategory.ARRAY;insertInterval.choices = [{id: 'A', text: ' 遍历 + 合并：先加所有在新区间前的区间，再合并重叠区间，最后加剩余区间 ', isCorrect: true},{ id: 'B', text: ' 添加新区间后重新排序合并（时间 O (n log n)）', isCorrect: false },{ id: 'C', text: ' 二分查找新区间位置，再合并 ', isCorrect: false },{ id: 'D', text: ' 暴力比较所有区间，逐个合并 ', isCorrect: false }];insertInterval.explanation = ' 遍历解法：①初始化 result；②遍历 intervals：若当前区间 end < newInterval [0]（在新区间前）：加入 result；③else if 当前区间 start > newInterval [1]（在新区间后）：加入 newInterval 和剩余区间，返回 result；④else（重叠）：更新 newInterval = [min (start), max (end)]；⑤遍历结束后加入 newInterval；⑥返回 result。时间复杂度 O (n)，空间复杂度 O (n)。';insertInterval.hint = ' 利用原区间有序特性，分「前、重叠、后」三部分处理，避免全量排序 ';problems.push (insertInterval);
     // 4006. 搜索二维矩阵 II
-    const searchMatrixII = new ProblemModel ();searchMatrixII.id = 4006;searchMatrixII.title = ' 搜索二维矩阵 II';searchMatrixII.description = ' 编写一个高效的算法来搜索 m x n 矩阵 matrix 中的一个目标值 target 。该矩阵具有以下特性：每行的元素从左到右升序排列；每列的元素从上到下升序排列。';searchMatrixII.difficulty = ProblemDifficulty.MEDIUM;searchMatrixII.category = ProblemCategory.ARRAY;searchMatrixII.choices = [{id: 'A', text: ' 从右上角开始：小于目标则下移，大于则左移，等于则返回 true', isCorrect: true},{ id: 'B', text: ' 逐行二分查找（时间 O (m log n)）', isCorrect: false },{ id: 'C', text: ' 暴力遍历所有元素（时间 O (mn)）', isCorrect: false },{ id: 'D', text: ' 从左上角开始，大于目标则右移或下移（无法确定方向）', isCorrect: false }];searchMatrixII.explanation = ' 右上角起点解法：①若 matrix 为空，返回 false；②m=matrix.length，n=matrix [0].length；③row=0，col=n-1；④循环 row<m 且 col>=0：current=matrix [row][col]；⑤若 current==target：return true；⑥else if current < target：row++（下方元素更大）；⑦else：col--（左侧元素更小）；⑧循环结束返回 false。时间复杂度 O (m+n)，空间复杂度 O (1)。';searchMatrixII.hint = ' 利用矩阵「行升序、列升序」特性，从右上角构建「二分」路径，每次排除一行或一列 ';problems.push (searchMatrixII);
+    const searchMatrixII = new ProblemModel ();searchMatrixII.id = 400;searchMatrixII.title = ' 搜索二维矩阵 II';searchMatrixII.description = ' 编写一个高效的算法来搜索 m x n 矩阵 matrix 中的一个目标值 target 。该矩阵具有以下特性：每行的元素从左到右升序排列；每列的元素从上到下升序排列。';searchMatrixII.difficulty = ProblemDifficulty.MEDIUM;searchMatrixII.category = ProblemCategory.ARRAY;searchMatrixII.choices = [{id: 'A', text: ' 从右上角开始：小于目标则下移，大于则左移，等于则返回 true', isCorrect: true},{ id: 'B', text: ' 逐行二分查找（时间 O (m log n)）', isCorrect: false },{ id: 'C', text: ' 暴力遍历所有元素（时间 O (mn)）', isCorrect: false },{ id: 'D', text: ' 从左上角开始，大于目标则右移或下移（无法确定方向）', isCorrect: false }];searchMatrixII.explanation = ' 右上角起点解法：①若 matrix 为空，返回 false；②m=matrix.length，n=matrix [0].length；③row=0，col=n-1；④循环 row<m 且 col>=0：current=matrix [row][col]；⑤若 current==target：return true；⑥else if current < target：row++（下方元素更大）；⑦else：col--（左侧元素更小）；⑧循环结束返回 false。时间复杂度 O (m+n)，空间复杂度 O (1)。';searchMatrixII.hint = ' 利用矩阵「行升序、列升序」特性，从右上角构建「二分」路径，每次排除一行或一列 ';problems.push (searchMatrixII);
     // 4008. 最小路径和
-    const minPathSum = new ProblemModel ();minPathSum.id = 4008;minPathSum.title = ' 最小路径和 ';minPathSum.description = ' 给定一个包含非负整数的 m x n 网格 grid ，请找出一条从左上角到右下角的路径，使得路径上的数字总和为最小。说明：每次只能向下或者向右移动一步。';minPathSum.difficulty = ProblemDifficulty.MEDIUM;minPathSum.category = ProblemCategory.ARRAY;minPathSum.choices = [{id: 'A', text: ' 动态规划：dp [i][j] = grid [i][j] + min (dp [i-1][j], dp [i][j-1])，边界单独处理 ', isCorrect: true },{ id: 'B', text: ' 深度优先搜索（时间 O (2^(m+n))，超时）', isCorrect: false },{ id: 'C', text: ' 广度优先搜索，记录每个位置的最小和 ', isCorrect: false },{ id: 'D', text: ' 贪心算法，每次选当前最小的方向（局部最优非全局）', isCorrect: false }];minPathSum.explanation = 'DP 解法（空间优化）：①直接在 grid 上修改（不额外开数组）；②第一行：grid [0][j] += grid [0][j-1]（只能从左来）；③第一列：grid [i][0] += grid [i-1][0]（只能从上来）；④遍历 i 从 1 到 m-1，j 从 1 到 n-1：grid [i][j] += min (grid [i-1][j], grid [i][j-1])；⑤返回 grid [m-1][n-1]。时间复杂度 O (mn)，空间复杂度 O (1)。';minPathSum.hint = ' 每个位置的最小路径和由上方或左方的最小路径和决定，利用原网格存储结果优化空间 ';problems.push (minPathSum);
+    const minPathSum = new ProblemModel ();minPathSum.id = 401;minPathSum.title = ' 最小路径和 ';minPathSum.description = ' 给定一个包含非负整数的 m x n 网格 grid ，请找出一条从左上角到右下角的路径，使得路径上的数字总和为最小。说明：每次只能向下或者向右移动一步。';minPathSum.difficulty = ProblemDifficulty.MEDIUM;minPathSum.category = ProblemCategory.ARRAY;minPathSum.choices = [{id: 'A', text: ' 动态规划：dp [i][j] = grid [i][j] + min (dp [i-1][j], dp [i][j-1])，边界单独处理 ', isCorrect: true },{ id: 'B', text: ' 深度优先搜索（时间 O (2^(m+n))，超时）', isCorrect: false },{ id: 'C', text: ' 广度优先搜索，记录每个位置的最小和 ', isCorrect: false },{ id: 'D', text: ' 贪心算法，每次选当前最小的方向（局部最优非全局）', isCorrect: false }];minPathSum.explanation = 'DP 解法（空间优化）：①直接在 grid 上修改（不额外开数组）；②第一行：grid [0][j] += grid [0][j-1]（只能从左来）；③第一列：grid [i][0] += grid [i-1][0]（只能从上来）；④遍历 i 从 1 到 m-1，j 从 1 到 n-1：grid [i][j] += min (grid [i-1][j], grid [i][j-1])；⑤返回 grid [m-1][n-1]。时间复杂度 O (mn)，空间复杂度 O (1)。';minPathSum.hint = ' 每个位置的最小路径和由上方或左方的最小路径和决定，利用原网格存储结果优化空间 ';problems.push (minPathSum);
     // 4009. 不同路径 II
-    const uniquePathsWithObstacles = new ProblemModel ();uniquePathsWithObstacles.id = 4009;uniquePathsWithObstacles.title = ' 不同路径 II';uniquePathsWithObstacles.description = ' 一个机器人位于一个 m x n 网格的左上角 （起始点在下图中标记为 “Start” ）。机器人每次只能向下或者向右移动一步。机器人试图达到网格的右下角（在下图中标记为 “Finish”）。现在考虑网格中有障碍物。那么从左上角到右下角将会有多少条不同的路径？网格中的障碍物和空位置分别用 1 和 0 来表示。';uniquePathsWithObstacles.difficulty = ProblemDifficulty.MEDIUM;uniquePathsWithObstacles.category = ProblemCategory.ARRAY;uniquePathsWithObstacles.choices = [{ id: 'A', text: ' 动态规划：dp [i][j] = 0（有障碍），否则 dp [i][j] = dp [i-1][j] + dp [i][j-1]', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化（障碍物处返回 0）', isCorrect: false },{ id: 'C', text: ' 组合数学（无法处理障碍物）', isCorrect: false },{ id: 'D', text: 'BFS 统计路径数（空间开销大）', isCorrect: false }];uniquePathsWithObstacles.explanation = 'DP 解法（空间优化）：①若起点或终点有障碍，返回 0；②初始化 dp 数组（长度 n）；③dp [0] = 1（第一行无障碍物时）；④遍历第一行：若 grid [0][j] 有障碍或 dp [j-1]==0：dp [j]=0；else：dp [j]=1；⑤遍历 i 从 1 到 m-1：更新 dp [0]（第一列有障碍则为 0，否则继承上方 dp [0]）；⑥遍历 j 从 1 到 n-1：若 grid [i][j] 有障碍：dp [j]=0；else：dp [j] = dp [j]（上方） + dp [j-1]（左方）；⑦返回 dp [n-1]。时间复杂度 O (mn)，空间复杂度 O (n)。';uniquePathsWithObstacles.hint = ' 障碍物处路径数为 0，需在初始化和状态转移中特殊处理，避免路径穿过障碍 ';problems.push (uniquePathsWithObstacles);
+    const uniquePathsWithObstacles = new ProblemModel ();uniquePathsWithObstacles.id = 402;uniquePathsWithObstacles.title = ' 不同路径 II';uniquePathsWithObstacles.description = ' 一个机器人位于一个 m x n 网格的左上角 （起始点在下图中标记为 “Start” ）。机器人每次只能向下或者向右移动一步。机器人试图达到网格的右下角（在下图中标记为 “Finish”）。现在考虑网格中有障碍物。那么从左上角到右下角将会有多少条不同的路径？网格中的障碍物和空位置分别用 1 和 0 来表示。';uniquePathsWithObstacles.difficulty = ProblemDifficulty.MEDIUM;uniquePathsWithObstacles.category = ProblemCategory.ARRAY;uniquePathsWithObstacles.choices = [{ id: 'A', text: ' 动态规划：dp [i][j] = 0（有障碍），否则 dp [i][j] = dp [i-1][j] + dp [i][j-1]', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化（障碍物处返回 0）', isCorrect: false },{ id: 'C', text: ' 组合数学（无法处理障碍物）', isCorrect: false },{ id: 'D', text: 'BFS 统计路径数（空间开销大）', isCorrect: false }];uniquePathsWithObstacles.explanation = 'DP 解法（空间优化）：①若起点或终点有障碍，返回 0；②初始化 dp 数组（长度 n）；③dp [0] = 1（第一行无障碍物时）；④遍历第一行：若 grid [0][j] 有障碍或 dp [j-1]==0：dp [j]=0；else：dp [j]=1；⑤遍历 i 从 1 到 m-1：更新 dp [0]（第一列有障碍则为 0，否则继承上方 dp [0]）；⑥遍历 j 从 1 到 n-1：若 grid [i][j] 有障碍：dp [j]=0；else：dp [j] = dp [j]（上方） + dp [j-1]（左方）；⑦返回 dp [n-1]。时间复杂度 O (mn)，空间复杂度 O (n)。';uniquePathsWithObstacles.hint = ' 障碍物处路径数为 0，需在初始化和状态转移中特殊处理，避免路径穿过障碍 ';problems.push (uniquePathsWithObstacles);
     // 4010. 区间列表的交集
-    const intervalIntersection = new ProblemModel ();intervalIntersection.id = 4010;intervalIntersection.title = ' 区间列表的交集 ';intervalIntersection.description = ' 给定两个由一些 闭区间 组成的列表，firstList 和 secondList ，其中 firstList [i] = [starti, endi] 而 secondList [j] = [startj, endj] 。每个区间列表都是成对不相交的，并且已经排序。返回这两个区间列表的交集。';intervalIntersection.difficulty = ProblemDifficulty.MEDIUM;intervalIntersection.category = ProblemCategory.ARRAY;intervalIntersection.choices = [{ id: 'A', text: ' 双指针：遍历两个列表，计算当前区间的交集，移动区间 end 较小的指针 ', isCorrect: true },{ id: 'B', text: ' 暴力比较所有区间对（时间 O (mn)）', isCorrect: false },{ id: 'C', text: ' 将两个列表合并后找交集（冗余步骤）', isCorrect: false },{ id: 'D', text: ' 二分查找，对每个区间找另一列表中的重叠区间 ', isCorrect: false }];intervalIntersection.explanation = ' 双指针解法：①i=0，j=0，result=[]；②m=firstList.length，n=secondList.length；③循环 i<m 且 j<n：a=firstList [i]，b=secondList [j]；④start=max (a [0], b [0])，end=min (a [1], b [1])；⑤若 start<=end（有交集）：result.push ([start, end])；⑥若 a [1] < b [1]：i++（a 已无后续重叠）；else：j++；⑦返回 result。时间复杂度 O (m+n)，空间复杂度 O (1)（输出数组不计入）。';intervalIntersection.hint = ' 利用区间有序特性，双指针同步推进，每次仅需比较当前两个区间，避免冗余计算 ';problems.push (intervalIntersection);
+    const intervalIntersection = new ProblemModel ();intervalIntersection.id = 403;intervalIntersection.title = ' 区间列表的交集 ';intervalIntersection.description = ' 给定两个由一些 闭区间 组成的列表，firstList 和 secondList ，其中 firstList [i] = [starti, endi] 而 secondList [j] = [startj, endj] 。每个区间列表都是成对不相交的，并且已经排序。返回这两个区间列表的交集。';intervalIntersection.difficulty = ProblemDifficulty.MEDIUM;intervalIntersection.category = ProblemCategory.ARRAY;intervalIntersection.choices = [{ id: 'A', text: ' 双指针：遍历两个列表，计算当前区间的交集，移动区间 end 较小的指针 ', isCorrect: true },{ id: 'B', text: ' 暴力比较所有区间对（时间 O (mn)）', isCorrect: false },{ id: 'C', text: ' 将两个列表合并后找交集（冗余步骤）', isCorrect: false },{ id: 'D', text: ' 二分查找，对每个区间找另一列表中的重叠区间 ', isCorrect: false }];intervalIntersection.explanation = ' 双指针解法：①i=0，j=0，result=[]；②m=firstList.length，n=secondList.length；③循环 i<m 且 j<n：a=firstList [i]，b=secondList [j]；④start=max (a [0], b [0])，end=min (a [1], b [1])；⑤若 start<=end（有交集）：result.push ([start, end])；⑥若 a [1] < b [1]：i++（a 已无后续重叠）；else：j++；⑦返回 result。时间复杂度 O (m+n)，空间复杂度 O (1)（输出数组不计入）。';intervalIntersection.hint = ' 利用区间有序特性，双指针同步推进，每次仅需比较当前两个区间，避免冗余计算 ';problems.push (intervalIntersection);
     // 4011. 最小 K 个数
-    const getLeastNumbers = new ProblemModel ();getLeastNumbers.id = 4011;getLeastNumbers.title = ' 最小 K 个数 ';getLeastNumbers.description = ' 设计一个算法，找出数组中最小的 k 个数。以任意顺序返回这 k 个数均可。';getLeastNumbers.difficulty = ProblemDifficulty.EASY;getLeastNumbers.category = ProblemCategory.ARRAY;getLeastNumbers.choices = [{id: 'A', text: ' 最大堆：维护大小为 k 的堆，遍历数组时大于堆顶则跳过，否则替换，最终堆内为最小 k 数 ', isCorrect: true},{ id: 'B', text: ' 排序后取前 k 个（时间 O (n log n)）', isCorrect: false },{ id: 'C', text: ' 快速选择算法（平均 O (n)，最坏 O (n²)）', isCorrect: false },{ id: 'D', text: ' 计数排序（仅适用于元素范围小的情况）', isCorrect: false }];getLeastNumbers.explanation = ' 最大堆解法：①若 k==0，返回空；②初始化大小为 k 的最大堆（JS 需用最小堆存负数模拟）；③遍历 nums：若堆大小 < k：入堆；④else：若当前数 < 堆顶（负数堆则 > 堆顶）：弹出堆顶，入堆；⑤遍历结束后，将堆元素转为正数（若用负数模拟），返回。时间复杂度 O (n log k)，空间复杂度 O (k)。';getLeastNumbers.hint = ' 最大堆始终保留当前最小的 k 个数，堆顶是这 k 个数中的最大值，新元素仅需与堆顶比较 ';problems.push (getLeastNumbers);
+    const getLeastNumbers = new ProblemModel ();getLeastNumbers.id = 404;getLeastNumbers.title = ' 最小 K 个数 ';getLeastNumbers.description = ' 设计一个算法，找出数组中最小的 k 个数。以任意顺序返回这 k 个数均可。';getLeastNumbers.difficulty = ProblemDifficulty.EASY;getLeastNumbers.category = ProblemCategory.ARRAY;getLeastNumbers.choices = [{id: 'A', text: ' 最大堆：维护大小为 k 的堆，遍历数组时大于堆顶则跳过，否则替换，最终堆内为最小 k 数 ', isCorrect: true},{ id: 'B', text: ' 排序后取前 k 个（时间 O (n log n)）', isCorrect: false },{ id: 'C', text: ' 快速选择算法（平均 O (n)，最坏 O (n²)）', isCorrect: false },{ id: 'D', text: ' 计数排序（仅适用于元素范围小的情况）', isCorrect: false }];getLeastNumbers.explanation = ' 最大堆解法：①若 k==0，返回空；②初始化大小为 k 的最大堆（JS 需用最小堆存负数模拟）；③遍历 nums：若堆大小 < k：入堆；④else：若当前数 < 堆顶（负数堆则 > 堆顶）：弹出堆顶，入堆；⑤遍历结束后，将堆元素转为正数（若用负数模拟），返回。时间复杂度 O (n log k)，空间复杂度 O (k)。';getLeastNumbers.hint = ' 最大堆始终保留当前最小的 k 个数，堆顶是这 k 个数中的最大值，新元素仅需与堆顶比较 ';problems.push (getLeastNumbers);
     // 4012. 被围绕的区域
     // 4013. 岛屿的最大面积
-    const maxAreaOfIsland = new ProblemModel ();maxAreaOfIsland.id = 4013;maxAreaOfIsland.title = ' 岛屿的最大面积 ';maxAreaOfIsland.description = ' 给你一个大小为 m x n 的二进制矩阵 grid 。岛屿 是由一些相邻的 1 (代表土地) 构成的组合，这里的「相邻」要求两个 1 必须在 水平或者竖直的四个方向上 相邻。你可以假设 grid 的四个边缘都被 0（代表水）包围着。岛屿的面积是岛上值为 1 的单元格的数目。计算并返回 grid 中最大的岛屿面积。如果没有岛屿，则返回 0 。';maxAreaOfIsland.difficulty = ProblemDifficulty.MEDIUM;maxAreaOfIsland.category = ProblemCategory.ARRAY;maxAreaOfIsland.choices = [{ id: 'A', text: 'DFS：遍历网格，遇到 1 则递归计算连通面积，标记为 0 避免重复，更新最大面积 ', isCorrect: true },{ id: 'B', text: 'BFS：用队列处理每个岛屿的连通单元格，统计面积 ', isCorrect: false },{ id: 'C', text: ' 并查集：将相邻 1 合并，统计最大集合大小 ', isCorrect: false },{ id: 'D', text: ' 暴力遍历，每个 1 单独计算面积（重复计数）', isCorrect: false }];maxAreaOfIsland.explanation = 'DFS 解法：①maxArea=0；②定义 DFS 函数：若超出边界或为 0，返回 0；标记 grid [i][j]=0；返回 1 + DFS (i-1,j) + DFS (i+1,j) + DFS (i,j-1) + DFS (i,j+1)；③遍历每个单元格 (i,j)：若 grid [i][j]==1：area=DFS (i,j)；maxArea=max (maxArea, area)；④返回 maxArea。时间复杂度 O (mn)，空间复杂度 O (mn)（递归栈）。';maxAreaOfIsland.hint = ' 通过「淹没岛屿」（标记为 0）避免重复遍历，递归计算每个岛屿的连通单元格数 ';problems.push (maxAreaOfIsland);
+    const maxAreaOfIsland = new ProblemModel ();maxAreaOfIsland.id = 405;maxAreaOfIsland.title = ' 岛屿的最大面积 ';maxAreaOfIsland.description = ' 给你一个大小为 m x n 的二进制矩阵 grid 。岛屿 是由一些相邻的 1 (代表土地) 构成的组合，这里的「相邻」要求两个 1 必须在 水平或者竖直的四个方向上 相邻。你可以假设 grid 的四个边缘都被 0（代表水）包围着。岛屿的面积是岛上值为 1 的单元格的数目。计算并返回 grid 中最大的岛屿面积。如果没有岛屿，则返回 0 。';maxAreaOfIsland.difficulty = ProblemDifficulty.MEDIUM;maxAreaOfIsland.category = ProblemCategory.ARRAY;maxAreaOfIsland.choices = [{ id: 'A', text: 'DFS：遍历网格，遇到 1 则递归计算连通面积，标记为 0 避免重复，更新最大面积 ', isCorrect: true },{ id: 'B', text: 'BFS：用队列处理每个岛屿的连通单元格，统计面积 ', isCorrect: false },{ id: 'C', text: ' 并查集：将相邻 1 合并，统计最大集合大小 ', isCorrect: false },{ id: 'D', text: ' 暴力遍历，每个 1 单独计算面积（重复计数）', isCorrect: false }];maxAreaOfIsland.explanation = 'DFS 解法：①maxArea=0；②定义 DFS 函数：若超出边界或为 0，返回 0；标记 grid [i][j]=0；返回 1 + DFS (i-1,j) + DFS (i+1,j) + DFS (i,j-1) + DFS (i,j+1)；③遍历每个单元格 (i,j)：若 grid [i][j]==1：area=DFS (i,j)；maxArea=max (maxArea, area)；④返回 maxArea。时间复杂度 O (mn)，空间复杂度 O (mn)（递归栈）。';maxAreaOfIsland.hint = ' 通过「淹没岛屿」（标记为 0）避免重复遍历，递归计算每个岛屿的连通单元格数 ';problems.push (maxAreaOfIsland);
     // 4014. 矩阵中的最长递增路径
-    const longestIncreasingPath = new ProblemModel ();longestIncreasingPath.id = 4014;longestIncreasingPath.title = ' 矩阵中的最长递增路径 ';longestIncreasingPath.description = ' 给定一个 m x n 整数矩阵 matrix ，找出其中 最长递增路径 的长度。对于每个单元格，你可以往上，下，左，右四个方向移动。 你 不能 在对角线方向上移动或移动到边界外（即不允许环绕）。';longestIncreasingPath.difficulty = ProblemDifficulty.HARD;longestIncreasingPath.category = ProblemCategory.ARRAY;longestIncreasingPath.choices = [{id: 'A', text: 'DFS + 记忆化：dp [i][j] 记录以 (i,j) 为起点的最长路径，递归探索四个方向，取最大长度 + 1', isCorrect: true },{ id: 'B', text: ' 暴力 DFS（无记忆化，时间 O ((mn)²)）', isCorrect: false },{ id: 'C', text: 'BFS，按值从小到大处理，更新相邻单元格的最长路径 ', isCorrect: false },{ id: 'D', text: ' 动态规划，按行或列顺序更新（无法处理任意方向）', isCorrect: false }];longestIncreasingPath.explanation = ' 记忆化 DFS 解法：①m=matrix.length，n=matrix [0].length；②dp 二维数组初始化 0，存储每个单元格的最长路径；③定义 DFS (i,j)：若 dp [i][j]!=0，返回 dp [i][j]；初始化 len=1；④遍历四个方向：若邻居在边界内且值 > matrix [i][j]：len=max (len, 1+DFS (neighbor))；⑤dp [i][j]=len；return len；⑥遍历每个单元格：maxLen=max (maxLen, DFS (i,j))；⑦返回 maxLen。时间复杂度 O (mn)，空间复杂度 O (mn)。';longestIncreasingPath.hint = ' 利用记忆化缓存已计算的路径长度，避免重复递归，每个单元格仅计算一次 ';problems.push (longestIncreasingPath);
+    const longestIncreasingPath = new ProblemModel ();longestIncreasingPath.id = 406;longestIncreasingPath.title = ' 矩阵中的最长递增路径 ';longestIncreasingPath.description = ' 给定一个 m x n 整数矩阵 matrix ，找出其中 最长递增路径 的长度。对于每个单元格，你可以往上，下，左，右四个方向移动。 你 不能 在对角线方向上移动或移动到边界外（即不允许环绕）。';longestIncreasingPath.difficulty = ProblemDifficulty.HARD;longestIncreasingPath.category = ProblemCategory.ARRAY;longestIncreasingPath.choices = [{id: 'A', text: 'DFS + 记忆化：dp [i][j] 记录以 (i,j) 为起点的最长路径，递归探索四个方向，取最大长度 + 1', isCorrect: true },{ id: 'B', text: ' 暴力 DFS（无记忆化，时间 O ((mn)²)）', isCorrect: false },{ id: 'C', text: 'BFS，按值从小到大处理，更新相邻单元格的最长路径 ', isCorrect: false },{ id: 'D', text: ' 动态规划，按行或列顺序更新（无法处理任意方向）', isCorrect: false }];longestIncreasingPath.explanation = ' 记忆化 DFS 解法：①m=matrix.length，n=matrix [0].length；②dp 二维数组初始化 0，存储每个单元格的最长路径；③定义 DFS (i,j)：若 dp [i][j]!=0，返回 dp [i][j]；初始化 len=1；④遍历四个方向：若邻居在边界内且值 > matrix [i][j]：len=max (len, 1+DFS (neighbor))；⑤dp [i][j]=len；return len；⑥遍历每个单元格：maxLen=max (maxLen, DFS (i,j))；⑦返回 maxLen。时间复杂度 O (mn)，空间复杂度 O (mn)。';longestIncreasingPath.hint = ' 利用记忆化缓存已计算的路径长度，避免重复递归，每个单元格仅计算一次 ';problems.push (longestIncreasingPath);
     // 4015. 最小体力消耗路径
-    const minimumEffortPath = new ProblemModel ();minimumEffortPath.id = 4015;minimumEffortPath.title = ' 最小体力消耗路径 ';minimumEffortPath.description = ' 你准备参加一场远足活动。给你一个二维 rows x cols 的地图 heights ，其中 heights [row][col] 表示格子 (row, col) 的高度。一开始你在最左上角的格子 (0, 0) ，且你希望去最右下角的格子 (rows-1, cols-1) （注意下标从 0 开始）。你每次可以往 上，下，左，右 四个方向之一移动，你想要找到耗费体力最小的一条路径。一条路径耗费的体力是路径上相邻格子之间高度差的 最大值 决定的。请你返回从左上角走到右下角的最小体力消耗值。';minimumEffortPath.difficulty = ProblemDifficulty.MEDIUM;minimumEffortPath.category = ProblemCategory.ARRAY;minimumEffortPath.choices = [{ id: 'A', text: ' 二分查找 + DFS/BFS：二分体力值，判断是否存在路径所有相邻差 <= 该值 ', isCorrect: true },{ id: 'B', text: 'Dijkstra 算法：将体力消耗视为边权，找起点到终点的最小最大边权路径 ', isCorrect: false },{ id: 'C', text: ' 暴力 DFS（时间 O (4^(mn))）', isCorrect: false },{ id: 'D', text: ' 动态规划，dp [i][j] 表示到 (i,j) 的最小体力消耗（无法处理全局最优）', isCorrect: false }];minimumEffortPath.explanation = ' 二分 + DFS 解法：①left=0，right=1e6（最大可能高度差）；②定义 isPossible (limit)：DFS/BFS 判断是否存在路径，相邻差 <=limit；③循环 left<right：mid=(left+right)/2；④若 isPossible (mid)：right=mid；else：left=mid+1；⑤返回 left。时间复杂度 O (mn log H)（H 为最大高度差），空间复杂度 O (mn)（visited 数组）。';minimumEffortPath.hint = ' 二分查找最小可行体力值，用 DFS/BFS 验证可行性，将优化问题转化为判定问题 ';problems.push (minimumEffortPath);
+    const minimumEffortPath = new ProblemModel ();minimumEffortPath.id = 407;minimumEffortPath.title = ' 最小体力消耗路径 ';minimumEffortPath.description = ' 你准备参加一场远足活动。给你一个二维 rows x cols 的地图 heights ，其中 heights [row][col] 表示格子 (row, col) 的高度。一开始你在最左上角的格子 (0, 0) ，且你希望去最右下角的格子 (rows-1, cols-1) （注意下标从 0 开始）。你每次可以往 上，下，左，右 四个方向之一移动，你想要找到耗费体力最小的一条路径。一条路径耗费的体力是路径上相邻格子之间高度差的 最大值 决定的。请你返回从左上角走到右下角的最小体力消耗值。';minimumEffortPath.difficulty = ProblemDifficulty.MEDIUM;minimumEffortPath.category = ProblemCategory.ARRAY;minimumEffortPath.choices = [{ id: 'A', text: ' 二分查找 + DFS/BFS：二分体力值，判断是否存在路径所有相邻差 <= 该值 ', isCorrect: true },{ id: 'B', text: 'Dijkstra 算法：将体力消耗视为边权，找起点到终点的最小最大边权路径 ', isCorrect: false },{ id: 'C', text: ' 暴力 DFS（时间 O (4^(mn))）', isCorrect: false },{ id: 'D', text: ' 动态规划，dp [i][j] 表示到 (i,j) 的最小体力消耗（无法处理全局最优）', isCorrect: false }];minimumEffortPath.explanation = ' 二分 + DFS 解法：①left=0，right=1e6（最大可能高度差）；②定义 isPossible (limit)：DFS/BFS 判断是否存在路径，相邻差 <=limit；③循环 left<right：mid=(left+right)/2；④若 isPossible (mid)：right=mid；else：left=mid+1；⑤返回 left。时间复杂度 O (mn log H)（H 为最大高度差），空间复杂度 O (mn)（visited 数组）。';minimumEffortPath.hint = ' 二分查找最小可行体力值，用 DFS/BFS 验证可行性，将优化问题转化为判定问题 ';problems.push (minimumEffortPath);
     // 二、字符串类（15 题）// 4016. 最长回文子序列
-    const longestPalindromeSubseq = new ProblemModel ();longestPalindromeSubseq.id = 4016;longestPalindromeSubseq.title = ' 最长回文子序列 ';longestPalindromeSubseq.description = ' 给你一个字符串 s ，找出其中最长的回文子序列，并返回该序列的长度。子序列定义为：不改变剩余字符顺序的情况下，删除某些字符或者不删除任何字符形成的一个序列。';longestPalindromeSubseq.difficulty = ProblemDifficulty.MEDIUM;longestPalindromeSubseq.category = ProblemCategory.STRING;longestPalindromeSubseq.choices = [{id: 'A', text: ' 动态规划：dp [i][j] 表示 s [i..j] 的最长回文子序列长度，s [i]==s [j] 则 dp [i][j]=dp [i+1][j-1]+2，否则取 max (dp [i+1][j], dp [i][j-1])', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有子序列，判断是否回文（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 将问题转为最长公共子序列（s 与反转 s 的 LCS）', isCorrect: false }];longestPalindromeSubseq.explanation = 'DP 解法（空间优化）：①n=s.length；②dp 数组（长度 n），存储当前 i 对应的 j 范围值；③遍历 i 从 n-1 到 0：temp 数组存储当前 i 的结果；temp [i]=1；④遍历 j 从 i+1 到 n-1：if s [i]==s [j]：temp [j] = dp [j-1] + 2；else：temp [j] = max (dp [j], temp [j-1])；⑤dp=temp；⑥返回 dp [n-1]。时间复杂度 O (n²)，空间复杂度 O (n)。';longestPalindromeSubseq.hint = ' 子序列不要求连续，DP 状态需覆盖所有子串范围，通过对角线方向填充表格 ';problems.push (longestPalindromeSubseq);
+    const longestPalindromeSubseq = new ProblemModel ();longestPalindromeSubseq.id = 408;longestPalindromeSubseq.title = ' 最长回文子序列 ';longestPalindromeSubseq.description = ' 给你一个字符串 s ，找出其中最长的回文子序列，并返回该序列的长度。子序列定义为：不改变剩余字符顺序的情况下，删除某些字符或者不删除任何字符形成的一个序列。';longestPalindromeSubseq.difficulty = ProblemDifficulty.MEDIUM;longestPalindromeSubseq.category = ProblemCategory.STRING;longestPalindromeSubseq.choices = [{id: 'A', text: ' 动态规划：dp [i][j] 表示 s [i..j] 的最长回文子序列长度，s [i]==s [j] 则 dp [i][j]=dp [i+1][j-1]+2，否则取 max (dp [i+1][j], dp [i][j-1])', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有子序列，判断是否回文（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 将问题转为最长公共子序列（s 与反转 s 的 LCS）', isCorrect: false }];longestPalindromeSubseq.explanation = 'DP 解法（空间优化）：①n=s.length；②dp 数组（长度 n），存储当前 i 对应的 j 范围值；③遍历 i 从 n-1 到 0：temp 数组存储当前 i 的结果；temp [i]=1；④遍历 j 从 i+1 到 n-1：if s [i]==s [j]：temp [j] = dp [j-1] + 2；else：temp [j] = max (dp [j], temp [j-1])；⑤dp=temp；⑥返回 dp [n-1]。时间复杂度 O (n²)，空间复杂度 O (n)。';longestPalindromeSubseq.hint = ' 子序列不要求连续，DP 状态需覆盖所有子串范围，通过对角线方向填充表格 ';problems.push (longestPalindromeSubseq);
     // 4017. 字符串解码
-    const decodeString = new ProblemModel ();decodeString.id = 4017;decodeString.title = ' 字符串解码 ';decodeString.description = ' 给定一个经过编码的字符串，返回它解码后的字符串。编码规则为: k [encoded_string]，表示其中方括号内部的 encoded_string 正好重复 k 次。注意 k 保证为正整数。你可以认为输入字符串总是有效的；输入字符串中没有额外的空格，且输入的方括号总是符合格式要求的。此外，你可以认为原始数据不包含数字，所有的数字只表示重复的次数 k ，例如不会出现像 3a 或 2 [4] 的输入。';decodeString.difficulty = ProblemDifficulty.MEDIUM;decodeString.category = ProblemCategory.STRING;decodeString.choices = [{ id: 'A', text: ' 栈：两个栈分别存数字和字符串，遇到] 时弹出数字和字符串，拼接后压回字符串栈 ', isCorrect: true },{ id: 'B', text: ' 递归：遇到 [递归处理内部字符串，返回解码结果与数字相乘 ', isCorrect: false },{ id: 'C', text: ' 暴力解析，逐字符处理（无法处理嵌套）', isCorrect: false },{ id: 'D', text: ' 正则表达式替换，逐步替换最内层的编码（需多次替换）', isCorrect: false }];decodeString.explanation = ' 栈解法：①numStack（存重复次数），strStack（存待拼接字符串）；②currentNum=0，currentStr=""；③遍历每个字符 c：④若 c 是数字：currentNum = currentNum*10 + (c-0)；⑤若 c 是字母：currentStr += c；⑥若 c 是 [：numStack.push (currentNum)；strStack.push (currentStr)；重置 currentNum=0，currentStr=""；⑦若 c 是]：num=numStack.pop ()；prevStr=strStack.pop ()；currentStr = prevStr + currentStr.repeat (num)；⑧遍历结束返回 currentStr。时间复杂度 O (n)（解码后长度），空间复杂度 O (n)。';decodeString.hint = ' 栈适合处理嵌套结构，数字栈记录外层重复次数，字符串栈记录外层待拼接内容 ';problems.push (decodeString);
+    const decodeString = new ProblemModel ();decodeString.id = 409;decodeString.title = ' 字符串解码 ';decodeString.description = ' 给定一个经过编码的字符串，返回它解码后的字符串。编码规则为: k [encoded_string]，表示其中方括号内部的 encoded_string 正好重复 k 次。注意 k 保证为正整数。你可以认为输入字符串总是有效的；输入字符串中没有额外的空格，且输入的方括号总是符合格式要求的。此外，你可以认为原始数据不包含数字，所有的数字只表示重复的次数 k ，例如不会出现像 3a 或 2 [4] 的输入。';decodeString.difficulty = ProblemDifficulty.MEDIUM;decodeString.category = ProblemCategory.STRING;decodeString.choices = [{ id: 'A', text: ' 栈：两个栈分别存数字和字符串，遇到] 时弹出数字和字符串，拼接后压回字符串栈 ', isCorrect: true },{ id: 'B', text: ' 递归：遇到 [递归处理内部字符串，返回解码结果与数字相乘 ', isCorrect: false },{ id: 'C', text: ' 暴力解析，逐字符处理（无法处理嵌套）', isCorrect: false },{ id: 'D', text: ' 正则表达式替换，逐步替换最内层的编码（需多次替换）', isCorrect: false }];decodeString.explanation = ' 栈解法：①numStack（存重复次数），strStack（存待拼接字符串）；②currentNum=0，currentStr=""；③遍历每个字符 c：④若 c 是数字：currentNum = currentNum*10 + (c-0)；⑤若 c 是字母：currentStr += c；⑥若 c 是 [：numStack.push (currentNum)；strStack.push (currentStr)；重置 currentNum=0，currentStr=""；⑦若 c 是]：num=numStack.pop ()；prevStr=strStack.pop ()；currentStr = prevStr + currentStr.repeat (num)；⑧遍历结束返回 currentStr。时间复杂度 O (n)（解码后长度），空间复杂度 O (n)。';decodeString.hint = ' 栈适合处理嵌套结构，数字栈记录外层重复次数，字符串栈记录外层待拼接内容 ';problems.push (decodeString);
     // 4019. 字符串的排列
-    const checkInclusion = new ProblemModel ();checkInclusion.id = 4019;checkInclusion.title = ' 字符串的排列 ';checkInclusion.description = ' 给你两个字符串 s1 和 s2 ，写一个函数来判断 s2 是否包含 s1 的排列。如果是，返回 true ；否则，返回 false 。换句话说，s1 的排列之一是 s2 的 子串 。';checkInclusion.difficulty = ProblemDifficulty.MEDIUM;checkInclusion.category = ProblemCategory.STRING;checkInclusion.choices = [{id: 'A', text: ' 滑动窗口（固定长度）：统计 s1 的字符频率，窗口长度为 s1.length，滑动比较频率是否一致 ', isCorrect: true},{ id: 'B', text: ' 生成 s1 的所有排列，检查是否为 s2 子串（时间 O (n!)）', isCorrect: false },{ id: 'C', text: ' 排序 s1 和 s2 的所有子串，比较是否相等（时间 O (n² log n)）', isCorrect: false },{ id: 'D', text: ' 哈希表记录 s1 字符，遍历 s2 子串检查（时间 O (nm)）', isCorrect: false }];checkInclusion.explanation = ' 固定窗口解法：①n=s1.length，m=s2.length；若 n>m 返回 false；②初始化 freq 数组（26 字母），count=0；③遍历 s1：freq [c.charCodeAt (0)-97]++；④遍历 s2 前 n 个字符：freq [c.charCodeAt (0)-97]--；若 freq [c.charCodeAt (0)-97]==0：count++；⑤若 count==26 返回 true；⑥遍历 s2 从 n 到 m-1：左移除字符 leftC：freq [leftC-97]++；若 freq [leftC-97]==1：count--；右加入字符 rightC：freq [rightC-97]--；若 freq [rightC-97]==0：count++；⑦若 count==26 返回 true；⑧返回 false。时间复杂度 O (m)，空间复杂度 O (1)。';checkInclusion.hint = ' 排列的本质是「字符种类和频率相同」，固定窗口长度为 s1 长度，通过频率数组和计数器快速比对 ';problems.push (checkInclusion);
+    const checkInclusion = new ProblemModel ();checkInclusion.id = 410;checkInclusion.title = ' 字符串的排列 ';checkInclusion.description = ' 给你两个字符串 s1 和 s2 ，写一个函数来判断 s2 是否包含 s1 的排列。如果是，返回 true ；否则，返回 false 。换句话说，s1 的排列之一是 s2 的 子串 。';checkInclusion.difficulty = ProblemDifficulty.MEDIUM;checkInclusion.category = ProblemCategory.STRING;checkInclusion.choices = [{id: 'A', text: ' 滑动窗口（固定长度）：统计 s1 的字符频率，窗口长度为 s1.length，滑动比较频率是否一致 ', isCorrect: true},{ id: 'B', text: ' 生成 s1 的所有排列，检查是否为 s2 子串（时间 O (n!)）', isCorrect: false },{ id: 'C', text: ' 排序 s1 和 s2 的所有子串，比较是否相等（时间 O (n² log n)）', isCorrect: false },{ id: 'D', text: ' 哈希表记录 s1 字符，遍历 s2 子串检查（时间 O (nm)）', isCorrect: false }];checkInclusion.explanation = ' 固定窗口解法：①n=s1.length，m=s2.length；若 n>m 返回 false；②初始化 freq 数组（26 字母），count=0；③遍历 s1：freq [c.charCodeAt (0)-97]++；④遍历 s2 前 n 个字符：freq [c.charCodeAt (0)-97]--；若 freq [c.charCodeAt (0)-97]==0：count++；⑤若 count==26 返回 true；⑥遍历 s2 从 n 到 m-1：左移除字符 leftC：freq [leftC-97]++；若 freq [leftC-97]==1：count--；右加入字符 rightC：freq [rightC-97]--；若 freq [rightC-97]==0：count++；⑦若 count==26 返回 true；⑧返回 false。时间复杂度 O (m)，空间复杂度 O (1)。';checkInclusion.hint = ' 排列的本质是「字符种类和频率相同」，固定窗口长度为 s1 长度，通过频率数组和计数器快速比对 ';problems.push (checkInclusion);
     // 4020. 最长有效括号
     // 4023. 最短公共超序列
-    const shortestCommonSupersequence = new ProblemModel ();shortestCommonSupersequence.id = 4023;shortestCommonSupersequence.title = ' 最短公共超序列 ';shortestCommonSupersequence.description = ' 给你两个字符串 str1 和 str2，返回同时以 str1 和 str2 作为子序列的最短字符串。如果答案不止一个，则可以返回其中任意一个。一个字符串 s 包含另一个字符串 t 作为子序列，指可以从 s 中删除一些字符，而不改变其余字符的相对顺序，得到 t 。';shortestCommonSupersequence.difficulty = ProblemDifficulty.HARD;shortestCommonSupersequence.category = ProblemCategory.STRING;shortestCommonSupersequence.choices = [{id: 'A', text: ' 先求最长公共子序列（LCS），再合并 str1 和 str2，LCS 部分仅保留一次 ', isCorrect: true},{ id: 'B', text: ' 动态规划直接构建最短超序列（空间开销大）', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有超序列，找最短（时间 O (2^(m+n))）', isCorrect: false },{ id: 'D', text: ' 贪心选择当前较小的字符（局部最优非全局）', isCorrect: false }];shortestCommonSupersequence.explanation = 'LCS 合并解法：①求 str1 和 str2 的 LCS；②双指针 i=0（str1），j=0（str2），k=0（LCS）；③result=""；④循环 k<LCS.length：⑤while i<str1.length && str1 [i]!=LCS [k]：result+=str1 [i++]；⑥while j<str2.length && str2 [j]!=LCS [k]：result+=str2 [j++]；⑦result+=LCS [k]；i++；j++；k++；⑧添加剩余的 str1 和 str2；⑨返回 result。时间复杂度 O (mn)（求 LCS），空间复杂度 O (mn)。';shortestCommonSupersequence.hint = ' 最短超序列长度 = len (str1)+len (str2)-len (LCS)，核心是找到 LCS，避免重复存储公共部分 ';problems.push (shortestCommonSupersequence);
+    const shortestCommonSupersequence = new ProblemModel ();shortestCommonSupersequence.id = 411;shortestCommonSupersequence.title = ' 最短公共超序列 ';shortestCommonSupersequence.description = ' 给你两个字符串 str1 和 str2，返回同时以 str1 和 str2 作为子序列的最短字符串。如果答案不止一个，则可以返回其中任意一个。一个字符串 s 包含另一个字符串 t 作为子序列，指可以从 s 中删除一些字符，而不改变其余字符的相对顺序，得到 t 。';shortestCommonSupersequence.difficulty = ProblemDifficulty.HARD;shortestCommonSupersequence.category = ProblemCategory.STRING;shortestCommonSupersequence.choices = [{id: 'A', text: ' 先求最长公共子序列（LCS），再合并 str1 和 str2，LCS 部分仅保留一次 ', isCorrect: true},{ id: 'B', text: ' 动态规划直接构建最短超序列（空间开销大）', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有超序列，找最短（时间 O (2^(m+n))）', isCorrect: false },{ id: 'D', text: ' 贪心选择当前较小的字符（局部最优非全局）', isCorrect: false }];shortestCommonSupersequence.explanation = 'LCS 合并解法：①求 str1 和 str2 的 LCS；②双指针 i=0（str1），j=0（str2），k=0（LCS）；③result=""；④循环 k<LCS.length：⑤while i<str1.length && str1 [i]!=LCS [k]：result+=str1 [i++]；⑥while j<str2.length && str2 [j]!=LCS [k]：result+=str2 [j++]；⑦result+=LCS [k]；i++；j++；k++；⑧添加剩余的 str1 和 str2；⑨返回 result。时间复杂度 O (mn)（求 LCS），空间复杂度 O (mn)。';shortestCommonSupersequence.hint = ' 最短超序列长度 = len (str1)+len (str2)-len (LCS)，核心是找到 LCS，避免重复存储公共部分 ';problems.push (shortestCommonSupersequence);
     // 4024. 验证回文串 II
-    const validPalindrome = new ProblemModel ();validPalindrome.id = 4024;validPalindrome.title = ' 验证回文串 II';validPalindrome.description = ' 给你一个字符串 s，最多可以从中删除一个字符，请你判断是否能成为回文字符串。';validPalindrome.difficulty = ProblemDifficulty.EASY;validPalindrome.category = ProblemCategory.STRING;validPalindrome.choices = [{id: 'A', text: ' 双指针：左右指针对比，不相等时尝试删除左或右字符，递归 / 迭代判断剩余子串 ', isCorrect: true},{ id: 'B', text: ' 暴力删除每个字符，判断是否为回文（时间 O (n²)）', isCorrect: false },{ id: 'C', text: ' 反转字符串，比较差异位置是否仅一处（逻辑错误）', isCorrect: false },{ id: 'D', text: ' 动态规划判断是否存在回文子串（未利用删除一次的条件）', isCorrect: false }];validPalindrome.explanation = ' 双指针解法：①定义辅助函数 isPal (l, r)：while l<r：if s [l]!=s [r] return false；l++；r--；return true；②l=0，r=s.length-1；③while l<r：④if s [l]==s [r]：l++；r--；⑤else：return isPal (l+1, r) || isPal (l, r-1)；⑥return true。时间复杂度 O (n)，空间复杂度 O (1)。';validPalindrome.hint = ' 仅当首次遇到不相等字符时，才有两种删除选择（左或右），后续子串需严格回文 ';problems.push (validPalindrome);
+    const validPalindrome = new ProblemModel ();validPalindrome.id = 412;validPalindrome.title = ' 验证回文串 II';validPalindrome.description = ' 给你一个字符串 s，最多可以从中删除一个字符，请你判断是否能成为回文字符串。';validPalindrome.difficulty = ProblemDifficulty.EASY;validPalindrome.category = ProblemCategory.STRING;validPalindrome.choices = [{id: 'A', text: ' 双指针：左右指针对比，不相等时尝试删除左或右字符，递归 / 迭代判断剩余子串 ', isCorrect: true},{ id: 'B', text: ' 暴力删除每个字符，判断是否为回文（时间 O (n²)）', isCorrect: false },{ id: 'C', text: ' 反转字符串，比较差异位置是否仅一处（逻辑错误）', isCorrect: false },{ id: 'D', text: ' 动态规划判断是否存在回文子串（未利用删除一次的条件）', isCorrect: false }];validPalindrome.explanation = ' 双指针解法：①定义辅助函数 isPal (l, r)：while l<r：if s [l]!=s [r] return false；l++；r--；return true；②l=0，r=s.length-1；③while l<r：④if s [l]==s [r]：l++；r--；⑤else：return isPal (l+1, r) || isPal (l, r-1)；⑥return true。时间复杂度 O (n)，空间复杂度 O (1)。';validPalindrome.hint = ' 仅当首次遇到不相等字符时，才有两种删除选择（左或右），后续子串需严格回文 ';problems.push (validPalindrome);
 
     // 接字符串类（续）
     // 4026. 最长重复子串
     const longestDupSubstring = new ProblemModel();
-    longestDupSubstring.id = 4026;
+    longestDupSubstring.id = 413;
     longestDupSubstring.title = '最长重复子串';
     longestDupSubstring.description = '给你一个字符串 s ，返回 s 中最长的 重复子串 。如果 s 中没有重复子串，返回空字符串 "" 。';
     longestDupSubstring.difficulty = ProblemDifficulty.HARD;
@@ -7892,7 +7859,7 @@ public:
 
     // 4027. 字符串压缩
     const compressString = new ProblemModel();
-    compressString.id = 4027;
+    compressString.id = 414;
     compressString.title = '字符串压缩';
     compressString.description = '字符串压缩。利用字符重复出现的次数，编写一种方法，实现基本的字符串压缩功能。比如，字符串 aabcccccaaa 会变为 a2b1c5a3。若压缩后的字符串没有变短，则返回原先的字符串。你可以假设字符串中只包含大小写英文字母（a至z）。';
     compressString.difficulty = ProblemDifficulty.EASY;
@@ -7909,7 +7876,7 @@ public:
 
     // 4028. 翻转字符串里的单词
     const reverseWords = new ProblemModel();
-    reverseWords.id = 4028;
+    reverseWords.id = 415;
     reverseWords.title = '翻转字符串里的单词';
     reverseWords.description = '给你一个字符串 s ，逐个翻转字符串中的所有 单词 。单词 是由非空格字符组成的字符串。s 中使用至少一个空格将字符串中的 单词 分隔开。请你返回一个翻转 s 中单词顺序并用单个空格相连的字符串。说明：输入字符串 s 可以在前面、后面或者单词间包含多余的空格。翻转后单词间应当仅用一个空格分隔。翻转后的字符串中不应包含额外的空格。';
     reverseWords.difficulty = ProblemDifficulty.MEDIUM;
@@ -7926,7 +7893,7 @@ public:
 
     // 4029. 实现Trie(前缀树)
     const TrieImplementation = new ProblemModel();
-    TrieImplementation.id = 4029;
+    TrieImplementation.id = 416;
     TrieImplementation.title = '实现Trie(前缀树)';
     TrieImplementation.description = 'Trie（发音类似 "try"）或者说 前缀树 是一种树形数据结构，用于高效地存储和检索字符串数据集中的键。这一数据结构有相当多的应用情景，例如自动补完和拼写检查。请实现 Trie 类：Trie() 初始化前缀树对象。void insert(String word) 向前缀树中插入字符串 word 。boolean search(String word) 如果字符串 word 在前缀树中，返回 true（即，在检索之前已经插入）；否则，返回 false 。boolean startsWith(String prefix) 如果之前已经插入的字符串 word 的前缀之一为 prefix ，返回 true ；否则，返回 false 。';
     TrieImplementation.difficulty = ProblemDifficulty.MEDIUM;
@@ -7943,7 +7910,7 @@ public:
 
     // 4030. 单词拆分II
     const wordBreakII = new ProblemModel();
-    wordBreakII.id = 4030;
+    wordBreakII.id = 417;
     wordBreakII.title = '单词拆分II';
     wordBreakII.description = '给定一个字符串 s 和一个字符串字典 wordDict ，在字符串 s 中增加空格来构建一个句子，使得句子中所有的单词都在词典中。以任意顺序 返回所有这些可能的句子。注意：词典中的同一个单词可能在分段中被重复使用多次。';
     wordBreakII.difficulty = ProblemDifficulty.HARD;
@@ -7962,7 +7929,7 @@ public:
     // 三、二叉树类（15题）
     // 4031. 二叉树的层序遍历
     const levelOrder = new ProblemModel();
-    levelOrder.id = 4031;
+    levelOrder.id = 418;
     levelOrder.title = '二叉树的层序遍历';
     levelOrder.description = '给你二叉树的根节点 root ，返回其节点值的 层序遍历 。 （即逐层地，从左到右访问所有节点）。';
     levelOrder.difficulty = ProblemDifficulty.MEDIUM;
@@ -7980,7 +7947,7 @@ public:
 
     // 4033. 从前序与中序遍历序列构造二叉树
     const buildTreeFromPreIn = new ProblemModel();
-    buildTreeFromPreIn.id = 4033;
+    buildTreeFromPreIn.id = 419;
     buildTreeFromPreIn.title = '从前序与中序遍历序列构造二叉树';
     buildTreeFromPreIn.description = '给定两个整数数组 preorder 和 inorder ，其中 preorder 是二叉树的先序遍历， inorder 是同一棵树的中序遍历，请构造二叉树并返回其根节点。';
     buildTreeFromPreIn.difficulty = ProblemDifficulty.MEDIUM;
@@ -7997,7 +7964,7 @@ public:
 
     // 4034. 二叉树中的最大路径和
     const maxPathSum = new ProblemModel();
-    maxPathSum.id = 4034;
+    maxPathSum.id = 420;
     maxPathSum.title = '二叉树中的最大路径和';
     maxPathSum.description = '路径 被定义为一条从树中任意节点出发，沿父节点-子节点连接，达到任意节点的序列。同一个节点在一条路径序列中 至多出现一次 。该路径 至少包含一个 节点，且不一定经过根节点。路径和 是路径中各节点值的总和。给你一个二叉树的根节点 root ，返回其 最大路径和 。';
     maxPathSum.difficulty = ProblemDifficulty.HARD;
@@ -8015,7 +7982,7 @@ public:
 
     // 4036. 二叉树的序列化与反序列化
     const serializeDeserializeTree = new ProblemModel();
-    serializeDeserializeTree.id = 4036;
+    serializeDeserializeTree.id = 421;
     serializeDeserializeTree.title = '二叉树的序列化与反序列化';
     serializeDeserializeTree.description = '序列化是将一个数据结构或者对象转换为连续的比特位的操作，进而可以将转换后的数据存储在一个文件或者内存中，同时也可以通过网络传输到另一个计算机环境，采取相反方式重构得到原数据。请设计一个算法来实现二叉树的序列化与反序列化。这里不限定你的序列 / 反序列化算法执行逻辑，你只需要保证一个二叉树可以被序列化为一个字符串并且将这个字符串反序列化为原始的树结构。';
     serializeDeserializeTree.difficulty = ProblemDifficulty.HARD;
@@ -8032,7 +7999,7 @@ public:
 
     // 4037. 验证二叉搜索树
     const isValidBST = new ProblemModel();
-    isValidBST.id = 4037;
+    isValidBST.id = 422;
     isValidBST.title = '验证二叉搜索树';
     isValidBST.description = '给你一个二叉树的根节点 root ，判断其是否是一个有效的二叉搜索树。有效 二叉搜索树定义如下：节点的左子树只包含 小于 当前节点的数。节点的右子树只包含 大于 当前节点的数。所有左子树和右子树自身必须也是二叉搜索树。';
     isValidBST.difficulty = ProblemDifficulty.MEDIUM;
@@ -8051,7 +8018,7 @@ public:
 
     // 4040. 寻找二叉树的最近公共祖先
     const lowestCommonAncestorBinaryTree = new ProblemModel();
-    lowestCommonAncestorBinaryTree.id = 4040;
+    lowestCommonAncestorBinaryTree.id = 423;
     lowestCommonAncestorBinaryTree.title = '寻找二叉树的最近公共祖先';
     lowestCommonAncestorBinaryTree.description = '给定一个二叉树, 找到该树中两个指定节点的最近公共祖先。百度百科中最近公共祖先的定义为：“对于有根树 T 的两个结点 p、q，最近公共祖先表示为一个结点 x，满足 x 是 p、q 的祖先且 x 的深度尽可能大（一个节点也可以是它自己的祖先）。”';
     lowestCommonAncestorBinaryTree.difficulty = ProblemDifficulty.MEDIUM;
@@ -8068,7 +8035,7 @@ public:
 
     // 4041. 二叉树的坡度
     const findTilt = new ProblemModel();
-    findTilt.id = 4041;
+    findTilt.id = 424;
     findTilt.title = '二叉树的坡度';
     findTilt.description = '给定一个二叉树，计算 整个树 的坡度 。一个树的 节点的坡度 定义为，该节点左子树的节点之和和右子树节点之和的 绝对差 。如果没有左子树，左子树的节点之和为 0 ；没有右子树同理。整个树的坡度就是所有节点的坡度之和。';
     findTilt.difficulty = ProblemDifficulty.EASY;
@@ -8085,7 +8052,7 @@ public:
 
     // 4042. 路径总和II
     const pathSumII = new ProblemModel();
-    pathSumII.id = 4042;
+    pathSumII.id = 425;
     pathSumII.title = '路径总和II';
     pathSumII.description = '给你二叉树的根节点 root 和一个整数目标和 targetSum ，找出所有 从根节点到叶子节点 路径总和等于给定目标和的路径。叶子节点 是指没有子节点的节点。';
     pathSumII.difficulty = ProblemDifficulty.MEDIUM;
@@ -8102,7 +8069,7 @@ public:
 
     // 4043. 二叉搜索树中的插入操作
     const insertIntoBST = new ProblemModel();
-    insertIntoBST.id = 4043;
+    insertIntoBST.id = 426;
     insertIntoBST.title = '二叉搜索树中的插入操作';
     insertIntoBST.description = '给定二叉搜索树（BST）的根节点 root 和要插入树中的值 value ，将值插入二叉搜索树。 返回插入后二叉搜索树的根节点。 输入数据 保证 ，新值和原始二叉搜索树中的任意节点值都不同。注意，可能存在多种有效的插入方式，只要树在插入后仍保持为二叉搜索树即可。 你可以返回 任意有效的结果 。';
     insertIntoBST.difficulty = ProblemDifficulty.MEDIUM;
@@ -8119,7 +8086,7 @@ public:
 
     // 4044. 二叉树的层平均值
     const averageOfLevels = new ProblemModel();
-    averageOfLevels.id = 4044;
+    averageOfLevels.id = 427;
     averageOfLevels.title = '二叉树的层平均值';
     averageOfLevels.description = '给定一个非空二叉树的根节点 root , 以数组的形式返回每一层节点的平均值。与实际答案相差 10^-5 以内的答案可以被接受。';
     averageOfLevels.difficulty = ProblemDifficulty.EASY;
@@ -8136,7 +8103,7 @@ public:
 
     // 4045. 二叉树的镜像
     const mirrorTree = new ProblemModel();
-    mirrorTree.id = 4045;
+    mirrorTree.id = 428;
     mirrorTree.title = '二叉树的镜像';
     mirrorTree.description = '请完成一个函数，输入一个二叉树，该函数输出它的镜像。';
     mirrorTree.difficulty = ProblemDifficulty.EASY;
@@ -8152,49 +8119,49 @@ public:
     problems.push(mirrorTree);
 
     // 4047. 打家劫舍 II
-    const robII = new ProblemModel ();robII.id = 4047;robII.title = ' 打家劫舍 II';robII.description = ' 你是一个专业的小偷，计划偷窃沿街的房屋，每间房内都藏有一定的现金。这个地方所有的房屋都 围成一圈 ，这意味着第一个房屋和最后一个房屋是相邻的。同时，相邻的房屋装有相互连通的防盗系统，如果两间相邻的房屋在同一晚上被小偷闯入，系统会自动报警。给定一个代表每个房屋存放金额的非负整数数组，计算你 在不触动警报装置的情况下 ，今晚能够偷窃到的最高金额。';robII.difficulty = ProblemDifficulty.MEDIUM;robII.category = ProblemCategory.DYNAMIC_PROGRAMMING;robII.choices = [{id: 'A', text: ' 拆分问题：分别计算偷 [0..n-2] 和 [1..n-1] 的最大金额，取两者最大值 ', isCorrect: true },{ id: 'B', text: ' 直接在 I 的基础上修改 DP 状态，加入环形判断（逻辑复杂）', isCorrect: false },{ id: 'C', text: ' 贪心选择排除金额最小的房屋（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 递归遍历所有可能（时间 O (2^n)，超时）', isCorrect: false }];robII.explanation = ' 拆分 DP 解法：①定义辅助函数 robRange (nums, start, end)：实现打家劫舍 I 的逻辑，返回该区间的最大金额；②n=nums.length；if n==0 return 0；if n==1 return nums [0]；③return Math.max (robRange (nums, 0, n-2), robRange (nums, 1, n-1))。时间复杂度 O (n)，空间复杂度 O (1)。';robII.hint = ' 环形问题的关键是「拆分无环子问题」，由于首尾相邻，只需排除首或尾其一，转化为线性打家劫舍问题 ';problems.push (robII);
+    const robII = new ProblemModel ();robII.id = 429;robII.title = ' 打家劫舍 II';robII.description = ' 你是一个专业的小偷，计划偷窃沿街的房屋，每间房内都藏有一定的现金。这个地方所有的房屋都 围成一圈 ，这意味着第一个房屋和最后一个房屋是相邻的。同时，相邻的房屋装有相互连通的防盗系统，如果两间相邻的房屋在同一晚上被小偷闯入，系统会自动报警。给定一个代表每个房屋存放金额的非负整数数组，计算你 在不触动警报装置的情况下 ，今晚能够偷窃到的最高金额。';robII.difficulty = ProblemDifficulty.MEDIUM;robII.category = ProblemCategory.DYNAMIC_PROGRAMMING;robII.choices = [{id: 'A', text: ' 拆分问题：分别计算偷 [0..n-2] 和 [1..n-1] 的最大金额，取两者最大值 ', isCorrect: true },{ id: 'B', text: ' 直接在 I 的基础上修改 DP 状态，加入环形判断（逻辑复杂）', isCorrect: false },{ id: 'C', text: ' 贪心选择排除金额最小的房屋（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 递归遍历所有可能（时间 O (2^n)，超时）', isCorrect: false }];robII.explanation = ' 拆分 DP 解法：①定义辅助函数 robRange (nums, start, end)：实现打家劫舍 I 的逻辑，返回该区间的最大金额；②n=nums.length；if n==0 return 0；if n==1 return nums [0]；③return Math.max (robRange (nums, 0, n-2), robRange (nums, 1, n-1))。时间复杂度 O (n)，空间复杂度 O (1)。';robII.hint = ' 环形问题的关键是「拆分无环子问题」，由于首尾相邻，只需排除首或尾其一，转化为线性打家劫舍问题 ';problems.push (robII);
     // 4048. 最长公共子序列
-    const longestCommonSubsequence = new ProblemModel ();longestCommonSubsequence.id = 4048;longestCommonSubsequence.title = ' 最长公共子序列 ';longestCommonSubsequence.description = ' 给定两个字符串 text1 和 text2，返回这两个字符串的最长 公共子序列 的长度。如果不存在 公共子序列 ，返回 0 。一个字符串的 子序列 是指这样一个新的字符串：它是由原字符串在不改变字符的相对顺序的情况下删除某些字符（也可以不删除任何字符）后组成的新字符串。例如，"ace" 是 "abcde" 的子序列，但 "aec" 不是 "abcde" 的子序列。两个字符串的 公共子序列 是这两个字符串所共同拥有的子序列。';longestCommonSubsequence.difficulty = ProblemDifficulty.MEDIUM;longestCommonSubsequence.category = ProblemCategory.DYNAMIC_PROGRAMMING;longestCommonSubsequence.choices = [{id: 'A', text: 'DP：dp [i][j] 表示 text1 前 i 个与 text2 前 j 个的 LCS 长度，text1 [i-1]==text2 [j-1] 则 dp [i][j]=dp [i-1][j-1]+1，否则取 max (dp [i-1][j], dp [i][j-1])', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP（空间开销大）', isCorrect: false },{ id: 'C', text: ' 暴力枚举 text1 的所有子序列，检查是否在 text2 中（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 哈希表存储 text2 的字符位置，再遍历 text1 匹配（无法处理顺序）', isCorrect: false }];longestCommonSubsequence.explanation = ' 空间优化 DP：①m=text1.length，n=text2.length；②dp 数组（长度 n+1）初始化 0；③for i 从 1 到 m：prev=0；④for j 从 1 到 n：temp=dp [j]；⑤if text1 [i-1]==text2 [j-1]：dp [j] = prev + 1；⑥else：dp [j] = Math.max (dp [j], dp [j-1])；⑦prev=temp；⑧return dp [n]。时间复杂度 O (mn)，空间复杂度 O (n)。';longestCommonSubsequence.hint = ' 子序列不要求连续，DP 状态需覆盖两个字符串的所有前缀组合，通过空间优化减少存储开销 ';problems.push (longestCommonSubsequence);
+    const longestCommonSubsequence = new ProblemModel ();longestCommonSubsequence.id = 430;longestCommonSubsequence.title = ' 最长公共子序列 ';longestCommonSubsequence.description = ' 给定两个字符串 text1 和 text2，返回这两个字符串的最长 公共子序列 的长度。如果不存在 公共子序列 ，返回 0 。一个字符串的 子序列 是指这样一个新的字符串：它是由原字符串在不改变字符的相对顺序的情况下删除某些字符（也可以不删除任何字符）后组成的新字符串。例如，"ace" 是 "abcde" 的子序列，但 "aec" 不是 "abcde" 的子序列。两个字符串的 公共子序列 是这两个字符串所共同拥有的子序列。';longestCommonSubsequence.difficulty = ProblemDifficulty.MEDIUM;longestCommonSubsequence.category = ProblemCategory.DYNAMIC_PROGRAMMING;longestCommonSubsequence.choices = [{id: 'A', text: 'DP：dp [i][j] 表示 text1 前 i 个与 text2 前 j 个的 LCS 长度，text1 [i-1]==text2 [j-1] 则 dp [i][j]=dp [i-1][j-1]+1，否则取 max (dp [i-1][j], dp [i][j-1])', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP（空间开销大）', isCorrect: false },{ id: 'C', text: ' 暴力枚举 text1 的所有子序列，检查是否在 text2 中（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 哈希表存储 text2 的字符位置，再遍历 text1 匹配（无法处理顺序）', isCorrect: false }];longestCommonSubsequence.explanation = ' 空间优化 DP：①m=text1.length，n=text2.length；②dp 数组（长度 n+1）初始化 0；③for i 从 1 到 m：prev=0；④for j 从 1 到 n：temp=dp [j]；⑤if text1 [i-1]==text2 [j-1]：dp [j] = prev + 1；⑥else：dp [j] = Math.max (dp [j], dp [j-1])；⑦prev=temp；⑧return dp [n]。时间复杂度 O (mn)，空间复杂度 O (n)。';longestCommonSubsequence.hint = ' 子序列不要求连续，DP 状态需覆盖两个字符串的所有前缀组合，通过空间优化减少存储开销 ';problems.push (longestCommonSubsequence);
     // 4052. 最长递增子序列的个数
-    const findNumberOfLIS = new ProblemModel ();findNumberOfLIS.id = 4052;findNumberOfLIS.title = ' 最长递增子序列的个数 ';findNumberOfLIS.description = ' 给定一个未排序的整数数组，找到最长递增子序列的个数。';findNumberOfLIS.difficulty = ProblemDifficulty.MEDIUM;findNumberOfLIS.category = ProblemCategory.DYNAMIC_PROGRAMMING;findNumberOfLIS.choices = [{id: 'A', text: 'DP：len [i] 表示以 i 结尾的 LIS 长度，cnt [i] 表示个数，遍历 j<i 更新 len 和 cnt，最后统计最长长度的总个数 ', isCorrect: true },{ id: 'B', text: ' 贪心 + 二分，记录每个长度的个数（实现复杂）', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有子序列，统计最长的个数（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 递归 + 记忆化，记录每个位置的 LIS 长度和个数（时间效率低）', isCorrect: false }];findNumberOfLIS.explanation = 'DP 解法：①n=nums.length；if n<=1 return n；②len 数组（长度 n）初始化 1，cnt 数组（长度 n）初始化 1；③maxLen=1；④for i from 1 to n-1：⑤for j from 0 to i-1：⑥if nums [j] < nums [i]：⑦if len [j]+1 > len [i]：len [i]=len [j]+1；cnt [i]=cnt [j]；⑧else if len [j]+1 == len [i]：cnt [i] += cnt [j]；⑨maxLen=Math.max (maxLen, len [i])；⑩result=0；for i from 0 to n-1：if len [i]==maxLen：result += cnt [i]；return result。时间复杂度 O (n²)，空间复杂度 O (n)。';findNumberOfLIS.hint = ' 在常规 LIS 的 DP 基础上，增加计数数组记录每个长度的子序列个数，最后汇总最长长度的总计数 ';problems.push (findNumberOfLIS);
+    const findNumberOfLIS = new ProblemModel ();findNumberOfLIS.id = 431;findNumberOfLIS.title = ' 最长递增子序列的个数 ';findNumberOfLIS.description = ' 给定一个未排序的整数数组，找到最长递增子序列的个数。';findNumberOfLIS.difficulty = ProblemDifficulty.MEDIUM;findNumberOfLIS.category = ProblemCategory.DYNAMIC_PROGRAMMING;findNumberOfLIS.choices = [{id: 'A', text: 'DP：len [i] 表示以 i 结尾的 LIS 长度，cnt [i] 表示个数，遍历 j<i 更新 len 和 cnt，最后统计最长长度的总个数 ', isCorrect: true },{ id: 'B', text: ' 贪心 + 二分，记录每个长度的个数（实现复杂）', isCorrect: false },{ id: 'C', text: ' 暴力枚举所有子序列，统计最长的个数（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 递归 + 记忆化，记录每个位置的 LIS 长度和个数（时间效率低）', isCorrect: false }];findNumberOfLIS.explanation = 'DP 解法：①n=nums.length；if n<=1 return n；②len 数组（长度 n）初始化 1，cnt 数组（长度 n）初始化 1；③maxLen=1；④for i from 1 to n-1：⑤for j from 0 to i-1：⑥if nums [j] < nums [i]：⑦if len [j]+1 > len [i]：len [i]=len [j]+1；cnt [i]=cnt [j]；⑧else if len [j]+1 == len [i]：cnt [i] += cnt [j]；⑨maxLen=Math.max (maxLen, len [i])；⑩result=0；for i from 0 to n-1：if len [i]==maxLen：result += cnt [i]；return result。时间复杂度 O (n²)，空间复杂度 O (n)。';findNumberOfLIS.hint = ' 在常规 LIS 的 DP 基础上，增加计数数组记录每个长度的子序列个数，最后汇总最长长度的总计数 ';problems.push (findNumberOfLIS);
     // 4053. 分割回文串 II
-    const minCut = new ProblemModel ();minCut.id = 4053;minCut.title = ' 分割回文串 II';minCut.description = ' 给你一个字符串 s，请你将 s 分割成一些子串，使每个子串都是回文。返回符合要求的 最少分割次数 。';minCut.difficulty = ProblemDifficulty.HARD;minCut.category = ProblemCategory.DYNAMIC_PROGRAMMING;minCut.choices = [{id: 'A', text: ' 双 DP：①isPal [i][j] 标记 s [i..j] 是否回文；②dp [i] 表示 s [0..i] 的最少分割数，dp [i] = min (dp [j-1]+1)（j<=i 且 s [j..i] 回文）', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，枚举所有分割点（时间 O (2^n)）', isCorrect: false },{ id: 'C', text: ' 贪心选择最短回文子串（无法保证全局最优）', isCorrect: false },{ id: 'D', text: 'BFS，按分割次数分层（空间开销大）', isCorrect: false }];minCut.explanation = ' 双 DP 解法：①n=s.length；②isPal 二维数组初始化 false；③for i from n-1 down to 0：④for j from i to n-1：⑤if s [i]==s [j] && (j-i<=1 || isPal [i+1][j-1])：isPal [i][j]=true；⑥dp 数组初始化 Infinity；dp [0]=0；⑦for i from 1 to n-1：⑧if isPal [0][i]：dp [i]=0；continue；⑨for j from 1 to i：⑩if isPal [j][i] && dp [j-1]+1 < dp [i]：dp [i] = dp [j-1]+1；⑪return dp [n-1]。时间复杂度 O (n²)，空间复杂度 O (n²)。';minCut.hint = ' 先预处理回文子串减少重复判断，再用 DP 枚举所有可能的分割点，逐步更新最少分割次数 ';problems.push (minCut);
+    const minCut = new ProblemModel ();minCut.id = 432;minCut.title = ' 分割回文串 II';minCut.description = ' 给你一个字符串 s，请你将 s 分割成一些子串，使每个子串都是回文。返回符合要求的 最少分割次数 。';minCut.difficulty = ProblemDifficulty.HARD;minCut.category = ProblemCategory.DYNAMIC_PROGRAMMING;minCut.choices = [{id: 'A', text: ' 双 DP：①isPal [i][j] 标记 s [i..j] 是否回文；②dp [i] 表示 s [0..i] 的最少分割数，dp [i] = min (dp [j-1]+1)（j<=i 且 s [j..i] 回文）', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，枚举所有分割点（时间 O (2^n)）', isCorrect: false },{ id: 'C', text: ' 贪心选择最短回文子串（无法保证全局最优）', isCorrect: false },{ id: 'D', text: 'BFS，按分割次数分层（空间开销大）', isCorrect: false }];minCut.explanation = ' 双 DP 解法：①n=s.length；②isPal 二维数组初始化 false；③for i from n-1 down to 0：④for j from i to n-1：⑤if s [i]==s [j] && (j-i<=1 || isPal [i+1][j-1])：isPal [i][j]=true；⑥dp 数组初始化 Infinity；dp [0]=0；⑦for i from 1 to n-1：⑧if isPal [0][i]：dp [i]=0；continue；⑨for j from 1 to i：⑩if isPal [j][i] && dp [j-1]+1 < dp [i]：dp [i] = dp [j-1]+1；⑪return dp [n-1]。时间复杂度 O (n²)，空间复杂度 O (n²)。';minCut.hint = ' 先预处理回文子串减少重复判断，再用 DP 枚举所有可能的分割点，逐步更新最少分割次数 ';problems.push (minCut);
     // 4055. 最长回文子串
-    const longestPalindromeSubstring = new ProblemModel ();longestPalindromeSubstring.id = 4055;longestPalindromeSubstring.title = ' 最长回文子串 ';longestPalindromeSubstring.description = ' 给你一个字符串 s，找到 s 中最长的回文子串。';longestPalindromeSubstring.difficulty = ProblemDifficulty.MEDIUM;longestPalindromeSubstring.category = ProblemCategory.DYNAMIC_PROGRAMMING;longestPalindromeSubstring.choices = [{id: 'A', text: ' 中心扩展法：以每个字符 / 每对相邻字符为中心，扩展找最长回文，记录起始和长度 ', isCorrect: true},{ id: 'B', text: 'DP：dp [i][j] 标记 s [i..j] 是否回文，从短到长枚举子串长度 ', isCorrect: false },{ id: 'C', text: 'Manacher 算法，线性时间复杂度（实现复杂）', isCorrect: false },{ id: 'D', text: ' 暴力枚举所有子串，判断是否回文（时间 O (n³)）', isCorrect: false }];longestPalindromeSubstring.explanation = ' 中心扩展解法：①maxLen=1，start=0；②定义 expand (l, r)：while l>=0 且 r<s.length 且 s [l]==s [r]：l--；r++；return {len: r-l-1, start: l+1}；③for i from 0 to s.length-1：④{len1, start1}=expand (i,i)；{len2, start2}=expand (i,i+1)；⑤currentLen=Math.max (len1, len2)；⑥if currentLen>maxLen：maxLen=currentLen；start= len1>len2 ? start1 : start2；⑦return s.slice (start, start+maxLen)。时间复杂度 O (n²)，空间复杂度 O (1)。';longestPalindromeSubstring.hint = ' 回文具有对称性，中心扩展法通过遍历所有可能的中心，高效找到最长回文，空间复杂度最优 ';problems.push (longestPalindromeSubstring);
+    const longestPalindromeSubstring = new ProblemModel ();longestPalindromeSubstring.id = 433;longestPalindromeSubstring.title = ' 最长回文子串 ';longestPalindromeSubstring.description = ' 给你一个字符串 s，找到 s 中最长的回文子串。';longestPalindromeSubstring.difficulty = ProblemDifficulty.MEDIUM;longestPalindromeSubstring.category = ProblemCategory.DYNAMIC_PROGRAMMING;longestPalindromeSubstring.choices = [{id: 'A', text: ' 中心扩展法：以每个字符 / 每对相邻字符为中心，扩展找最长回文，记录起始和长度 ', isCorrect: true},{ id: 'B', text: 'DP：dp [i][j] 标记 s [i..j] 是否回文，从短到长枚举子串长度 ', isCorrect: false },{ id: 'C', text: 'Manacher 算法，线性时间复杂度（实现复杂）', isCorrect: false },{ id: 'D', text: ' 暴力枚举所有子串，判断是否回文（时间 O (n³)）', isCorrect: false }];longestPalindromeSubstring.explanation = ' 中心扩展解法：①maxLen=1，start=0；②定义 expand (l, r)：while l>=0 且 r<s.length 且 s [l]==s [r]：l--；r++；return {len: r-l-1, start: l+1}；③for i from 0 to s.length-1：④{len1, start1}=expand (i,i)；{len2, start2}=expand (i,i+1)；⑤currentLen=Math.max (len1, len2)；⑥if currentLen>maxLen：maxLen=currentLen；start= len1>len2 ? start1 : start2；⑦return s.slice (start, start+maxLen)。时间复杂度 O (n²)，空间复杂度 O (1)。';longestPalindromeSubstring.hint = ' 回文具有对称性，中心扩展法通过遍历所有可能的中心，高效找到最长回文，空间复杂度最优 ';problems.push (longestPalindromeSubstring);
     // 4056. 编辑距离
-    const minDistanceEdit = new ProblemModel ();minDistanceEdit.id = 4056;minDistanceEdit.title = ' 编辑距离 ';minDistanceEdit.description = ' 给你两个单词 word1 和 word2， 请返回将 word1 转换成 word2 所使用的最少操作数 。你可以对一个单词进行如下三种操作：1. 插入一个字符；2. 删除一个字符；3. 替换一个字符。';minDistanceEdit.difficulty = ProblemDifficulty.HARD;minDistanceEdit.category = ProblemCategory.DYNAMIC_PROGRAMMING;minDistanceEdit.choices = [{id: 'A', text: 'DP：dp [i][j] 表示 word1 前 i 个转 word2 前 j 个的最少操作，相同则继承 dp [i-1][j-1]，否则取 min (插入 / 删除 / 替换)+1', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP（时间效率低）', isCorrect: false },{ id: 'C', text: ' 贪心选择优先匹配相同字符（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 字符串哈希，比较子串相似度（逻辑错误）', isCorrect: false }];minDistanceEdit.explanation = ' 空间优化 DP：①m=word1.length，n=word2.length；②dp 数组（长度 n+1）初始化 0..n；③for i from 1 to m：④prev=dp [0]；dp [0]=i；⑤for j from 1 to n：⑥temp=dp [j]；⑦if word1 [i-1]==word2 [j-1]：dp [j]=prev；⑧else：dp [j] = 1 + Math.min (dp [j], dp [j-1], prev)；⑨prev=temp；⑩return dp [n]。时间复杂度 O (mn)，空间复杂度 O (n)。';minDistanceEdit.hint = ' 编辑距离是经典 DP 问题，核心是「子问题分解」，每种操作对应不同的状态转移，空间优化后可降低存储开销 ';problems.push (minDistanceEdit);
+    const minDistanceEdit = new ProblemModel ();minDistanceEdit.id = 434;minDistanceEdit.title = ' 编辑距离 ';minDistanceEdit.description = ' 给你两个单词 word1 和 word2， 请返回将 word1 转换成 word2 所使用的最少操作数 。你可以对一个单词进行如下三种操作：1. 插入一个字符；2. 删除一个字符；3. 替换一个字符。';minDistanceEdit.difficulty = ProblemDifficulty.HARD;minDistanceEdit.category = ProblemCategory.DYNAMIC_PROGRAMMING;minDistanceEdit.choices = [{id: 'A', text: 'DP：dp [i][j] 表示 word1 前 i 个转 word2 前 j 个的最少操作，相同则继承 dp [i-1][j-1]，否则取 min (插入 / 删除 / 替换)+1', isCorrect: true },{ id: 'B', text: ' 递归 + 记忆化，逻辑同 DP（时间效率低）', isCorrect: false },{ id: 'C', text: ' 贪心选择优先匹配相同字符（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 字符串哈希，比较子串相似度（逻辑错误）', isCorrect: false }];minDistanceEdit.explanation = ' 空间优化 DP：①m=word1.length，n=word2.length；②dp 数组（长度 n+1）初始化 0..n；③for i from 1 to m：④prev=dp [0]；dp [0]=i；⑤for j from 1 to n：⑥temp=dp [j]；⑦if word1 [i-1]==word2 [j-1]：dp [j]=prev；⑧else：dp [j] = 1 + Math.min (dp [j], dp [j-1], prev)；⑨prev=temp；⑩return dp [n]。时间复杂度 O (mn)，空间复杂度 O (n)。';minDistanceEdit.hint = ' 编辑距离是经典 DP 问题，核心是「子问题分解」，每种操作对应不同的状态转移，空间优化后可降低存储开销 ';problems.push (minDistanceEdit);
     // 4059. 最长连续递增序列
-    const findLengthOfLCIS = new ProblemModel ();findLengthOfLCIS.id = 4059;findLengthOfLCIS.title = ' 最长连续递增序列 ';findLengthOfLCIS.description = ' 给定一个未经排序的整数数组，找到最长且 连续递增的子序列，并返回该序列的长度。连续递增的子序列 可以由两个下标 l 和 r（l <r）确定，如果对于每个 l <= i < r，都有 nums [i] < nums [i + 1]，那么子序列 [nums [l], nums [l + 1], ..., nums [r]] 就是连续递增子序列。';findLengthOfLCIS.difficulty = ProblemDifficulty.EASY;findLengthOfLCIS.category = ProblemCategory.DYNAMIC_PROGRAMMING;findLengthOfLCIS.choices = [{ id: 'A', text: 'DP / 贪心：currentLen 记录当前连续长度，maxLen 记录最大值，递增则 currentLen++，否则重置为 1', isCorrect: true },{ id: 'B', text: ' 暴力枚举所有连续子序列，判断是否递增（时间 O (n²)）', isCorrect: false },{ id: 'C', text: ' 排序后找最长连续序列（破坏原顺序，错误）', isCorrect: false },{ id: 'D', text: ' 哈希表存储元素位置，计算连续长度（不适合连续递增场景）', isCorrect: false }];findLengthOfLCIS.explanation = ' 贪心解法：①n=nums.length；if n==0 return 0；②maxLen=1，currentLen=1；③for i from 1 to n-1：④if nums [i]>nums [i-1]：currentLen++；maxLen=Math.max (maxLen, currentLen)；⑤else：currentLen=1；⑥return maxLen。时间复杂度 O (n)，空间复杂度 O (1)。';findLengthOfLCIS.hint = ' 连续递增子序列的特点是「相邻元素严格递增」，只需一次遍历，用变量记录当前长度和最大值即可 ';problems.push (findLengthOfLCIS);
+    const findLengthOfLCIS = new ProblemModel ();findLengthOfLCIS.id = 435;findLengthOfLCIS.title = ' 最长连续递增序列 ';findLengthOfLCIS.description = ' 给定一个未经排序的整数数组，找到最长且 连续递增的子序列，并返回该序列的长度。连续递增的子序列 可以由两个下标 l 和 r（l <r）确定，如果对于每个 l <= i < r，都有 nums [i] < nums [i + 1]，那么子序列 [nums [l], nums [l + 1], ..., nums [r]] 就是连续递增子序列。';findLengthOfLCIS.difficulty = ProblemDifficulty.EASY;findLengthOfLCIS.category = ProblemCategory.DYNAMIC_PROGRAMMING;findLengthOfLCIS.choices = [{ id: 'A', text: 'DP / 贪心：currentLen 记录当前连续长度，maxLen 记录最大值，递增则 currentLen++，否则重置为 1', isCorrect: true },{ id: 'B', text: ' 暴力枚举所有连续子序列，判断是否递增（时间 O (n²)）', isCorrect: false },{ id: 'C', text: ' 排序后找最长连续序列（破坏原顺序，错误）', isCorrect: false },{ id: 'D', text: ' 哈希表存储元素位置，计算连续长度（不适合连续递增场景）', isCorrect: false }];findLengthOfLCIS.explanation = ' 贪心解法：①n=nums.length；if n==0 return 0；②maxLen=1，currentLen=1；③for i from 1 to n-1：④if nums [i]>nums [i-1]：currentLen++；maxLen=Math.max (maxLen, currentLen)；⑤else：currentLen=1；⑥return maxLen。时间复杂度 O (n)，空间复杂度 O (1)。';findLengthOfLCIS.hint = ' 连续递增子序列的特点是「相邻元素严格递增」，只需一次遍历，用变量记录当前长度和最大值即可 ';problems.push (findLengthOfLCIS);
     // 4060. 分割等和子集
-    const canPartitionSubset = new ProblemModel ();canPartitionSubset.id = 4060;canPartitionSubset.title = ' 分割等和子集 ';canPartitionSubset.description = ' 给你一个 只包含正整数 的 非空 数组 nums 。请你判断是否可以将这个数组分割成两个子集，使得两个子集的元素和相等。';canPartitionSubset.difficulty = ProblemDifficulty.MEDIUM;canPartitionSubset.category = ProblemCategory.DYNAMIC_PROGRAMMING;canPartitionSubset.choices = [{id: 'A', text: '0-1 背包：判断是否存在子集和等于总和的一半，dp [i] 表示能否凑成 i', isCorrect: true },{ id: 'B', text: ' 递归 + 剪枝，尝试所有子集划分（时间 O (2^n)）', isCorrect: false },{ id: 'C', text: ' 贪心选择，从大到小累加直到目标（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 位运算，用二进制表示可能的子集和（空间开销大）', isCorrect: false }];canPartitionSubset.explanation = '0-1 背包解法：①sum = 数组总和；if sum 为奇数 return false；target=sum/2；②maxNum=Math.max (...nums)；if maxNum>target return false；③dp 数组（长度 target+1）初始化 false；dp [0]=true；④for num in nums：⑤for i from target down to num：⑥dp [i] = dp [i] || dp [i-num]；⑦return dp [target]。时间复杂度 O (n×target)，空间复杂度 O (target)。';canPartitionSubset.hint = ' 将分割问题转化为「子集和」问题，利用 0-1 背包的思路判断是否存在符合条件的子集，注意提前剪枝（如最大元素超过目标）';problems.push (canPartitionSubset);
+    const canPartitionSubset = new ProblemModel ();canPartitionSubset.id = 436;canPartitionSubset.title = ' 分割等和子集 ';canPartitionSubset.description = ' 给你一个 只包含正整数 的 非空 数组 nums 。请你判断是否可以将这个数组分割成两个子集，使得两个子集的元素和相等。';canPartitionSubset.difficulty = ProblemDifficulty.MEDIUM;canPartitionSubset.category = ProblemCategory.DYNAMIC_PROGRAMMING;canPartitionSubset.choices = [{id: 'A', text: '0-1 背包：判断是否存在子集和等于总和的一半，dp [i] 表示能否凑成 i', isCorrect: true },{ id: 'B', text: ' 递归 + 剪枝，尝试所有子集划分（时间 O (2^n)）', isCorrect: false },{ id: 'C', text: ' 贪心选择，从大到小累加直到目标（无法保证全局最优）', isCorrect: false },{ id: 'D', text: ' 位运算，用二进制表示可能的子集和（空间开销大）', isCorrect: false }];canPartitionSubset.explanation = '0-1 背包解法：①sum = 数组总和；if sum 为奇数 return false；target=sum/2；②maxNum=Math.max (...nums)；if maxNum>target return false；③dp 数组（长度 target+1）初始化 false；dp [0]=true；④for num in nums：⑤for i from target down to num：⑥dp [i] = dp [i] || dp [i-num]；⑦return dp [target]。时间复杂度 O (n×target)，空间复杂度 O (target)。';canPartitionSubset.hint = ' 将分割问题转化为「子集和」问题，利用 0-1 背包的思路判断是否存在符合条件的子集，注意提前剪枝（如最大元素超过目标）';problems.push (canPartitionSubset);
     // 五、图论类（15 题）// 4061. 课程表
-    const canFinishCourses = new ProblemModel ();canFinishCourses.id = 4061;canFinishCourses.title = ' 课程表 ';canFinishCourses.description = ' 你这个学期必须选修 numCourses 门课程，记为 0 到 numCourses - 1。在选修某些课程之前需要一些先修课程，例如，想要学习课程 0 ，你需要先完成课程 1 ，我们用一个匹配来表示：[0,1]。给定课程总数以及它们的先决条件，请你判断是否可能完成所有课程的学习？';canFinishCourses.difficulty = ProblemDifficulty.MEDIUM;canFinishCourses.category = ProblemCategory.GRAPH;canFinishCourses.choices = [{ id: 'A', text: ' 拓扑排序（Kahn 算法）：计算入度，逐步删除入度为 0 的节点，最后判断删除数是否等于课程数 ', isCorrect: true },{ id: 'B', text: 'DFS 检测环：用访问状态（未访问 / 访问中 / 已访问）判断是否存在环 ', isCorrect: false },{ id: 'C', text: 'BFS 遍历所有节点，检查是否有可达路径（无法检测环）', isCorrect: false },{ id: 'D', text: ' 动态规划，记录每门课程的先修条件是否满足（逻辑错误）', isCorrect: false }];canFinishCourses.explanation = 'Kahn 算法：①构建邻接表 adj 和入度数组 inDegree；②队列存储入度为 0 的节点；count=0；③while 队列非空：u = 出队；count++；④for v in adj [u]：inDegree [v]--；if inDegree [v]==0：入队；⑤return count==numCourses。时间复杂度 O (n+m)（n 课程数，m 先修关系数），空间复杂度 O (n+m)。';canFinishCourses.hint = ' 核心是「判断有向图是否无环」，拓扑排序通过删除入度为 0 的节点，若最终所有节点都被删除则无环，可完成所有课程 ';problems.push (canFinishCourses);
+    const canFinishCourses = new ProblemModel ();canFinishCourses.id = 437;canFinishCourses.title = ' 课程表 ';canFinishCourses.description = ' 你这个学期必须选修 numCourses 门课程，记为 0 到 numCourses - 1。在选修某些课程之前需要一些先修课程，例如，想要学习课程 0 ，你需要先完成课程 1 ，我们用一个匹配来表示：[0,1]。给定课程总数以及它们的先决条件，请你判断是否可能完成所有课程的学习？';canFinishCourses.difficulty = ProblemDifficulty.MEDIUM;canFinishCourses.category = ProblemCategory.GRAPH;canFinishCourses.choices = [{ id: 'A', text: ' 拓扑排序（Kahn 算法）：计算入度，逐步删除入度为 0 的节点，最后判断删除数是否等于课程数 ', isCorrect: true },{ id: 'B', text: 'DFS 检测环：用访问状态（未访问 / 访问中 / 已访问）判断是否存在环 ', isCorrect: false },{ id: 'C', text: 'BFS 遍历所有节点，检查是否有可达路径（无法检测环）', isCorrect: false },{ id: 'D', text: ' 动态规划，记录每门课程的先修条件是否满足（逻辑错误）', isCorrect: false }];canFinishCourses.explanation = 'Kahn 算法：①构建邻接表 adj 和入度数组 inDegree；②队列存储入度为 0 的节点；count=0；③while 队列非空：u = 出队；count++；④for v in adj [u]：inDegree [v]--；if inDegree [v]==0：入队；⑤return count==numCourses。时间复杂度 O (n+m)（n 课程数，m 先修关系数），空间复杂度 O (n+m)。';canFinishCourses.hint = ' 核心是「判断有向图是否无环」，拓扑排序通过删除入度为 0 的节点，若最终所有节点都被删除则无环，可完成所有课程 ';problems.push (canFinishCourses);
     // 4062. 课程表 II
-    const findOrderCourses = new ProblemModel ();findOrderCourses.id = 4062;findOrderCourses.title = ' 课程表 II';findOrderCourses.description = ' 现在你总共有 numCourses 门课需要学习，记为 0 到 numCourses - 1。给你一个数组 prerequisites ，其中 prerequisites [i] = [ai, bi] ，表示在选修课程 ai 之前必须先选修 bi 。请你返回一个可以学完所有课程的顺序。可能会有多个正确的顺序，你只要返回任意一个就可以了。如果不可能完成所有课程，返回一个空数组。';findOrderCourses.difficulty = ProblemDifficulty.MEDIUM;findOrderCourses.category = ProblemCategory.GRAPH;findOrderCourses.choices = [{ id: 'A', text: ' 拓扑排序（Kahn 算法）：删除入度为 0 的节点时记录顺序，最后判断长度是否等于课程数 ', isCorrect: true },{ id: 'B', text: 'DFS 后序遍历：检测环的同时记录节点，反转后为拓扑序 ', isCorrect: false },{ id: 'C', text: ' 贪心选择，每次选先修课程最少的（无法保证无环）', isCorrect: false },{ id: 'D', text: ' 并查集，合并先修课程关系（无法处理依赖顺序）', isCorrect: false }];findOrderCourses.explanation = 'Kahn 算法：①构建邻接表 adj 和入度数组 inDegree；②队列存储入度为 0 的节点；result=[]；③while 队列非空：u = 出队；result.push (u)；④for v in adj [u]：inDegree [v]--；if inDegree [v]==0：入队；⑤return result.length==numCourses ? result : []。时间复杂度 O (n+m)，空间复杂度 O (n+m)。';findOrderCourses.hint = ' 在课程表 I 的基础上，增加节点记录步骤，拓扑排序的结果即为合法的课程学习顺序 ';problems.push (findOrderCourses);
+    const findOrderCourses = new ProblemModel ();findOrderCourses.id = 438;findOrderCourses.title = ' 课程表 II';findOrderCourses.description = ' 现在你总共有 numCourses 门课需要学习，记为 0 到 numCourses - 1。给你一个数组 prerequisites ，其中 prerequisites [i] = [ai, bi] ，表示在选修课程 ai 之前必须先选修 bi 。请你返回一个可以学完所有课程的顺序。可能会有多个正确的顺序，你只要返回任意一个就可以了。如果不可能完成所有课程，返回一个空数组。';findOrderCourses.difficulty = ProblemDifficulty.MEDIUM;findOrderCourses.category = ProblemCategory.GRAPH;findOrderCourses.choices = [{ id: 'A', text: ' 拓扑排序（Kahn 算法）：删除入度为 0 的节点时记录顺序，最后判断长度是否等于课程数 ', isCorrect: true },{ id: 'B', text: 'DFS 后序遍历：检测环的同时记录节点，反转后为拓扑序 ', isCorrect: false },{ id: 'C', text: ' 贪心选择，每次选先修课程最少的（无法保证无环）', isCorrect: false },{ id: 'D', text: ' 并查集，合并先修课程关系（无法处理依赖顺序）', isCorrect: false }];findOrderCourses.explanation = 'Kahn 算法：①构建邻接表 adj 和入度数组 inDegree；②队列存储入度为 0 的节点；result=[]；③while 队列非空：u = 出队；result.push (u)；④for v in adj [u]：inDegree [v]--；if inDegree [v]==0：入队；⑤return result.length==numCourses ? result : []。时间复杂度 O (n+m)，空间复杂度 O (n+m)。';findOrderCourses.hint = ' 在课程表 I 的基础上，增加节点记录步骤，拓扑排序的结果即为合法的课程学习顺序 ';problems.push (findOrderCourses);
     // 4063. 网络延迟时间
-    const networkDelayTime = new ProblemModel ();networkDelayTime.id = 4063;networkDelayTime.title = ' 网络延迟时间 ';networkDelayTime.description = ' 有 n 个网络节点，标记为 1 到 n。给你一个列表 times，表示信号经过 有向 边的传递时间。 times [i] = (u_i, v_i, w_i)，其中 u_i 是源节点，v_i 是目标节点，w_i 是一个信号从源节点传递到目标节点的时间。现在，从某个节点 k 发出一个信号。需要多久才能使所有节点都收到信号？如果不能使所有节点收到信号，返回 -1 。';networkDelayTime.difficulty = ProblemDifficulty.MEDIUM;networkDelayTime.category = ProblemCategory.GRAPH;networkDelayTime.choices = [{ id: 'A', text: 'Dijkstra 算法：求单源最短路径，所有节点最短路径的最大值即为答案 ', isCorrect: true },{ id: 'B', text: 'Floyd-Warshall 算法，计算所有节点对的最短路径（时间 O (n³)，效率低）', isCorrect: false },{ id: 'C', text: 'BFS，适用于边权为 1 的情况（无法处理加权边）', isCorrect: false },{ id: 'D', text: 'Bellman-Ford 算法，可处理负权边（此处无负权，效率低于 Dijkstra）', isCorrect: false }];networkDelayTime.explanation = 'Dijkstra 解法：①构建邻接表 adj；②dist 数组初始化 Infinity；dist [k]=0；③优先队列（最小堆）存入 (k, 0)；④while 队列非空：(u, t)= 出队；if t>dist [u]：跳过；⑤for (v, w) in adj [u]：if dist [v]>t+w：dist [v]=t+w；入队 (v, dist [v])；⑥maxDist=Math.max (...dist)；return maxDist===Infinity ? -1 : maxDist。时间复杂度 O (m log n)，空间复杂度 O (n+m)。';networkDelayTime.hint = ' 核心是「单源最短路径」，从 k 到所有节点的最短时间决定了整体延迟，取最大值即为所有节点收到信号的时间 ';problems.push (networkDelayTime);
+    const networkDelayTime = new ProblemModel ();networkDelayTime.id = 439;networkDelayTime.title = ' 网络延迟时间 ';networkDelayTime.description = ' 有 n 个网络节点，标记为 1 到 n。给你一个列表 times，表示信号经过 有向 边的传递时间。 times [i] = (u_i, v_i, w_i)，其中 u_i 是源节点，v_i 是目标节点，w_i 是一个信号从源节点传递到目标节点的时间。现在，从某个节点 k 发出一个信号。需要多久才能使所有节点都收到信号？如果不能使所有节点收到信号，返回 -1 。';networkDelayTime.difficulty = ProblemDifficulty.MEDIUM;networkDelayTime.category = ProblemCategory.GRAPH;networkDelayTime.choices = [{ id: 'A', text: 'Dijkstra 算法：求单源最短路径，所有节点最短路径的最大值即为答案 ', isCorrect: true },{ id: 'B', text: 'Floyd-Warshall 算法，计算所有节点对的最短路径（时间 O (n³)，效率低）', isCorrect: false },{ id: 'C', text: 'BFS，适用于边权为 1 的情况（无法处理加权边）', isCorrect: false },{ id: 'D', text: 'Bellman-Ford 算法，可处理负权边（此处无负权，效率低于 Dijkstra）', isCorrect: false }];networkDelayTime.explanation = 'Dijkstra 解法：①构建邻接表 adj；②dist 数组初始化 Infinity；dist [k]=0；③优先队列（最小堆）存入 (k, 0)；④while 队列非空：(u, t)= 出队；if t>dist [u]：跳过；⑤for (v, w) in adj [u]：if dist [v]>t+w：dist [v]=t+w；入队 (v, dist [v])；⑥maxDist=Math.max (...dist)；return maxDist===Infinity ? -1 : maxDist。时间复杂度 O (m log n)，空间复杂度 O (n+m)。';networkDelayTime.hint = ' 核心是「单源最短路径」，从 k 到所有节点的最短时间决定了整体延迟，取最大值即为所有节点收到信号的时间 ';problems.push (networkDelayTime);
     // 4064. 冗余连接
-    const findRedundantConnection = new ProblemModel ();findRedundantConnection.id = 4064;findRedundantConnection.title = ' 冗余连接 ';findRedundantConnection.description = ' 树可以看成是一个连通且 无环 的 无向 图。给定往一棵 n 个节点 (节点值 1～n) 的树中添加一条边后的图。添加的这条边使得图中包含一个环，请找出这条多余的边。';findRedundantConnection.difficulty = ProblemDifficulty.MEDIUM;findRedundantConnection.category = ProblemCategory.GRAPH;findRedundantConnection.choices = [{ id: 'A', text: ' 并查集（Union-Find）：遍历边，若两点已连通则为冗余边，否则合并 ', isCorrect: true },{ id: 'B', text: 'DFS：遍历每条边，删除后判断是否无环（时间 O (mn)）', isCorrect: false },{ id: 'C', text: 'BFS：逻辑同 DFS，效率低 ', isCorrect: false },{ id: 'D', text: ' 拓扑排序，找无法删除的边（不适用于无向图）', isCorrect: false }];findRedundantConnection.explanation = ' 并查集解法：①初始化 parent 数组（1..n）；②定义 find (x)：路径压缩；③定义 union (x,y)：按秩合并；④for each edge (u,v) in edges：⑤if find (u)==find (v)：return edge；⑥else：union (u,v)；⑦return []。时间复杂度 O (m α(n))（α 为阿克曼函数反函数，接近常数），空间复杂度 O (n)。';findRedundantConnection.hint = ' 无向图的冗余边导致环的形成，并用查集可高效判断两点是否已连通，首次发现连通的边即为冗余边 ';problems.push (findRedundantConnection);
+    const findRedundantConnection = new ProblemModel ();findRedundantConnection.id = 440;findRedundantConnection.title = ' 冗余连接 ';findRedundantConnection.description = ' 树可以看成是一个连通且 无环 的 无向 图。给定往一棵 n 个节点 (节点值 1～n) 的树中添加一条边后的图。添加的这条边使得图中包含一个环，请找出这条多余的边。';findRedundantConnection.difficulty = ProblemDifficulty.MEDIUM;findRedundantConnection.category = ProblemCategory.GRAPH;findRedundantConnection.choices = [{ id: 'A', text: ' 并查集（Union-Find）：遍历边，若两点已连通则为冗余边，否则合并 ', isCorrect: true },{ id: 'B', text: 'DFS：遍历每条边，删除后判断是否无环（时间 O (mn)）', isCorrect: false },{ id: 'C', text: 'BFS：逻辑同 DFS，效率低 ', isCorrect: false },{ id: 'D', text: ' 拓扑排序，找无法删除的边（不适用于无向图）', isCorrect: false }];findRedundantConnection.explanation = ' 并查集解法：①初始化 parent 数组（1..n）；②定义 find (x)：路径压缩；③定义 union (x,y)：按秩合并；④for each edge (u,v) in edges：⑤if find (u)==find (v)：return edge；⑥else：union (u,v)；⑦return []。时间复杂度 O (m α(n))（α 为阿克曼函数反函数，接近常数），空间复杂度 O (n)。';findRedundantConnection.hint = ' 无向图的冗余边导致环的形成，并用查集可高效判断两点是否已连通，首次发现连通的边即为冗余边 ';problems.push (findRedundantConnection);
     // 4065. 岛屿数量
-    const pacificAtlantic = new ProblemModel ();pacificAtlantic.id = 4066;pacificAtlantic.title = ' 太平洋大西洋水流问题 ';pacificAtlantic.description = ' 有一个 m x n 的矩形岛屿，与 太平洋 和 大西洋 相邻。 “太平洋” 处于大陆的左边界和上边界，而 “大西洋” 处于大陆的右边界和下边界。水流只能按照上、下、左、右四个方向流动，且只能从高到低或者在同等高度上流动。请找出那些水流既可以流动到 “太平洋”，又能流动到 “大西洋” 的陆地单元的坐标。';pacificAtlantic.difficulty = ProblemDifficulty.MEDIUM;pacificAtlantic.category = ProblemCategory.GRAPH;pacificAtlantic.choices = [{ id: 'A', text: ' 反向 DFS/BFS：分别从太平洋和大西洋边界出发，标记可到达的陆地，最后取交集 ', isCorrect: true },{ id: 'B', text: ' 正向 DFS/BFS：对每个陆地判断是否能到两个大洋（时间 O ((mn)²)）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个陆地到两个大洋的可达性（边界处理复杂）', isCorrect: false },{ id: 'D', text: ' 贪心选择，优先判断边界陆地（无法覆盖内部陆地）', isCorrect: false }];pacificAtlantic.explanation = ' 反向 DFS 解法：①m=heights.length；if m==0 return []；n=heights [0].length；②定义两个布尔矩阵 pacific 和 atlantic；③定义 dfs (i,j,visited)：if visited [i][j]：return；visited [i][j]=true；④遍历四个方向：ni,nj；if ni、nj 在范围内且 heights [ni][nj]>=heights [i][j]：dfs (ni,nj,visited)；⑤初始化：上边界和左边界 DFS 标记 pacific；下边界和右边界 DFS 标记 atlantic；⑥遍历所有陆地，若 pacific [i][j] 且 atlantic [i][j]：加入结果。时间复杂度 O (mn)，空间复杂度 O (mn)。';pacificAtlantic.hint = ' 反向思维降低复杂度：从大洋边界（可直接到达大洋）出发，寻找可逆流到达的陆地，最后取两个大洋可达陆地的交集 ';problems.push (pacificAtlantic);
+    const pacificAtlantic = new ProblemModel ();pacificAtlantic.id = 441;pacificAtlantic.title = ' 太平洋大西洋水流问题 ';pacificAtlantic.description = ' 有一个 m x n 的矩形岛屿，与 太平洋 和 大西洋 相邻。 “太平洋” 处于大陆的左边界和上边界，而 “大西洋” 处于大陆的右边界和下边界。水流只能按照上、下、左、右四个方向流动，且只能从高到低或者在同等高度上流动。请找出那些水流既可以流动到 “太平洋”，又能流动到 “大西洋” 的陆地单元的坐标。';pacificAtlantic.difficulty = ProblemDifficulty.MEDIUM;pacificAtlantic.category = ProblemCategory.GRAPH;pacificAtlantic.choices = [{ id: 'A', text: ' 反向 DFS/BFS：分别从太平洋和大西洋边界出发，标记可到达的陆地，最后取交集 ', isCorrect: true },{ id: 'B', text: ' 正向 DFS/BFS：对每个陆地判断是否能到两个大洋（时间 O ((mn)²)）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个陆地到两个大洋的可达性（边界处理复杂）', isCorrect: false },{ id: 'D', text: ' 贪心选择，优先判断边界陆地（无法覆盖内部陆地）', isCorrect: false }];pacificAtlantic.explanation = ' 反向 DFS 解法：①m=heights.length；if m==0 return []；n=heights [0].length；②定义两个布尔矩阵 pacific 和 atlantic；③定义 dfs (i,j,visited)：if visited [i][j]：return；visited [i][j]=true；④遍历四个方向：ni,nj；if ni、nj 在范围内且 heights [ni][nj]>=heights [i][j]：dfs (ni,nj,visited)；⑤初始化：上边界和左边界 DFS 标记 pacific；下边界和右边界 DFS 标记 atlantic；⑥遍历所有陆地，若 pacific [i][j] 且 atlantic [i][j]：加入结果。时间复杂度 O (mn)，空间复杂度 O (mn)。';pacificAtlantic.hint = ' 反向思维降低复杂度：从大洋边界（可直接到达大洋）出发，寻找可逆流到达的陆地，最后取两个大洋可达陆地的交集 ';problems.push (pacificAtlantic);
     // 4067. 腐烂的橘子
-    const orangesRotting = new ProblemModel ();orangesRotting.id = 4067;orangesRotting.title = ' 腐烂的橘子 ';orangesRotting.description = ' 在给定的 m x n 网格中，每个单元格可以有以下三个值之一：值 0 代表空单元格；值 1 代表新鲜橘子；值 2 代表腐烂的橘子。每分钟，腐烂的橘子 周围 4 个方向上相邻 的新鲜橘子都会腐烂。返回直到单元格中没有新鲜橘子为止所必须经过的最小分钟数。如果不可能，返回 -1 。';orangesRotting.difficulty = ProblemDifficulty.MEDIUM;orangesRotting.category = ProblemCategory.GRAPH;orangesRotting.choices = [{id: 'A', text: 'BFS（多源）：初始将所有腐烂橘子入队，按层遍历，记录时间，最后检查是否有剩余新鲜橘子 ', isCorrect: true},{ id: 'B', text: 'DFS：递归处理腐烂过程（无法记录时间，错误）', isCorrect: false },{ id: 'C', text: ' 暴力模拟，每分钟遍历网格更新腐烂状态（时间 O ((mn)²)）', isCorrect: false },{ id: 'D', text: ' 动态规划，记录每个橘子腐烂的时间（边界处理复杂）', isCorrect: false }];orangesRotting.explanation = ' 多源 BFS 解法：①m=grid.length；n=grid [0].length；queue=[]；fresh=0；time=0；②for i from 0 to m-1：for j from 0 to n-1：if grid [i][j]==2：queue.push ([i,j])；else if grid [i][j]==1：fresh++；③directions=[[-1,0],[1,0],[0,-1],[0,1]]；④while queue.length>0 && fresh>0：levelSize=queue.length；time++；⑤for k from 0 to levelSize-1：[i,j]=queue.shift ()；⑥for [di,dj] in directions：ni=i+di；nj=j+dj；⑦if ni、nj 在范围内且 grid [ni][nj]==1：grid [ni][nj]=2；fresh--；queue.push ([ni,nj])；⑧return fresh==0 ? time : -1。时间复杂度 O (mn)，空间复杂度 O (mn)。';orangesRotting.hint = ' 多源 BFS 适合「多起点扩散」问题，按层遍历的层数即为时间，最后通过新鲜橘子数量判断是否完全腐烂 ';problems.push (orangesRotting);
+    const orangesRotting = new ProblemModel ();orangesRotting.id = 442;orangesRotting.title = ' 腐烂的橘子 ';orangesRotting.description = ' 在给定的 m x n 网格中，每个单元格可以有以下三个值之一：值 0 代表空单元格；值 1 代表新鲜橘子；值 2 代表腐烂的橘子。每分钟，腐烂的橘子 周围 4 个方向上相邻 的新鲜橘子都会腐烂。返回直到单元格中没有新鲜橘子为止所必须经过的最小分钟数。如果不可能，返回 -1 。';orangesRotting.difficulty = ProblemDifficulty.MEDIUM;orangesRotting.category = ProblemCategory.GRAPH;orangesRotting.choices = [{id: 'A', text: 'BFS（多源）：初始将所有腐烂橘子入队，按层遍历，记录时间，最后检查是否有剩余新鲜橘子 ', isCorrect: true},{ id: 'B', text: 'DFS：递归处理腐烂过程（无法记录时间，错误）', isCorrect: false },{ id: 'C', text: ' 暴力模拟，每分钟遍历网格更新腐烂状态（时间 O ((mn)²)）', isCorrect: false },{ id: 'D', text: ' 动态规划，记录每个橘子腐烂的时间（边界处理复杂）', isCorrect: false }];orangesRotting.explanation = ' 多源 BFS 解法：①m=grid.length；n=grid [0].length；queue=[]；fresh=0；time=0；②for i from 0 to m-1：for j from 0 to n-1：if grid [i][j]==2：queue.push ([i,j])；else if grid [i][j]==1：fresh++；③directions=[[-1,0],[1,0],[0,-1],[0,1]]；④while queue.length>0 && fresh>0：levelSize=queue.length；time++；⑤for k from 0 to levelSize-1：[i,j]=queue.shift ()；⑥for [di,dj] in directions：ni=i+di；nj=j+dj；⑦if ni、nj 在范围内且 grid [ni][nj]==1：grid [ni][nj]=2；fresh--；queue.push ([ni,nj])；⑧return fresh==0 ? time : -1。时间复杂度 O (mn)，空间复杂度 O (mn)。';orangesRotting.hint = ' 多源 BFS 适合「多起点扩散」问题，按层遍历的层数即为时间，最后通过新鲜橘子数量判断是否完全腐烂 ';problems.push (orangesRotting);
     // 4068. 单词接龙
-    const ladderLengthWord = new ProblemModel ();ladderLengthWord.id = 4068;ladderLengthWord.title = ' 单词接龙 ';ladderLengthWord.description = ' 字典 wordList 中从单词 beginWord 和 endWord 的转换序列是一个按下述规格形成的序列 beginWord -> s1 -> s2 -> ... -> sk：每一对相邻的单词只差一个字母；对于 1 <= i <= k 时，每个 si 都在 wordList 中；注意，beginWord 不需要在 wordList 中；sk == endWord。给你两个单词 beginWord 和 endWord 和一个字典 wordList，返回从 beginWord 到 endWord 的最短转换序列中的单词数目。如果不存在这样的转换序列，返回 0。';ladderLengthWord.difficulty = ProblemDifficulty.HARD;ladderLengthWord.category = ProblemCategory.GRAPH;ladderLengthWord.choices = [{id: 'A', text: 'BFS（双向优化）：从 beginWord 和 endWord 同时出发，相遇时返回步数和 ', isCorrect: true},{ id: 'B', text: ' 单向 BFS：从 beginWord 出发，逐层遍历（时间 O (L×26×n)，n 为 wordList 大小）', isCorrect: false },{ id: 'C', text: 'DFS：尝试所有转换路径，记录最短长度（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 构建单词图，求最短路径（空间开销大）', isCorrect: false }];ladderLengthWord.explanation = ' 双向 BFS 解法：①wordSet = 新集合 (wordList)；if !wordSet.has (endWord) return 0；②beginSet={beginWord}，endSet={endWord}；visited=new Set ()；length=1；③while beginSet.size>0 && endSet.size>0：④if beginSet.size>endSet.size：交换 beginSet 和 endSet；⑤nextSet=new Set ()；length++；⑥for word in beginSet：⑦for i from 0 to word.length-1：⑧for c from \'a\' to \'z\'：⑨if c==word [i] continue；⑩newWord=word.slice (0,i)+c+word.slice (i+1)；⑪if endSet.has (newWord) return length；⑫if wordSet.has (newWord) && !visited.has (newWord)：visited.add (newWord)；nextSet.add (newWord)；⑬beginSet=nextSet；⑭return 0。时间复杂度 O (L×26×n)，空间复杂度 O (n)。';ladderLengthWord.hint = ' 双向 BFS 通过从两端同时扩散，减少遍历的节点数，大幅提升效率，核心是「每次选择较小的集合遍历」';problems.push (ladderLengthWord);
+    const ladderLengthWord = new ProblemModel ();ladderLengthWord.id = 443;ladderLengthWord.title = ' 单词接龙 ';ladderLengthWord.description = ' 字典 wordList 中从单词 beginWord 和 endWord 的转换序列是一个按下述规格形成的序列 beginWord -> s1 -> s2 -> ... -> sk：每一对相邻的单词只差一个字母；对于 1 <= i <= k 时，每个 si 都在 wordList 中；注意，beginWord 不需要在 wordList 中；sk == endWord。给你两个单词 beginWord 和 endWord 和一个字典 wordList，返回从 beginWord 到 endWord 的最短转换序列中的单词数目。如果不存在这样的转换序列，返回 0。';ladderLengthWord.difficulty = ProblemDifficulty.HARD;ladderLengthWord.category = ProblemCategory.GRAPH;ladderLengthWord.choices = [{id: 'A', text: 'BFS（双向优化）：从 beginWord 和 endWord 同时出发，相遇时返回步数和 ', isCorrect: true},{ id: 'B', text: ' 单向 BFS：从 beginWord 出发，逐层遍历（时间 O (L×26×n)，n 为 wordList 大小）', isCorrect: false },{ id: 'C', text: 'DFS：尝试所有转换路径，记录最短长度（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 构建单词图，求最短路径（空间开销大）', isCorrect: false }];ladderLengthWord.explanation = ' 双向 BFS 解法：①wordSet = 新集合 (wordList)；if !wordSet.has (endWord) return 0；②beginSet={beginWord}，endSet={endWord}；visited=new Set ()；length=1；③while beginSet.size>0 && endSet.size>0：④if beginSet.size>endSet.size：交换 beginSet 和 endSet；⑤nextSet=new Set ()；length++；⑥for word in beginSet：⑦for i from 0 to word.length-1：⑧for c from \'a\' to \'z\'：⑨if c==word [i] continue；⑩newWord=word.slice (0,i)+c+word.slice (i+1)；⑪if endSet.has (newWord) return length；⑫if wordSet.has (newWord) && !visited.has (newWord)：visited.add (newWord)；nextSet.add (newWord)；⑬beginSet=nextSet；⑭return 0。时间复杂度 O (L×26×n)，空间复杂度 O (n)。';ladderLengthWord.hint = ' 双向 BFS 通过从两端同时扩散，减少遍历的节点数，大幅提升效率，核心是「每次选择较小的集合遍历」';problems.push (ladderLengthWord);
     // 4069. 最小基因变化
-    const minMutation = new ProblemModel ();minMutation.id = 4069;minMutation.title = ' 最小基因变化 ';minMutation.description = ' 基因序列可以表示为一条由 8 个字符组成的字符串，其中每个字符都是 \'A\'、\'C\'、\'G\' 和 \'T\' 之一。假设我们需要调查从基因序列 start 变为 end 所发生的基因变化。一次基因变化就意味着这个基因序列中的一个字符发生了变化。此外，还有一个基因库 bank 记录了所有有效的基因变化，只有基因库中的基因才是有效的基因序列。请找出从 start 到 end 所需的最少变化次数。如果无法完成此基因变化，返回 -1。注意：起始基因序列 start 默认是有效的，但是它并不一定会出现在基因库中。';minMutation.difficulty = ProblemDifficulty.MEDIUM;minMutation.category = ProblemCategory.GRAPH;minMutation.choices = [{id: 'A', text: 'BFS：将基因视为节点，一次变化的基因视为相邻节点，求 start 到 end 的最短路径 ', isCorrect: true},{ id: 'B', text: 'DFS：递归尝试所有变化路径，记录最小次数（时间 O (4^8)）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个基因的最小变化次数（基因数量少，无需 DP）', isCorrect: false },{ id: 'D', text: ' 贪心选择，每次选择与 end 差异最小的基因（无法保证全局最优）', isCorrect: false }];minMutation.explanation = 'BFS 解法：①bankSet = 新集合 (bank)；if !bankSet.has (end) return -1；②queue=[[start, 0]]；visited=new Set ([start])；③chars=[\'A\',\'C\',\'G\',\'T\']；④while queue.length>0：[gene, step]=queue.shift ()；⑤if gene==end return step；⑥for i from 0 to 7：⑦for c in chars：⑧if c==gene [i] continue；⑨newGene=gene.slice (0,i)+c+gene.slice (i+1)；⑩if bankSet.has (newGene) && !visited.has (newGene)：visited.add (newGene)；queue.push ([newGene, step+1])；⑪return -1。时间复杂度 O (8×4×n)（n 为 bank 大小），空间复杂度 O (n)。';minMutation.hint = ' 与单词接龙类似，属于「最短路径」问题，BFS 按步骤遍历所有可能的基因变化，首次到达 end 的步数即为最小值 ';problems.push (minMutation);
+    const minMutation = new ProblemModel ();minMutation.id = 444;minMutation.title = ' 最小基因变化 ';minMutation.description = ' 基因序列可以表示为一条由 8 个字符组成的字符串，其中每个字符都是 \'A\'、\'C\'、\'G\' 和 \'T\' 之一。假设我们需要调查从基因序列 start 变为 end 所发生的基因变化。一次基因变化就意味着这个基因序列中的一个字符发生了变化。此外，还有一个基因库 bank 记录了所有有效的基因变化，只有基因库中的基因才是有效的基因序列。请找出从 start 到 end 所需的最少变化次数。如果无法完成此基因变化，返回 -1。注意：起始基因序列 start 默认是有效的，但是它并不一定会出现在基因库中。';minMutation.difficulty = ProblemDifficulty.MEDIUM;minMutation.category = ProblemCategory.GRAPH;minMutation.choices = [{id: 'A', text: 'BFS：将基因视为节点，一次变化的基因视为相邻节点，求 start 到 end 的最短路径 ', isCorrect: true},{ id: 'B', text: 'DFS：递归尝试所有变化路径，记录最小次数（时间 O (4^8)）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个基因的最小变化次数（基因数量少，无需 DP）', isCorrect: false },{ id: 'D', text: ' 贪心选择，每次选择与 end 差异最小的基因（无法保证全局最优）', isCorrect: false }];minMutation.explanation = 'BFS 解法：①bankSet = 新集合 (bank)；if !bankSet.has (end) return -1；②queue=[[start, 0]]；visited=new Set ([start])；③chars=[\'A\',\'C\',\'G\',\'T\']；④while queue.length>0：[gene, step]=queue.shift ()；⑤if gene==end return step；⑥for i from 0 to 7：⑦for c in chars：⑧if c==gene [i] continue；⑨newGene=gene.slice (0,i)+c+gene.slice (i+1)；⑩if bankSet.has (newGene) && !visited.has (newGene)：visited.add (newGene)；queue.push ([newGene, step+1])；⑪return -1。时间复杂度 O (8×4×n)（n 为 bank 大小），空间复杂度 O (n)。';minMutation.hint = ' 与单词接龙类似，属于「最短路径」问题，BFS 按步骤遍历所有可能的基因变化，首次到达 end 的步数即为最小值 ';problems.push (minMutation);
     // 4070. 克隆图
-    const cloneGraph = new ProblemModel ();cloneGraph.id = 4070;cloneGraph.title = ' 克隆图 ';cloneGraph.description = ' 给你无向连通图中一个节点的引用，请你返回该图的 深拷贝（克隆）。图中的每个节点都包含它的值 val（int） 和其邻居的列表（list [Node]）。';cloneGraph.difficulty = ProblemDifficulty.MEDIUM;cloneGraph.category = ProblemCategory.GRAPH;cloneGraph.choices = [{ id: 'A', text: 'DFS/BFS：用哈希表记录原节点到克隆节点的映射，避免重复克隆，递归 / 迭代克隆邻居 ', isCorrect: true },{ id: 'B', text: ' 暴力克隆，不处理重复节点（导致循环引用）', isCorrect: false },{ id: 'C', text: ' 拓扑排序后克隆（无向图无需拓扑排序）', isCorrect: false },{ id: 'D', text: ' 序列化图后反序列化（实现复杂）', isCorrect: false }];cloneGraph.explanation = 'DFS 解法：①if node 为空 return null；②map=new Map ()；③function dfs (n)：④if map.has (n) return map.get (n)；⑤clone=new Node (n.val)；map.set (n, clone)；⑥for neighbor in n.neighbors：clone.neighbors.push (dfs (neighbor))；⑦return clone；⑧return dfs (node)。时间复杂度 O (n)（n 为节点数），空间复杂度 O (n)（哈希表 + 递归栈）。';cloneGraph.hint = ' 深拷贝的关键是「避免重复克隆节点」，用哈希表建立原节点与克隆节点的映射，确保每个节点只克隆一次 ';problems.push (cloneGraph);
+    const cloneGraph = new ProblemModel ();cloneGraph.id = 445;cloneGraph.title = ' 克隆图 ';cloneGraph.description = ' 给你无向连通图中一个节点的引用，请你返回该图的 深拷贝（克隆）。图中的每个节点都包含它的值 val（int） 和其邻居的列表（list [Node]）。';cloneGraph.difficulty = ProblemDifficulty.MEDIUM;cloneGraph.category = ProblemCategory.GRAPH;cloneGraph.choices = [{ id: 'A', text: 'DFS/BFS：用哈希表记录原节点到克隆节点的映射，避免重复克隆，递归 / 迭代克隆邻居 ', isCorrect: true },{ id: 'B', text: ' 暴力克隆，不处理重复节点（导致循环引用）', isCorrect: false },{ id: 'C', text: ' 拓扑排序后克隆（无向图无需拓扑排序）', isCorrect: false },{ id: 'D', text: ' 序列化图后反序列化（实现复杂）', isCorrect: false }];cloneGraph.explanation = 'DFS 解法：①if node 为空 return null；②map=new Map ()；③function dfs (n)：④if map.has (n) return map.get (n)；⑤clone=new Node (n.val)；map.set (n, clone)；⑥for neighbor in n.neighbors：clone.neighbors.push (dfs (neighbor))；⑦return clone；⑧return dfs (node)。时间复杂度 O (n)（n 为节点数），空间复杂度 O (n)（哈希表 + 递归栈）。';cloneGraph.hint = ' 深拷贝的关键是「避免重复克隆节点」，用哈希表建立原节点与克隆节点的映射，确保每个节点只克隆一次 ';problems.push (cloneGraph);
     // 4071. 寻找最短路径的条数
-    const findShortestPathNum = new ProblemModel ();findShortestPathNum.id = 4071;findShortestPathNum.title = ' 寻找最短路径的条数 ';findShortestPathNum.description = ' 给定一个有向无环图（DAG），图中有 n 个节点，编号从 0 到 n-1。请找出从节点 0 到节点 n-1 的最短路径的条数。';findShortestPathNum.difficulty = ProblemDifficulty.MEDIUM;findShortestPathNum.category = ProblemCategory.GRAPH;findShortestPathNum.choices = [{id: 'A', text: ' 拓扑排序 + DP：拓扑序遍历节点，dist [i] 记录 0 到 i 的最短距离，cnt [i] 记录条数，更新 dist 和 cnt', isCorrect: true },{ id: 'B', text: 'BFS：按层记录距离，统计到达终点的路径数（无法处理加权边）', isCorrect: false },{ id: 'C', text: 'DFS + 记忆化，统计所有路径的长度和条数（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: 'Floyd-Warshall 算法，计算最短距离后统计路径（效率低）', isCorrect: false }];findShortestPathNum.explanation = ' 拓扑 + DP 解法：①构建邻接表 adj（每个节点存储 (邻居，边权)）；②计算入度数组 inDegree；③拓扑排序得到 order；④dist 数组初始化 Infinity；dist [0]=0；cnt 数组初始化 0；cnt [0]=1；⑤for u in order：⑥if dist [u]==Infinity continue；⑦for (v, w) in adj [u]：⑧if dist [v] > dist [u]+w：dist [v] = dist [u]+w；cnt [v] = cnt [u]；⑨else if dist [v] == dist [u]+w：cnt [v] += cnt [u]；⑩return cnt [n-1]。时间复杂度 O (n+m)，空间复杂度 O (n+m)。';findShortestPathNum.hint = 'DAG 的特性适合拓扑排序，按拓扑序更新最短距离和路径数，确保处理节点 u 时其前驱节点已处理完毕 ';problems.push (findShortestPathNum);
+    const findShortestPathNum = new ProblemModel ();findShortestPathNum.id = 446;findShortestPathNum.title = ' 寻找最短路径的条数 ';findShortestPathNum.description = ' 给定一个有向无环图（DAG），图中有 n 个节点，编号从 0 到 n-1。请找出从节点 0 到节点 n-1 的最短路径的条数。';findShortestPathNum.difficulty = ProblemDifficulty.MEDIUM;findShortestPathNum.category = ProblemCategory.GRAPH;findShortestPathNum.choices = [{id: 'A', text: ' 拓扑排序 + DP：拓扑序遍历节点，dist [i] 记录 0 到 i 的最短距离，cnt [i] 记录条数，更新 dist 和 cnt', isCorrect: true },{ id: 'B', text: 'BFS：按层记录距离，统计到达终点的路径数（无法处理加权边）', isCorrect: false },{ id: 'C', text: 'DFS + 记忆化，统计所有路径的长度和条数（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: 'Floyd-Warshall 算法，计算最短距离后统计路径（效率低）', isCorrect: false }];findShortestPathNum.explanation = ' 拓扑 + DP 解法：①构建邻接表 adj（每个节点存储 (邻居，边权)）；②计算入度数组 inDegree；③拓扑排序得到 order；④dist 数组初始化 Infinity；dist [0]=0；cnt 数组初始化 0；cnt [0]=1；⑤for u in order：⑥if dist [u]==Infinity continue；⑦for (v, w) in adj [u]：⑧if dist [v] > dist [u]+w：dist [v] = dist [u]+w；cnt [v] = cnt [u]；⑨else if dist [v] == dist [u]+w：cnt [v] += cnt [u]；⑩return cnt [n-1]。时间复杂度 O (n+m)，空间复杂度 O (n+m)。';findShortestPathNum.hint = 'DAG 的特性适合拓扑排序，按拓扑序更新最短距离和路径数，确保处理节点 u 时其前驱节点已处理完毕 ';problems.push (findShortestPathNum);
     // 4072. 冗余连接 II
-    const findRedundantDirectedConnection = new ProblemModel ();findRedundantDirectedConnection.id = 4072;findRedundantDirectedConnection.title = ' 冗余连接 II';findRedundantDirectedConnection.description = ' 在本问题中，有根树指满足以下条件的 有向 图。该树只有一个根节点，所有其他节点都是该根节点的后继。该树除了根节点之外的每一个节点都有且只有一个父节点，而根节点没有父节点。输入一个有向图，该图由一个有着 n 个节点（节点值不重复，从 1 到 n）的树及一条附加的有向边构成。附加的边包含在 1 到 n 中的两个不同顶点间，这条附加的边不属于树中已存在的边。请找出这条附加的边，使删除它之后，剩余的图是一个有着 n 个节点的有根树。';findRedundantDirectedConnection.difficulty = ProblemDifficulty.HARD;findRedundantDirectedConnection.category = ProblemCategory.GRAPH;findRedundantDirectedConnection.choices = [{id: 'A', text: ' 并查集 + 异常边检测：先找有两个父节点的节点（冲突边），再找导致环的边，优先删除冲突边 ', isCorrect: true},{ id: 'B', text: 'DFS 检测环和冲突（实现复杂）', isCorrect: false },{ id: 'C', text: ' 暴力删除每条边，判断是否为有根树（时间 O (mn)）', isCorrect: false },{ id: 'D', text: ' 拓扑排序，找无法删除的边（不适用于有根树判断）', isCorrect: false }];findRedundantDirectedConnection.explanation = ' 并查集解法：①n=edges.length；parent 数组（1..n）记录父节点；conflict=[-1,-1]；cycle=[-1,-1]；②for i from 0 to n-1：[u,v]=edges [i]；③if parent [v]!=-1：conflict=[parent [v],v, edges [i]]；④else：parent [v]=u；⑤用并查集找导致环的边 cycle；⑥if conflict [0]==-1：return cycle；⑦else：检查 conflict 中的某条边是否在环中，不在则删除该边，否则删除另一条。时间复杂度 O (n α(n))，空间复杂度 O (n)。';findRedundantDirectedConnection.hint = ' 有向图的冗余边可能导致「节点有两个父节点」或「环」，需先检测冲突边和环边，按规则优先删除冲突边 ';problems.push (findRedundantDirectedConnection);
+    const findRedundantDirectedConnection = new ProblemModel ();findRedundantDirectedConnection.id = 447;findRedundantDirectedConnection.title = ' 冗余连接 II';findRedundantDirectedConnection.description = ' 在本问题中，有根树指满足以下条件的 有向 图。该树只有一个根节点，所有其他节点都是该根节点的后继。该树除了根节点之外的每一个节点都有且只有一个父节点，而根节点没有父节点。输入一个有向图，该图由一个有着 n 个节点（节点值不重复，从 1 到 n）的树及一条附加的有向边构成。附加的边包含在 1 到 n 中的两个不同顶点间，这条附加的边不属于树中已存在的边。请找出这条附加的边，使删除它之后，剩余的图是一个有着 n 个节点的有根树。';findRedundantDirectedConnection.difficulty = ProblemDifficulty.HARD;findRedundantDirectedConnection.category = ProblemCategory.GRAPH;findRedundantDirectedConnection.choices = [{id: 'A', text: ' 并查集 + 异常边检测：先找有两个父节点的节点（冲突边），再找导致环的边，优先删除冲突边 ', isCorrect: true},{ id: 'B', text: 'DFS 检测环和冲突（实现复杂）', isCorrect: false },{ id: 'C', text: ' 暴力删除每条边，判断是否为有根树（时间 O (mn)）', isCorrect: false },{ id: 'D', text: ' 拓扑排序，找无法删除的边（不适用于有根树判断）', isCorrect: false }];findRedundantDirectedConnection.explanation = ' 并查集解法：①n=edges.length；parent 数组（1..n）记录父节点；conflict=[-1,-1]；cycle=[-1,-1]；②for i from 0 to n-1：[u,v]=edges [i]；③if parent [v]!=-1：conflict=[parent [v],v, edges [i]]；④else：parent [v]=u；⑤用并查集找导致环的边 cycle；⑥if conflict [0]==-1：return cycle；⑦else：检查 conflict 中的某条边是否在环中，不在则删除该边，否则删除另一条。时间复杂度 O (n α(n))，空间复杂度 O (n)。';findRedundantDirectedConnection.hint = ' 有向图的冗余边可能导致「节点有两个父节点」或「环」，需先检测冲突边和环边，按规则优先删除冲突边 ';problems.push (findRedundantDirectedConnection);
     // 4073. 所有可能的路径
-    const allPathsSourceTarget = new ProblemModel ();allPathsSourceTarget.id = 4073;allPathsSourceTarget.title = ' 所有可能的路径 ';allPathsSourceTarget.description = ' 给你一个有向无环图（DAG），图中有 n 个节点，编号从 0 到 n-1，请你找出所有从节点 0 到节点 n-1 的路径。';allPathsSourceTarget.difficulty = ProblemDifficulty.MEDIUM;allPathsSourceTarget.category = ProblemCategory.GRAPH;allPathsSourceTarget.choices = [{id: 'A', text: 'DFS 回溯：从 0 出发，递归遍历邻居，到达 n-1 时记录路径，回溯继续探索 ', isCorrect: true},{ id: 'B', text: 'BFS：记录每个节点的路径，到达终点时收集（空间开销大）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个节点的所有路径（空间开销大）', isCorrect: false },{ id: 'D', text: ' 拓扑排序后反向构建路径（逻辑复杂）', isCorrect: false }];allPathsSourceTarget.explanation = 'DFS 回溯解法：①result=[]；path=[0]；n=graph.length；②function dfs (node)：③if node==n-1：result.push ([...path])；return；④for neighbor in graph [node]：path.push (neighbor)；dfs (neighbor)；path.pop ()；⑤dfs (0)；return result。时间复杂度 O (2^n)（最坏情况每个节点有两个邻居），空间复杂度 O (n)（递归栈 + 路径）。';allPathsSourceTarget.hint = 'DAG 无环，适合 DFS 回溯，通过「入栈 - 递归 - 出栈」维护当前路径，到达终点即收集完整路径 ';problems.push (allPathsSourceTarget);
+    const allPathsSourceTarget = new ProblemModel ();allPathsSourceTarget.id = 448;allPathsSourceTarget.title = ' 所有可能的路径 ';allPathsSourceTarget.description = ' 给你一个有向无环图（DAG），图中有 n 个节点，编号从 0 到 n-1，请你找出所有从节点 0 到节点 n-1 的路径。';allPathsSourceTarget.difficulty = ProblemDifficulty.MEDIUM;allPathsSourceTarget.category = ProblemCategory.GRAPH;allPathsSourceTarget.choices = [{id: 'A', text: 'DFS 回溯：从 0 出发，递归遍历邻居，到达 n-1 时记录路径，回溯继续探索 ', isCorrect: true},{ id: 'B', text: 'BFS：记录每个节点的路径，到达终点时收集（空间开销大）', isCorrect: false },{ id: 'C', text: ' 动态规划，记录每个节点的所有路径（空间开销大）', isCorrect: false },{ id: 'D', text: ' 拓扑排序后反向构建路径（逻辑复杂）', isCorrect: false }];allPathsSourceTarget.explanation = 'DFS 回溯解法：①result=[]；path=[0]；n=graph.length；②function dfs (node)：③if node==n-1：result.push ([...path])；return；④for neighbor in graph [node]：path.push (neighbor)；dfs (neighbor)；path.pop ()；⑤dfs (0)；return result。时间复杂度 O (2^n)（最坏情况每个节点有两个邻居），空间复杂度 O (n)（递归栈 + 路径）。';allPathsSourceTarget.hint = 'DAG 无环，适合 DFS 回溯，通过「入栈 - 递归 - 出栈」维护当前路径，到达终点即收集完整路径 ';problems.push (allPathsSourceTarget);
     // 4074. 课程表 III
-    const scheduleCourse = new ProblemModel ();scheduleCourse.id = 4074;scheduleCourse.title = ' 课程表 III';scheduleCourse.description = ' 这里有 n 门不同的在线课程，按从 1 到 n 编号。给你一个数组 courses ，其中 courses [i] = [duration_i, lastDay_i] 表示第 i 门课将会持续上 duration_i 天课，并且必须在不晚于 lastDay_i 的时候完成。你的学期从第 1 天开始。如果你同一天开始上多门课程，那么它们会重叠。返回你最多可以修读的课程数目。';scheduleCourse.difficulty = ProblemDifficulty.HARD;scheduleCourse.category = ProblemCategory.GRAPH;scheduleCourse.choices = [{ id: 'A', text: ' 贪心 + 最大堆：按 lastDay 排序，选课时累加时间，超时则替换堆中最长 duration 的课程 ', isCorrect: true },{ id: 'B', text: ' 动态规划，dp [i] 表示修 i 门课的最少时间（空间 O (n)）', isCorrect: false },{ id: 'C', text: 'DFS 枚举所有课程组合（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 拓扑排序，按 lastDay 顺序选课（无法处理超时替换）', isCorrect: false }];scheduleCourse.explanation = ' 贪心 + 堆解法：①courses 按 lastDay 升序排序；②maxHeap（存储 duration，用最大堆）；totalTime=0；③for [dur, last] in courses：④if totalTime + dur <= last：totalTime += dur；heap.push (dur)；⑤else if heap.size>0 && heap.peek ()>dur：totalTime += dur - heap.pop ()；heap.push (dur)；⑥return heap.size。时间复杂度 O (n log n)，空间复杂度 O (n)。';scheduleCourse.hint = ' 核心是「优先选结束早的课程，超时则替换耗时最长的课程」，用最大堆维护已选课程的耗时，确保总时间最小 ';problems.push (scheduleCourse);
+    const scheduleCourse = new ProblemModel ();scheduleCourse.id = 449;scheduleCourse.title = ' 课程表 III';scheduleCourse.description = ' 这里有 n 门不同的在线课程，按从 1 到 n 编号。给你一个数组 courses ，其中 courses [i] = [duration_i, lastDay_i] 表示第 i 门课将会持续上 duration_i 天课，并且必须在不晚于 lastDay_i 的时候完成。你的学期从第 1 天开始。如果你同一天开始上多门课程，那么它们会重叠。返回你最多可以修读的课程数目。';scheduleCourse.difficulty = ProblemDifficulty.HARD;scheduleCourse.category = ProblemCategory.GRAPH;scheduleCourse.choices = [{ id: 'A', text: ' 贪心 + 最大堆：按 lastDay 排序，选课时累加时间，超时则替换堆中最长 duration 的课程 ', isCorrect: true },{ id: 'B', text: ' 动态规划，dp [i] 表示修 i 门课的最少时间（空间 O (n)）', isCorrect: false },{ id: 'C', text: 'DFS 枚举所有课程组合（时间 O (2^n)）', isCorrect: false },{ id: 'D', text: ' 拓扑排序，按 lastDay 顺序选课（无法处理超时替换）', isCorrect: false }];scheduleCourse.explanation = ' 贪心 + 堆解法：①courses 按 lastDay 升序排序；②maxHeap（存储 duration，用最大堆）；totalTime=0；③for [dur, last] in courses：④if totalTime + dur <= last：totalTime += dur；heap.push (dur)；⑤else if heap.size>0 && heap.peek ()>dur：totalTime += dur - heap.pop ()；heap.push (dur)；⑥return heap.size。时间复杂度 O (n log n)，空间复杂度 O (n)。';scheduleCourse.hint = ' 核心是「优先选结束早的课程，超时则替换耗时最长的课程」，用最大堆维护已选课程的耗时，确保总时间最小 ';problems.push (scheduleCourse);
     // 4075. 最大网络秩
-    const maximalNetworkRank = new ProblemModel ();maximalNetworkRank.id = 4075;maximalNetworkRank.title = ' 最大网络秩 ';maximalNetworkRank.description = 'n 座城市和一些连接它们的道路 roads 共同组成一个基础设施网络。每个 roads [i] = [ai, bi] 表示在城市 ai 和 bi 之间有一条双向道路。两座不同城市构成的城市对的 网络秩 定义为：与这两座城市 直接 相连的道路总数。如果存在一条道路直接连接这两座城市，则这条道路只计算 一次 。给你这座城市的数量 n 和道路数组 roads，返回整个基础设施网络中最大的网络秩。';maximalNetworkRank.difficulty = ProblemDifficulty.MEDIUM;maximalNetworkRank.category = ProblemCategory.GRAPH;maximalNetworkRank.choices = [{ id: 'A', text: ' 统计度数 + 邻接矩阵：计算每个城市的度数，枚举所有城市对，秩 = 度数和 - 是否直接相连（1 或 0）', isCorrect: true },{ id: 'B', text: ' 暴力枚举所有城市对，遍历道路统计秩（时间 O (n²m)）', isCorrect: false },{ id: 'C', text: 'BFS 计算每个城市的连接数（重复计算，效率低）', isCorrect: false },{ id: 'D', text: ' 并查集，统计每个连通分量的道路数（无法计算城市对秩）', isCorrect: false }];maximalNetworkRank.explanation = ' 度数 + 邻接矩阵解法：①degree 数组（长度 n）初始化 0；adj 矩阵（n×n）初始化 false；②for [a,b] in roads：degree [a]++；degree [b]++；adj [a][b]=true；adj [b][a]=true；③maxRank=0；④for i from 0 to n-1：for j from i+1 to n-1：⑤current=degree [i]+degree [j] - (adj [i][j] ? 1 : 0)；maxRank=Math.max (maxRank, current)；⑥return maxRank。时间复杂度 O (n²)，空间复杂度 O (n²)。';maximalNetworkRank.hint = ' 网络秩的关键是「避免重复计算直接相连的道路」，通过度数数组快速获取连接数，邻接矩阵判断是否直接相连 ';problems.push (maximalNetworkRank);
+    const maximalNetworkRank = new ProblemModel ();maximalNetworkRank.id = 450;maximalNetworkRank.title = ' 最大网络秩 ';maximalNetworkRank.description = 'n 座城市和一些连接它们的道路 roads 共同组成一个基础设施网络。每个 roads [i] = [ai, bi] 表示在城市 ai 和 bi 之间有一条双向道路。两座不同城市构成的城市对的 网络秩 定义为：与这两座城市 直接 相连的道路总数。如果存在一条道路直接连接这两座城市，则这条道路只计算 一次 。给你这座城市的数量 n 和道路数组 roads，返回整个基础设施网络中最大的网络秩。';maximalNetworkRank.difficulty = ProblemDifficulty.MEDIUM;maximalNetworkRank.category = ProblemCategory.GRAPH;maximalNetworkRank.choices = [{ id: 'A', text: ' 统计度数 + 邻接矩阵：计算每个城市的度数，枚举所有城市对，秩 = 度数和 - 是否直接相连（1 或 0）', isCorrect: true },{ id: 'B', text: ' 暴力枚举所有城市对，遍历道路统计秩（时间 O (n²m)）', isCorrect: false },{ id: 'C', text: 'BFS 计算每个城市的连接数（重复计算，效率低）', isCorrect: false },{ id: 'D', text: ' 并查集，统计每个连通分量的道路数（无法计算城市对秩）', isCorrect: false }];maximalNetworkRank.explanation = ' 度数 + 邻接矩阵解法：①degree 数组（长度 n）初始化 0；adj 矩阵（n×n）初始化 false；②for [a,b] in roads：degree [a]++；degree [b]++；adj [a][b]=true；adj [b][a]=true；③maxRank=0；④for i from 0 to n-1：for j from i+1 to n-1：⑤current=degree [i]+degree [j] - (adj [i][j] ? 1 : 0)；maxRank=Math.max (maxRank, current)；⑥return maxRank。时间复杂度 O (n²)，空间复杂度 O (n²)。';maximalNetworkRank.hint = ' 网络秩的关键是「避免重复计算直接相连的道路」，通过度数数组快速获取连接数，邻接矩阵判断是否直接相连 ';problems.push (maximalNetworkRank);
 
     // 续4077. 三数之和
     threeSum.choices = [
@@ -8209,7 +8176,7 @@ public:
 
     // 4078. 四数之和
     const fourSum = new ProblemModel();
-    fourSum.id = 4078;
+    fourSum.id = 451;
     fourSum.title = '四数之和';
     fourSum.description = '给你一个由 n 个整数组成的数组 nums ，和一个目标值 target 。请你找出并返回所有满足下述全部条件且不重复的四元组 [nums[a], nums[b], nums[c], nums[d]] （若两个四元组元素一一对应，则认为是重复的四元组）：0 <= a, b, c, d < n；a、b、c、d 互不相同；nums[a] + nums[b] + nums[c] + nums[d] == target。';
     fourSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -8226,7 +8193,7 @@ public:
 
     // 4079. 存在重复元素
     const containsDuplicate = new ProblemModel();
-    containsDuplicate.id = 4079;
+    containsDuplicate.id = 452;
     containsDuplicate.title = '存在重复元素';
     containsDuplicate.description = '给你一个整数数组 nums 。如果任一值在数组中出现 至少两次 ，返回 true ；如果数组中每个元素都不相同，返回 false 。';
     containsDuplicate.difficulty = ProblemDifficulty.EASY;
@@ -8243,7 +8210,7 @@ public:
 
     // 4080. 有效的字母异位词
     const isAnagram = new ProblemModel();
-    isAnagram.id = 4080;
+    isAnagram.id = 453;
     isAnagram.title = '有效的字母异位词';
     isAnagram.description = '给定两个字符串 s 和 t ，编写一个函数来判断 t 是否是 s 的字母异位词。注意：若 s 和 t 中每个字符出现的次数都相同，则称 s 和 t 互为字母异位词。';
     isAnagram.difficulty = ProblemDifficulty.EASY;
@@ -8260,7 +8227,7 @@ public:
 
     // 4081. 字母异位词分组
     const groupAnagrams = new ProblemModel();
-    groupAnagrams.id = 4081;
+    groupAnagrams.id = 454;
     groupAnagrams.title = '字母异位词分组';
     groupAnagrams.description = '给你一个字符串数组，请你将 字母异位词 组合在一起。可以按任意顺序返回结果列表。字母异位词 是由重新排列源单词的字母得到的一个新单词，所有源单词中的字母通常恰好只用一次。';
     groupAnagrams.difficulty = ProblemDifficulty.MEDIUM;
@@ -8277,7 +8244,7 @@ public:
 
     // 4082. 最长连续序列
     const longestConsecutive = new ProblemModel();
-    longestConsecutive.id = 4082;
+    longestConsecutive.id = 455;
     longestConsecutive.title = '最长连续序列';
     longestConsecutive.description = '给定一个未排序的整数数组 nums ，找出数字连续的最长序列（不要求序列元素在原数组中连续）的长度。请你设计并实现时间复杂度为 O(n) 的算法解决此问题。';
     longestConsecutive.difficulty = ProblemDifficulty.HARD;
@@ -8294,7 +8261,7 @@ public:
 
     // 4083. 同构字符串
     const isIsomorphic = new ProblemModel();
-    isIsomorphic.id = 4083;
+    isIsomorphic.id = 456;
     isIsomorphic.title = '同构字符串';
     isIsomorphic.description = '给定两个字符串 s 和 t，判断它们是否是同构的。如果 s 中的字符可以按某种映射关系替换得到 t ，那么这两个字符串是同构的。每个出现的字符都应当映射到另一个字符，同时不改变字符的顺序。不同字符不能映射到同一个字符上，相同字符只能映射到同一个字符上，字符可以映射到自己本身。';
     isIsomorphic.difficulty = ProblemDifficulty.EASY;
@@ -8311,7 +8278,7 @@ public:
 
     // 4084. 两个数组的交集
     const intersection = new ProblemModel();
-    intersection.id = 4084;
+    intersection.id = 457;
     intersection.title = '两个数组的交集';
     intersection.description = '给定两个数组 nums1 和 nums2 ，返回它们的交集。输出结果中的每个元素一定是 唯一 的。我们可以 不考虑输出结果的顺序 。';
     intersection.difficulty = ProblemDifficulty.EASY;
@@ -8328,7 +8295,7 @@ public:
 
     // 4085. 两个数组的交集II
     const intersectII = new ProblemModel();
-    intersectII.id = 4085;
+    intersectII.id = 458;
     intersectII.title = '两个数组的交集II';
     intersectII.description = '给你两个整数数组 nums1 和 nums2 ，请你以数组形式返回两数组的交集。返回结果中每个元素出现的次数，应与元素在两个数组中都出现的次数一致（如果出现次数不一致，则取较小值）。可以不考虑输出结果的顺序。';
     intersectII.difficulty = ProblemDifficulty.EASY;
@@ -8345,7 +8312,7 @@ public:
 
     // 4086. 快乐数
     const isHappy = new ProblemModel();
-    isHappy.id = 4086;
+    isHappy.id = 459;
     isHappy.title = '快乐数';
     isHappy.description = '编写一个算法来判断一个数 n 是不是快乐数。「快乐数」定义为：对于一个正整数，每一次将该数替换为它每个位置上的数字的平方和，然后重复这个过程直到这个数变为 1，也可能是 无限循环 但始终变不到 1。如果 可以变为 1，那么这个数就是快乐数。';
     isHappy.difficulty = ProblemDifficulty.EASY;
@@ -8363,7 +8330,7 @@ public:
 
     // 4089. 跳跃游戏II
     const jump = new ProblemModel();
-    jump.id = 4089;
+    jump.id = 460;
     jump.title = '跳跃游戏II';
     jump.description = '给你一个非负整数数组 nums ，你最初位于数组的第一个位置。数组中的每个元素代表你在该位置可以跳跃的最大长度。你的目标是使用最少的跳跃次数到达数组的最后一个位置。假设你总是可以到达数组的最后一个位置。';
     jump.difficulty = ProblemDifficulty.HARD;
@@ -8380,7 +8347,7 @@ public:
 
     // 4090. 买卖股票的最佳时机
     const maxProfitStock = new ProblemModel();
-    maxProfitStock.id = 4090;
+    maxProfitStock.id = 461;
     maxProfitStock.title = '买卖股票的最佳时机';
     maxProfitStock.description = '给定一个数组 prices ，它的第 i 个元素 prices[i] 表示一支给定股票第 i 天的价格。你只能选择 某一天 买入这只股票，并选择在 未来的某一个不同的日子 卖出该股票。设计一个算法来计算你所能获取的最大利润。返回你可以从这笔交易中获取的最大利润。如果你不能获取任何利润，返回 0 。';
     maxProfitStock.difficulty = ProblemDifficulty.EASY;
@@ -8397,7 +8364,7 @@ public:
 
     // 4091. 买卖股票的最佳时机II
     const maxProfitStockII = new ProblemModel();
-    maxProfitStockII.id = 4091;
+    maxProfitStockII.id = 462;
     maxProfitStockII.title = '买卖股票的最佳时机II';
     maxProfitStockII.description = '给你一个整数数组 prices ，其中 prices[i] 表示某支股票第 i 天的价格。在每一天，你可以决定是否购买和/或出售股票。你在任何时候 最多 只能持有 一股 股票。你也可以先购买，然后在 同一天 出售。返回 你能获得的 最大 利润 。';
     maxProfitStockII.difficulty = ProblemDifficulty.EASY;
@@ -8414,7 +8381,7 @@ public:
 
     // 4092. 用最少数量的箭引爆气球
     const findMinArrowShots = new ProblemModel();
-    findMinArrowShots.id = 4092;
+    findMinArrowShots.id = 463;
     findMinArrowShots.title = '用最少数量的箭引爆气球';
     findMinArrowShots.description = '有一些球形气球贴在一堵用 XY 平面表示的墙面上。墙面上的气球记录在整数数组 points ，其中points[i] = [xstart, xend] 表示水平直径在 xstart 和 xend 之间的气球。你不知道气球的确切 y 坐标。一支弓箭可以沿着 x 轴从不同点 完全垂直 地射出。在坐标 x 处射出一支箭，若有一个气球的直径的开始和结束坐标为 xstart，xend， 且满足  xstart ≤ x ≤ xend，则该气球会被引爆。可以射出的弓箭的数量没有限制。 弓箭一旦被射出之后，可以无限地前进。我们想找到使得所有气球全部被引爆，所需的弓箭的 最小数量 。';
     findMinArrowShots.difficulty = ProblemDifficulty.MEDIUM;
@@ -8431,7 +8398,7 @@ public:
 
     // 4093. 无重叠区间
     const eraseOverlapIntervals = new ProblemModel();
-    eraseOverlapIntervals.id = 4093;
+    eraseOverlapIntervals.id = 464;
     eraseOverlapIntervals.title = '无重叠区间';
     eraseOverlapIntervals.description = '给定一个区间的集合 intervals ，其中 intervals[i] = [starti, endi] 。返回 需要移除区间的最小数量，使剩余区间互不重叠 。';
     eraseOverlapIntervals.difficulty = ProblemDifficulty.MEDIUM;
@@ -8448,7 +8415,7 @@ public:
 
     // 4094. 划分字母区间
     const partitionLabels = new ProblemModel();
-    partitionLabels.id = 4094;
+    partitionLabels.id = 465;
     partitionLabels.title = '划分字母区间';
     partitionLabels.description = '字符串 S 由小写字母组成。我们要把这个字符串划分为尽可能多的片段，同一字母最多出现在一个片段中。返回一个表示每个字符串片段的长度的列表。';
     partitionLabels.difficulty = ProblemDifficulty.MEDIUM;
@@ -8465,7 +8432,7 @@ public:
 
     // 4095. 合并区间
     const mergeIntervals = new ProblemModel();
-    mergeIntervals.id = 4095;
+    mergeIntervals.id = 466;
     mergeIntervals.title = '合并区间';
     mergeIntervals.description = '以数组 intervals 表示若干个区间的集合，其中单个区间为 intervals[i] = [starti, endi] 。请你合并所有重叠的区间，并返回一个不重叠的区间数组，该数组需恰好覆盖输入中的所有区间。';
     mergeIntervals.difficulty = ProblemDifficulty.MEDIUM;
@@ -8482,7 +8449,7 @@ public:
 
     // 4096. 加油站
     const canCompleteCircuit = new ProblemModel();
-    canCompleteCircuit.id = 4096;
+    canCompleteCircuit.id = 467;
     canCompleteCircuit.title = '加油站';
     canCompleteCircuit.description = '在一条环路上有 n 个加油站，其中第 i 个加油站有汽油 gas[i] 升。你有一辆油箱容量无限的的汽车，从第 i 个加油站开往第 i+1 个加油站需要消耗汽油 cost[i] 升。你从其中的一个加油站出发，开始时油箱为空。给定两个整数数组 gas 和 cost ，如果你可以绕环路行驶一周，则返回出发时加油站的编号，否则返回 -1 。如果存在解，则 保证 它是 唯一 的。';
     canCompleteCircuit.difficulty = ProblemDifficulty.MEDIUM;
@@ -8501,7 +8468,7 @@ public:
     // 八、链表类（10题）
     // 4097. 反转链表
     const reverseList = new ProblemModel();
-    reverseList.id = 4097;
+    reverseList.id = 468;
     reverseList.title = '反转链表';
     reverseList.description = '给你单链表的头节点 head ，请你反转链表，并返回反转后的链表。';
     reverseList.difficulty = ProblemDifficulty.EASY;
@@ -8518,7 +8485,7 @@ public:
 
     // 4099. 链表的中间结点
     const middleNode = new ProblemModel();
-    middleNode.id = 4099;
+    middleNode.id = 469;
     middleNode.title = '链表的中间结点';
     middleNode.description = '给定一个头结点为 head 的非空单链表，返回链表的中间结点。如果有两个中间结点，则返回第二个中间结点。';
     middleNode.difficulty = ProblemDifficulty.EASY;
@@ -8535,7 +8502,7 @@ public:
 
     // 4103. 删除链表的倒数第 N 个结点
     const removeNthFromEnd = new ProblemModel();
-    removeNthFromEnd.id = 4103;
+    removeNthFromEnd.id = 470;
     removeNthFromEnd.title = '删除链表的倒数第 N 个结点';
     removeNthFromEnd.description = '给你一个链表，删除链表的倒数第 n 个结点，并且返回链表的头结点。';
     removeNthFromEnd.difficulty = ProblemDifficulty.MEDIUM;
@@ -8552,7 +8519,7 @@ public:
 
     // 4104. 两两交换链表中的节点
     const swapPairs = new ProblemModel();
-    swapPairs.id = 4104;
+    swapPairs.id = 471;
     swapPairs.title = '两两交换链表中的节点';
     swapPairs.description = '给你一个链表，两两交换其中相邻的节点，并返回交换后链表的头节点。你必须在不修改节点内部的值的情况下完成本题（即，只能进行节点交换）。';
     swapPairs.difficulty = ProblemDifficulty.MEDIUM;
@@ -8569,7 +8536,7 @@ public:
 
     // 4105. K 个一组翻转链表
     const reverseKGroup = new ProblemModel();
-    reverseKGroup.id = 4105;
+    reverseKGroup.id = 472;
     reverseKGroup.title = 'K 个一组翻转链表';
     reverseKGroup.description = '给你链表的头节点 head ，每 k 个节点一组进行翻转，请你返回修改后的链表。k 是一个正整数，它的值小于或等于链表的长度。如果节点总数不是 k 的整数倍，那么请将最后剩余的节点保持原有顺序。你不能只是单纯的改变节点内部的值，而是需要实际进行节点交换。';
     reverseKGroup.difficulty = ProblemDifficulty.HARD;
@@ -8586,7 +8553,7 @@ public:
 
     // 4106. 随机链表的复制
     const copyRandomList = new ProblemModel();
-    copyRandomList.id = 4106;
+    copyRandomList.id = 473;
     copyRandomList.title = '随机链表的复制';
     copyRandomList.description = '给你一个长度为 n 的链表，每个节点包含一个额外增加的随机指针 random ，该指针可以指向链表中的任何节点或空节点。构造这个链表的 深拷贝 。 深拷贝应该正好由 n 个 全新 节点组成，其中每个新节点的值都设为其对应的原节点的值。新节点的 next 指针和 random 指针也都应指向复制链表中的新节点，并使原链表和复制链表中的这些指针能够表示相同的链表状态。复制链表中的指针都不应指向原链表中的节点 。例如，如果原链表中有 X 和 Y 两个节点，其中 X.random --> Y ，那么在复制链表中对应的两个节点 x 和 y ，同样有 x.random --> y 。返回复制链表的头节点。';
     copyRandomList.difficulty = ProblemDifficulty.MEDIUM;
@@ -8604,7 +8571,7 @@ public:
     // 九、树类（10题）
     // 4107. 二叉树的前序遍历
     const preorderTraversal = new ProblemModel();
-    preorderTraversal.id = 4107;
+    preorderTraversal.id = 474;
     preorderTraversal.title = '二叉树的前序遍历';
     preorderTraversal.description = '给你二叉树的根节点 root ，返回它节点值的 前序 遍历。前序遍历是指按照根-左-右的顺序遍历二叉树。';
     preorderTraversal.difficulty = ProblemDifficulty.EASY;
@@ -8623,7 +8590,7 @@ public:
     // 十、动态规划类（10题）
     // 4117. 斐波那契数
     const fib = new ProblemModel();
-    fib.id = 4117;
+    fib.id = 475;
     fib.title = '斐波那契数';
     fib.description = '斐波那契数 （通常用 F(n) 表示）形成的序列称为 斐波那契数列 。该数列由 0 和 1 开始，后面的每一项数字都是前面两项数字的和。也就是：F(0) = 0，F(1) = 1；F(n) = F(n - 1) + F(n - 2)，其中 n > 1。给你 n ，请计算 F(n)。';
     fib.difficulty = ProblemDifficulty.EASY;
@@ -8641,7 +8608,7 @@ public:
 
     // 4133. 外观数列
     const countAndSay = new ProblemModel();
-    countAndSay.id = 4133;
+    countAndSay.id = 476;
     countAndSay.title = '外观数列';
     countAndSay.description = '给定一个正整数 n ，输出外观数列的第 n 项。外观数列是一个整数序列，从数字 1 开始，序列中的每一项都是对前一项的描述。你可以将其视作是由递归公式定义的数字字符串序列：countAndSay(1) = "1"；countAndSay(n) 是对 countAndSay(n-1) 的描述，然后转换成另一个数字字符串。前五项如下：1.     1；2.     11；3.     21；4.     1211；5.     111221；解释：第一项是数字 1；描述前一项，这个数是 1 即 “ 一 个 1 ”，记作 "11"；描述前一项，这个数是 11 即 “ 二 个 1 ” ，记作 "21"；描述前一项，这个数是 21 即 “ 一 个 2 + 一 个 1 ” ，记作 "1211"；描述前一项，这个数是 1211 即 “ 一 个 1 + 一 个 2 + 二 个 1 ” ，记作 "111221"。';
     countAndSay.difficulty = ProblemDifficulty.EASY;
@@ -8658,7 +8625,7 @@ public:
 
     // 4134. 最长公共前缀
     const longestCommonPrefix = new ProblemModel();
-    longestCommonPrefix.id = 4134;
+    longestCommonPrefix.id = 477;
     longestCommonPrefix.title = '最长公共前缀';
     longestCommonPrefix.description = '编写一个函数来查找字符串数组中的最长公共前缀。如果不存在公共前缀，返回空字符串 ""。';
     longestCommonPrefix.difficulty = ProblemDifficulty.EASY;
@@ -8676,7 +8643,7 @@ public:
 
     // 4143. 搜索插入位置
     const searchInsert = new ProblemModel();
-    searchInsert.id = 4143;
+    searchInsert.id = 478;
     searchInsert.title = '搜索插入位置';
     searchInsert.description = '给定一个排序数组和一个目标值，在数组中找到目标值，并返回其索引。如果目标值不存在于数组中，返回它将会被按顺序插入的位置。请必须使用时间复杂度为 O(log n) 的算法。';
     searchInsert.difficulty = ProblemDifficulty.EASY;
@@ -8693,7 +8660,7 @@ public:
 
     // 4146. 杨辉三角
     const generate = new ProblemModel();
-    generate.id = 4146;
+    generate.id = 479;
     generate.title = '杨辉三角';
     generate.description = '给定一个非负整数 numRows，生成「杨辉三角」的前 numRows 行。在「杨辉三角」中，每个数是它左上方和右上方的数的和。';
     generate.difficulty = ProblemDifficulty.EASY;
@@ -8711,7 +8678,7 @@ public:
 
     // 4150. 链表中倒数第k个节点
     const getKthFromEnd = new ProblemModel();
-    getKthFromEnd.id = 4150;
+    getKthFromEnd.id = 480;
     getKthFromEnd.title = '链表中倒数第k个节点';
     getKthFromEnd.description = '输入一个链表，输出该链表中倒数第k个节点。为了符合大多数人的习惯，本题从1开始计数，即链表的尾节点是倒数第1个节点。例如，一个链表有 6 个节点，从头节点开始，它们的值依次是 1、2、3、4、5、6。这个链表的倒数第 3 个节点是值为 4 的节点。';
     getKthFromEnd.difficulty = ProblemDifficulty.EASY;
@@ -8728,7 +8695,7 @@ public:
 
     // 4156. 分隔链表
     const partition = new ProblemModel();
-    partition.id = 4156;
+    partition.id = 481;
     partition.title = '分隔链表';
     partition.description = '给你一个链表的头节点 head 和一个特定值 x ，请你对链表进行分隔，使得所有 小于 x 的节点都出现在 大于或等于 x 的节点之前。你应当 保留 两个分区中每个节点的初始相对位置。';
     partition.difficulty = ProblemDifficulty.MEDIUM;
@@ -8745,7 +8712,7 @@ public:
 
     // 4158. 被围绕的区域
     const solve = new ProblemModel();
-    solve.id = 4158;
+    solve.id = 482;
     solve.title = '被围绕的区域';
     solve.description = '给你一个 m x n 的矩阵 board ，由若干字符 \'X\' 和 \'O\' ，找到所有被 \'X\' 围绕的区域，并将这些区域里所有的 \'O\' 用 \'X\' 填充。';
     solve.difficulty = ProblemDifficulty.MEDIUM;
@@ -8763,7 +8730,7 @@ public:
     // 十五、排序与查找类（10题）
     // 4167. 排序数组
     const sortArray = new ProblemModel();
-    sortArray.id = 4167;
+    sortArray.id = 483;
     sortArray.title = '排序数组';
     sortArray.description = '给你一个整数数组 nums，请你将该数组升序排列。';
     sortArray.difficulty = ProblemDifficulty.MEDIUM;
@@ -8780,7 +8747,7 @@ public:
 
     // 排序算法类题目
     const sortColors = new ProblemModel();
-    sortColors.id = 1001;
+    sortColors.id = 484;
     sortColors.title = '颜色分类';
     sortColors.description = '给定一个包含红色、白色和蓝色，一共 n 个元素的数组，原地对它们进行排序，使得相同颜色的元素相邻，并按照红色、白色、蓝色顺序排列。此题中，我们使用整数 0、1 和 2 分别表示红色、白色和蓝色。';
     sortColors.difficulty = ProblemDifficulty.MEDIUM;
@@ -8797,7 +8764,7 @@ public:
 
     // 前缀和类题目
     const subarraySum = new ProblemModel();
-    subarraySum.id = 2001;
+    subarraySum.id = 485;
     subarraySum.title = '和为K的子数组';
     subarraySum.description = '给定一个整数数组和一个整数 k，你需要找到该数组中和为 k 的连续子数组的个数。';
     subarraySum.difficulty = ProblemDifficulty.MEDIUM;
@@ -8813,7 +8780,7 @@ public:
     problems.push(subarraySum);
 
     const rangeSumQuery = new ProblemModel();
-    rangeSumQuery.id = 2002;
+    rangeSumQuery.id = 486;
     rangeSumQuery.title = '区域和检索 - 数组不可变';
     rangeSumQuery.description = '给定一个整数数组 nums，处理以下类型的多个查询:计算索引 left 和 right （包含 left 和 right）之间的 nums 元素的和，其中 left <= right。实现 NumArray 类：NumArray(int[] nums) 使用数组 nums 初始化对象；int sumRange(int left, int right) 返回数组 nums 中索引 left 和 right 之间的元素的总和。';
     rangeSumQuery.difficulty = ProblemDifficulty.EASY;
@@ -8829,7 +8796,7 @@ public:
     problems.push(rangeSumQuery);
 
     const minSubArrayLen = new ProblemModel();
-    minSubArrayLen.id = 3002;
+    minSubArrayLen.id = 487;
     minSubArrayLen.title = '长度最小的子数组';
     minSubArrayLen.description = '给定一个含有 n 个正整数的数组和一个正整数 target 。找出该数组中满足其和 ≥ target 的长度最小的 连续子数组 [numsl, numsl+1, ..., numsr-1, numsr] ，并返回其长度。如果不存在符合条件的子数组，返回 0 。';
     minSubArrayLen.difficulty = ProblemDifficulty.MEDIUM;
@@ -8846,7 +8813,7 @@ public:
 
     // 排序算法类（续）
     const findKthLargest = new ProblemModel();
-    findKthLargest.id = 1003;
+    findKthLargest.id = 488;
     findKthLargest.title = '数组中的第K个最大元素';
     findKthLargest.description = '给定整数数组 nums 和整数 k，请返回数组中第 k 个最大的元素。请注意，你需要找的是数组排序后的第 k 个最大的元素，而不是第 k 个不同的元素。';
     findKthLargest.difficulty = ProblemDifficulty.MEDIUM;
@@ -8862,7 +8829,7 @@ public:
     problems.push(findKthLargest);
 
     const maximumGap = new ProblemModel();
-    maximumGap.id = 1004;
+    maximumGap.id = 489;
     maximumGap.title = '最大间距';
     maximumGap.description = '给定一个无序的数组，找出数组在排序之后，相邻元素之间最大的差值。如果数组元素个数小于 2，则返回 0。要求时间复杂度为O(n)。';
     maximumGap.difficulty = ProblemDifficulty.HARD;
@@ -8879,7 +8846,7 @@ public:
 
     // 前缀和类（续）
     const subarraySumEqualsKII = new ProblemModel();
-    subarraySumEqualsKII.id = 2003;
+    subarraySumEqualsKII.id = 490;
     subarraySumEqualsKII.title = '连续的子数组和';
     subarraySumEqualsKII.description = '给你一个整数数组 nums 和一个整数 k ，编写一个函数来判断该数组中是否存在连续的子数组，其大小至少为 2，且总和为 k 的倍数（即总和为 n*k ，其中 n 也是一个整数）。';
     subarraySumEqualsKII.difficulty = ProblemDifficulty.MEDIUM;
@@ -8896,7 +8863,7 @@ public:
 
     // 滑动窗口类（续）
     const slidingWindowMaximum = new ProblemModel();
-    slidingWindowMaximum.id = 3003;
+    slidingWindowMaximum.id = 491;
     slidingWindowMaximum.title = '滑动窗口最大值';
     slidingWindowMaximum.description = '给你一个整数数组 nums，有一个大小为 k 的滑动窗口从数组的最左侧移动到数组的最右侧。你只可以看到在滑动窗口内的 k 个数字。滑动窗口每次只向右移动一位。返回 滑动窗口中的最大值 。';
     slidingWindowMaximum.difficulty = ProblemDifficulty.HARD;
@@ -8913,7 +8880,7 @@ public:
     // 一、排序算法类（10题）
     // 1005
     const sortList = new ProblemModel();
-    sortList.id = 1005;
+    sortList.id = 492;
     sortList.title = '排序链表';
     sortList.description = '给你链表的头结点 head ，请将其按 升序 排列并返回 排序后的链表 。要求时间复杂度为 O(n log n) ，空间复杂度为 O(log n) 。';
     sortList.difficulty = ProblemDifficulty.MEDIUM;
@@ -8930,7 +8897,7 @@ public:
 
     // 1007
     const reversePairs = new ProblemModel();
-    reversePairs.id = 1007;
+    reversePairs.id = 493;
     reversePairs.title = '数组中的逆序对';
     reversePairs.description = '在数组中的两个数字，如果前面一个数字大于后面的数字，则这两个数字组成一个逆序对。输入一个数组，求出这个数组中的逆序对的总数。';
     reversePairs.difficulty = ProblemDifficulty.HARD;
@@ -8947,7 +8914,7 @@ public:
 
     // 1009
     const sortByBits = new ProblemModel();
-    sortByBits.id = 1009;
+    sortByBits.id = 494;
     sortByBits.title = '根据数字二进制下1的数目排序';
     sortByBits.description = '给你一个整数数组 arr ，请你将数组中的元素按照其二进制表示中数字 1 的数目升序排序。如果存在多个数字二进制中 1 的数目相同，则必须将它们按照数值大小升序排列。';
     sortByBits.difficulty = ProblemDifficulty.EASY;
@@ -8964,7 +8931,7 @@ public:
 
     // 1011
     const relativeSortArray = new ProblemModel();
-    relativeSortArray.id = 1011;
+    relativeSortArray.id = 495;
     relativeSortArray.title = '相对排序';
     relativeSortArray.description = '给你两个数组，arr1 和 arr2，arr2 中的元素各不相同，arr2 中的每个元素都出现在 arr1 中。对 arr1 中的元素进行排序，使 arr1 中项的相对顺序和 arr2 中的相对顺序相同。未在 arr2 中出现过的元素需要按照升序放在 arr1 的末尾。';
     relativeSortArray.difficulty = ProblemDifficulty.EASY;
@@ -8981,7 +8948,7 @@ public:
 
     // 1012
     const arrayPairSum = new ProblemModel();
-    arrayPairSum.id = 1012;
+    arrayPairSum.id = 496;
     arrayPairSum.title = '数组拆分';
     arrayPairSum.description = '给定长度为 2n 的整数数组 nums ，你的任务是将这些数分成 n 对, 例如 (a1, b1), (a2, b2), ..., (an, bn) ，使得从 1 到 n 的 min(ai, bi) 总和最大。返回该最大总和。';
     arrayPairSum.difficulty = ProblemDifficulty.EASY;
@@ -8998,7 +8965,7 @@ public:
 
     // 1013
     const maxFrequency = new ProblemModel();
-    maxFrequency.id = 1013;
+    maxFrequency.id = 497;
     maxFrequency.title = '最大频率元素的频数';
     maxFrequency.description = '元素的 频数 是该元素在一个数组中出现的次数。给你一个整数数组 nums 和一个整数 k 。在一步操作中，你可以选择 nums 的一个元素，并将其递增 1 。返回数组中最高频元素的最大可能频数。';
     maxFrequency.difficulty = ProblemDifficulty.MEDIUM;
@@ -9015,7 +8982,7 @@ public:
 
     // 1014
     const findTarget = new ProblemModel();
-    findTarget.id = 1014;
+    findTarget.id = 498;
     findTarget.title = '两数之和 IV - 输入有序数组';
     findTarget.description = '给定一个已按照 升序排列 的整数数组 numbers ，请你从数组中找出两个数满足相加之和等于目标数 target 。函数应该以长度为 2 的整数数组的形式返回这两个数的下标值。numbers 的下标 从 1 开始计数 ，所以答案数组应当满足 1 <= answer[0] < answer[1] <= numbers.length 。';
     findTarget.difficulty = ProblemDifficulty.EASY;
@@ -9034,7 +9001,7 @@ public:
     // 二、前缀和类（10题）
     // 2005
     const NumMatrix = new ProblemModel();
-    NumMatrix.id = 2005;
+    NumMatrix.id = 499;
     NumMatrix.title = '二维区域和检索 - 矩阵不可变';
     NumMatrix.description = '给定一个二维矩阵 matrix，以下类型的多个请求：计算其子矩形范围内元素的总和，该子矩阵的 左上角 为 (row1, col1) ，右下角 为 (row2, col2) 。实现 NumMatrix 类：NumMatrix(int[][] matrix) 给定整数矩阵 matrix 进行初始化；int sumRegion(int row1, int col1, int row2, int col2) 返回子矩阵总和。';
     NumMatrix.difficulty = ProblemDifficulty.MEDIUM;
@@ -9051,7 +9018,7 @@ public:
 
     // 2006
     const productExceptSelfOptimized = new ProblemModel();
-    productExceptSelfOptimized.id = 2006;
+    productExceptSelfOptimized.id = 500;
     productExceptSelfOptimized.title = '除自身以外数组的乘积（空间优化）';
     productExceptSelfOptimized.description = '给你一个整数数组 nums，返回 数组 answer ，其中 answer[i] 等于 nums 中除 nums[i] 之外其余各元素的乘积。要求在 O(n) 时间复杂度和 O(1) 额外空间（除结果数组）内完成。';
     productExceptSelfOptimized.difficulty = ProblemDifficulty.MEDIUM;
@@ -9068,7 +9035,7 @@ public:
 
     // 2007
     const subarraysDivByK = new ProblemModel();
-    subarraysDivByK.id = 2007;
+    subarraysDivByK.id = 501;
     subarraysDivByK.title = '和可被 K 整除的子数组';
     subarraysDivByK.description = '给定一个整数数组 A，返回其中元素之和可被 K 整除的（连续、非空）子数组的数目。';
     subarraysDivByK.difficulty = ProblemDifficulty.MEDIUM;
@@ -9085,7 +9052,7 @@ public:
 
     // 2008
     const numberOfSubarrays = new ProblemModel();
-    numberOfSubarrays.id = 2008;
+    numberOfSubarrays.id = 502;
     numberOfSubarrays.title = '统计「优美子数组」';
     numberOfSubarrays.description = '给你一个整数数组 nums 和一个整数 k。如果某个子数组中恰好有 k 个奇数数字，我们就认为这个子数组是「优美子数组」。请返回这个数组中 「优美子数组」 的数目。';
     numberOfSubarrays.difficulty = ProblemDifficulty.MEDIUM;
@@ -9102,7 +9069,7 @@ public:
 
     // 2009
     const maxTurbulenceSize = new ProblemModel();
-    maxTurbulenceSize.id = 2009;
+    maxTurbulenceSize.id = 503;
     maxTurbulenceSize.title = '最长湍流子数组';
     maxTurbulenceSize.description = '当 A 的子数组 A[i..j] 满足下列条件时，我们称其为湍流子数组：若 i <= k < j，当 k 为奇数时，A[k] > A[k+1]，且当 k 为偶数时，A[k] < A[k+1]；或 若 i <= k < j，当 k 为偶数时，A[k] > A[k+1]，且当 k 为奇数时，A[k] < A[k+1]。返回 A 的最大湍流子数组的长度。';
     maxTurbulenceSize.difficulty = ProblemDifficulty.MEDIUM;
@@ -9119,7 +9086,7 @@ public:
 
     // 2011
     const xorQueries = new ProblemModel();
-    xorQueries.id = 2011;
+    xorQueries.id = 504;
     xorQueries.title = '子数组异或查询';
     xorQueries.description = '有一个正整数数组 arr，现给你一个对应的查询数组 queries，其中 queries[i] = [L[i], R[i]]。对于每个查询 i，请你计算从 arr[L[i]] 到 arr[R[i]] 的 XOR 值（即 arr[L[i]] XOR arr[L[i]+1] XOR ... XOR arr[R[i]]）作为返回值。';
     xorQueries.difficulty = ProblemDifficulty.MEDIUM;
@@ -9136,7 +9103,7 @@ public:
 
     // 2012
     const maxFrequencyII = new ProblemModel();
-    maxFrequencyII.id = 2012;
+    maxFrequencyII.id = 505;
     maxFrequencyII.title = '最高频元素的频数（前缀和辅助）';
     maxFrequencyII.description = '元素的 频数 是该元素在一个数组中出现的次数。给你一个整数数组 nums 和一个整数 k 。在一步操作中，你可以选择 nums 的一个元素，并将其递增 1 。返回数组中最高频元素的最大可能频数。';
     maxFrequencyII.difficulty = ProblemDifficulty.MEDIUM;
@@ -9153,7 +9120,7 @@ public:
 
     // 2013
     const largestAltitude = new ProblemModel();
-    largestAltitude.id = 2013;
+    largestAltitude.id = 506;
     largestAltitude.title = '找到最高海拔';
     largestAltitude.description = '有一个自行车手打算进行一场公路骑行，这条路线总共由 n + 1 个不同海拔的点组成。自行车手从海拔为 0 的点 0 开始骑行。给你一个长度为 n 的整数数组 gain ，其中 gain[i] 是点 i 到点 i + 1 的净海拔变化（i 从 0 开始）。请你返回最高点的海拔。';
     largestAltitude.difficulty = ProblemDifficulty.EASY;
@@ -9170,7 +9137,7 @@ public:
 
     // 2014
     const findNUniqueIntegersSumUpToZero = new ProblemModel();
-    findNUniqueIntegersSumUpToZero.id = 2014;
+    findNUniqueIntegersSumUpToZero.id = 507;
     findNUniqueIntegersSumUpToZero.title = '和为零的N个唯一整数';
     findNUniqueIntegersSumUpToZero.description = '给你一个整数 n，请你返回 任意 一个由 n 个 各不相同 的整数组成的数组，并且这 n 个数相加和为 0 。';
     findNUniqueIntegersSumUpToZero.difficulty = ProblemDifficulty.EASY;
@@ -9189,7 +9156,7 @@ public:
     // 三、滑动窗口类（10题）
     // 3005
     const findAnagrams = new ProblemModel();
-    findAnagrams.id = 3005;
+    findAnagrams.id = 508;
     findAnagrams.title = '找到字符串中所有字母异位词';
     findAnagrams.description = '给定两个字符串 s 和 p，找到 s 中所有 p 的 异位词 的子串，返回这些子串的起始索引。不考虑答案输出的顺序。异位词 指由相同字母重排列形成的字符串（包括相同的字符串）。';
     findAnagrams.difficulty = ProblemDifficulty.MEDIUM;
@@ -9206,7 +9173,7 @@ public:
 
     // 3007
     const movingAverage = new ProblemModel();
-    movingAverage.id = 3007;
+    movingAverage.id = 509;
     movingAverage.title = '滑动窗口平均值';
     movingAverage.description = '给定一个整数数据流和一个窗口大小，根据该滑动窗口的大小，计算滑动窗口里所有数字的平均值。实现 MovingAverage 类：MovingAverage(int size) 用窗口大小 size 初始化对象；double next(int val) 成员函数 next 每次调用的时候都会往滑动窗口增加一个整数，请计算并返回数据流中最后 size 个值的移动平均值。';
     movingAverage.difficulty = ProblemDifficulty.EASY;
@@ -9223,7 +9190,7 @@ public:
 
     // 3009
     const longestOnes = new ProblemModel();
-    longestOnes.id = 3009;
+    longestOnes.id = 510;
     longestOnes.title = '最大连续1的个数 III';
     longestOnes.description = '给定一个二进制数组 nums 和一个整数 k，如果可以翻转最多 k 个 0 ，则返回 数组中连续 1 的最大个数 。';
     longestOnes.difficulty = ProblemDifficulty.MEDIUM;
@@ -9240,7 +9207,7 @@ public:
 
     // 3010
     const totalFruit = new ProblemModel();
-    totalFruit.id = 3010;
+    totalFruit.id = 511;
     totalFruit.title = '水果成篮';
     totalFruit.description = '你正在探访一家农场，农场从左到右种植了一排果树。这些树用一个整数数组 fruits 表示，其中 fruits[i] 是第 i 棵树上的水果种类。你想要尽可能多地收集水果。然而，农场的主人设定了一些严格的规矩：你只有 两个 篮子，并且每个篮子只能装 单一类型 的水果。每个篮子能够装的水果总量没有限制。你可以选择任意一棵树开始采摘，你必须从 每棵 树（包括开始采摘的树）上 恰好摘一个水果 。采摘的水果应当符合篮子中的水果类型。一旦你走到某棵树前，但这棵树的水果不能放进你的篮子，那么你必须停止采摘。给你一个整数数组 fruits ，返回你可以收集的水果的 最大 数目。';
     totalFruit.difficulty = ProblemDifficulty.MEDIUM;
@@ -9257,7 +9224,7 @@ public:
 
     // 3011
     const equalSubstring = new ProblemModel();
-    equalSubstring.id = 3011;
+    equalSubstring.id = 512;
     equalSubstring.title = '尽可能使字符串相等';
     equalSubstring.description = '给你两个长度相同的字符串，s 和 t。将 s 中的第 i 个字符变到 t 中的第 i 个字符需要 |s[i] - t[i]| 的开销（开销可能为 0）。用于变更字符串的最大预算是 maxCost。在转化字符串时，总开销应当小于等于该预算，这也意味着字符串的转化可能是不完全的。如果你可以将 s 的子字符串转化为它在 t 中对应的子字符串，则返回可以转化的最大长度。如果 s 中没有子字符串可以转化成 t 中对应的子字符串，则返回 0。';
     equalSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -9274,7 +9241,7 @@ public:
 
     // 3012
     const containsNearbyDuplicate = new ProblemModel();
-    containsNearbyDuplicate.id = 3012;
+    containsNearbyDuplicate.id = 513;
     containsNearbyDuplicate.title = '存在重复元素 II';
     containsNearbyDuplicate.description = '给你一个整数数组 nums 和一个整数 k ，判断数组中是否存在两个 不同的索引 i 和 j ，满足 nums[i] == nums[j] 且 abs(i - j) <= k 。如果存在，返回 true ；否则，返回 false 。';
     containsNearbyDuplicate.difficulty = ProblemDifficulty.EASY;
@@ -9291,7 +9258,7 @@ public:
 
     // 3013
     const maxSubarraySumCircular = new ProblemModel();
-    maxSubarraySumCircular.id = 3013;
+    maxSubarraySumCircular.id = 514;
     maxSubarraySumCircular.title = '环形子数组的最大和';
     maxSubarraySumCircular.description = '给定一个长度为 n 的环形整数数组 nums ，返回 nums 的非空 子数组 的最大可能和 。环形数组 意味着数组的末端将会与开头相连呈环状。形式上， nums[i] 的下一个元素是 nums[(i + 1) % n] ， nums[i] 的前一个元素是 nums[(i - 1 + n) % n] 。子数组 最多只能包含固定缓冲区 nums 中的每个元素一次。';
     maxSubarraySumCircular.difficulty = ProblemDifficulty.MEDIUM;
@@ -9308,7 +9275,7 @@ public:
 
     // 3014
     const maxSumOfThreeSubarrays = new ProblemModel();
-    maxSumOfThreeSubarrays.id = 3014;
+    maxSumOfThreeSubarrays.id = 515;
     maxSumOfThreeSubarrays.title = '三个无重叠子数组的最大和';
     maxSumOfThreeSubarrays.description = '给你一个整数数组 nums 和一个整数 k ，找出并返回长度为 k 的三个非重叠子数组的最大和。以下标的数组形式返回这三个子数组，返回的下标从左到右必须按顺序排列，即第一个子数组的下标 i ，第二个子数组的下标 j 满足 i + k <= j ，第三个子数组的下标 l 满足 j + k <= l 。如果有多个结果，返回字典序最小的一个。';
     maxSumOfThreeSubarrays.difficulty = ProblemDifficulty.HARD;
@@ -9326,7 +9293,7 @@ public:
     // 一、排序算法类（10题）
     // 1015
     const insertionSortList = new ProblemModel();
-    insertionSortList.id = 1015;
+    insertionSortList.id = 516;
     insertionSortList.title = '对链表进行插入排序';
     insertionSortList.description = '给定单个链表的头 head ，使用 插入排序 对链表进行排序，并返回 排序后链表的头 。插入排序 算法的步骤：1. 插入排序是迭代的，每次只移动一个元素，直到所有元素可以形成一个有序的输出列表。2. 每次迭代中，插入排序只从输入数据中移除一个待排序的元素，找到它在序列中适当的位置，并将其插入。3. 重复直到所有输入数据插入完为止。';
     insertionSortList.difficulty = ProblemDifficulty.MEDIUM;
@@ -9343,7 +9310,7 @@ public:
 
     // 1016
     const findMissingNumber = new ProblemModel();
-    findMissingNumber.id = 1016;
+    findMissingNumber.id = 517;
     findMissingNumber.title = '寻找丢失的数字';
     findMissingNumber.description = '给定一个包含 [0, n] 中 n 个数的数组 nums ，找出 [0, n] 这个范围内没有出现在数组中的那个数。';
     findMissingNumber.difficulty = ProblemDifficulty.EASY;
@@ -9360,7 +9327,7 @@ public:
 
     // 1018
     const sortTransformedArray = new ProblemModel();
-    sortTransformedArray.id = 1018;
+    sortTransformedArray.id = 518;
     sortTransformedArray.title = '有序转化数组';
     sortTransformedArray.description = '给你一个已经 排好序 的整数数组 nums 和整数 a、b、c。请你按照函数 f(x) = ax² + bx + c 来转化数组中的每个元素。请你返回转换后的数组，要求转换后的数组仍然是有序的。';
     sortTransformedArray.difficulty = ProblemDifficulty.MEDIUM;
@@ -9377,7 +9344,7 @@ public:
 
     // 1019
     const customSortString = new ProblemModel();
-    customSortString.id = 1019;
+    customSortString.id = 519;
     customSortString.title = '自定义字符串排序';
     customSortString.description = '给定两个字符串 order 和 s。order 的所有字符都是 唯一 的。s 中的每个字符在 order 中都存在。请根据 order 中字符的顺序对 s 中的字符进行排序。更具体地说，如果 order 中字符 x 位于字符 y 之前，那么在排序后的字符串中，x 也应位于 y 之前。';
     customSortString.difficulty = ProblemDifficulty.MEDIUM;
@@ -9394,7 +9361,7 @@ public:
 
     // 1021
     const mergeSortedArray = new ProblemModel();
-    mergeSortedArray.id = 1021;
+    mergeSortedArray.id = 520;
     mergeSortedArray.title = '合并两个有序数组';
     mergeSortedArray.description = '给你两个按 非递减顺序 排列的整数数组 nums1 和 nums2，另有两个整数 m 和 n ，分别表示 nums1 和 nums2 中的元素数目。请你 合并 nums2 到 nums1 中，使合并后的数组同样按 非递减顺序 排列。注意：最终，合并后数组不应由函数返回，而是存储在数组 nums1 中。为了应对这种情况，nums1 的初始长度为 m + n，其中前 m 个元素表示应合并的元素，后 n 个元素为 0 ，应忽略。nums2 的长度为 n 。';
     mergeSortedArray.difficulty = ProblemDifficulty.EASY;
@@ -9411,7 +9378,7 @@ public:
 
     // 1022
     const sortArrayByParity = new ProblemModel();
-    sortArrayByParity.id = 1022;
+    sortArrayByParity.id = 521;
     sortArrayByParity.title = '按奇偶排序数组';
     sortArrayByParity.description = '给你一个整数数组 nums，将数组中的元素按奇偶性进行排序，使得所有偶数元素都位于奇数元素之前。返回排序后的数组。你可以返回满足此条件的 任何 一个数组作为答案。';
     sortArrayByParity.difficulty = ProblemDifficulty.EASY;
@@ -9428,7 +9395,7 @@ public:
 
     // 1023
     const largestPerimeter = new ProblemModel();
-    largestPerimeter.id = 1023;
+    largestPerimeter.id = 522;
     largestPerimeter.title = '三角形的最大周长';
     largestPerimeter.description = '给定由一些正数（代表长度）组成的数组 nums ，返回 由其中三个长度组成的、面积不为零的三角形的最大周长 。如果不能形成任何面积不为零的三角形，返回 0 。';
     largestPerimeter.difficulty = ProblemDifficulty.EASY;
@@ -9445,7 +9412,7 @@ public:
 
     // 1024
     const maximumProduct = new ProblemModel();
-    maximumProduct.id = 1024;
+    maximumProduct.id = 523;
     maximumProduct.title = '三个数的最大乘积';
     maximumProduct.description = '给你一个整型数组 nums ，在数组中找出由三个数组成的最大乘积，并输出这个乘积。';
     maximumProduct.difficulty = ProblemDifficulty.EASY;
@@ -9464,7 +9431,7 @@ public:
     // 二、前缀和类（10题）
     // 2015
     const matrixBlockSum = new ProblemModel();
-    matrixBlockSum.id = 2015;
+    matrixBlockSum.id = 524;
     matrixBlockSum.title = '矩阵区域和';
     matrixBlockSum.description = '给你一个 m x n 的矩阵 mat 和一个整数 k ，请你返回一个矩阵 answer ，其中每个 answer[i][j] 是所有满足下述条件的元素 mat[r][c] 的和：i - k <= r <= i + k，j - k <= c <= j + k 且 (r, c) 在矩阵内。';
     matrixBlockSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -9481,7 +9448,7 @@ public:
 
     // 2016
     const findPivotIndex = new ProblemModel();
-    findPivotIndex.id = 2016;
+    findPivotIndex.id = 525;
     findPivotIndex.title = '寻找数组的中心下标';
     findPivotIndex.description = '给你一个整数数组 nums ，请计算数组的 中心下标 。数组 中心下标 是数组的一个下标，其左侧所有元素相加的和等于右侧所有元素相加的和。如果中心下标位于数组最左端，那么左侧数之和视为 0 ，因为在下标的左侧不存在元素。这一点对于中心下标位于数组最右端同样适用。如果数组有多个中心下标，应该返回 最靠近左边 的那一个。如果数组不存在中心下标，返回 -1 。';
     findPivotIndex.difficulty = ProblemDifficulty.EASY;
@@ -9498,7 +9465,7 @@ public:
 
     // 2017
     const subarraySumsDivisibleByKII = new ProblemModel();
-    subarraySumsDivisibleByKII.id = 2017;
+    subarraySumsDivisibleByKII.id = 526;
     subarraySumsDivisibleByKII.title = '和可被 K 整除的子数组（扩展）';
     subarraySumsDivisibleByKII.description = '给定一个整数数组 A 和整数 K，返回其中元素之和可被 K 整除的 最长 连续子数组的长度。如果不存在这样的子数组，返回 0。';
     subarraySumsDivisibleByKII.difficulty = ProblemDifficulty.MEDIUM;
@@ -9515,7 +9482,7 @@ public:
 
     // 2018
     const maxSumTwoNoOverlap = new ProblemModel();
-    maxSumTwoNoOverlap.id = 2018;
+    maxSumTwoNoOverlap.id = 527;
     maxSumTwoNoOverlap.title = '两个非重叠子数组的最大和';
     maxSumTwoNoOverlap.description = '给你一个整数数组 nums 和两个整数 firstLen 和 secondLen，请你找出并返回两个非重叠 子数组 中元素的最大和，长度分别为 firstLen 和 secondLen 。长度为 firstLen 的子数组可以出现在长度为 secondLen 的子数组之前或之后，但二者必须是不重叠的。子数组是数组的 连续 部分。';
     maxSumTwoNoOverlap.difficulty = ProblemDifficulty.MEDIUM;
@@ -9532,7 +9499,7 @@ public:
 
     // 2019
     const xorOperation = new ProblemModel();
-    xorOperation.id = 2019;
+    xorOperation.id = 528;
     xorOperation.title = '数组异或操作';
     xorOperation.description = '给你两个整数，n 和 start 。数组 nums 定义为：nums[i] = start + 2*i（下标从 0 开始）且 n == nums.length 。请返回 nums 中所有元素按位异或（XOR）后得到的结果。';
     xorOperation.difficulty = ProblemDifficulty.EASY;
@@ -9549,7 +9516,7 @@ public:
 
     // 2020
     const countTriplets = new ProblemModel();
-    countTriplets.id = 2020;
+    countTriplets.id = 529;
     countTriplets.title = '统计异或值在范围内的三元组数目';
     countTriplets.description = '给你一个整数数组 arr 和两个整数 a 和 b ，请你统计其中满足 0 <= i < j < k < arr.length 且 a <= (arr[i] XOR arr[j] XOR arr[k]) <= b 的三元组 (i, j, k) 的数目。';
     countTriplets.difficulty = ProblemDifficulty.HARD;
@@ -9566,7 +9533,7 @@ public:
 
     // 2021
     const numSubarraysWithSum = new ProblemModel();
-    numSubarraysWithSum.id = 2021;
+    numSubarraysWithSum.id = 530;
     numSubarraysWithSum.title = '和为S的子数组数目';
     numSubarraysWithSum.description = '给你一个二元数组 nums 和一个整数 goal ，请你统计并返回有多少个和为 goal 的 非空 子数组。';
     numSubarraysWithSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -9583,7 +9550,7 @@ public:
 
     // 2022
     const minimumAverageDifference = new ProblemModel();
-    minimumAverageDifference.id = 2022;
+    minimumAverageDifference.id = 531;
     minimumAverageDifference.title = '最小平均差';
     minimumAverageDifference.description = '给你一个下标从 0 开始长度为 n 的整数数组 nums 。平均差 是指数组中一个下标 i 对应的 绝对 差值：左边部分的平均值与右边部分的平均值之差。左边部分为 nums[0..i] ，右边部分为 nums[i+1..n-1] 。两个部分都可能为空。两个部分的平均值都是 整数除法 。请你返回产生 最小平均差 的下标。如果有多个下标最小平均差相同，则返回 最小 的一个下标。';
     minimumAverageDifference.difficulty = ProblemDifficulty.MEDIUM;
@@ -9600,7 +9567,7 @@ public:
 
     // 2023
     const waysToSplitArray = new ProblemModel();
-    waysToSplitArray.id = 2023;
+    waysToSplitArray.id = 532;
     waysToSplitArray.title = '分割数组的方案数';
     waysToSplitArray.description = '给你一个下标从 0 开始长度为 n 的整数数组 nums 。如果以下描述为真，那么 nums 在下标 i 处有一个 合法的分割 ：左部分 nums[0..i] 和右部分 nums[i+1..n-1] 的和相等。同时，左部分和右部分都至少有一个元素。请你返回 nums 中的 合法分割 方案数。';
     waysToSplitArray.difficulty = ProblemDifficulty.EASY;
@@ -9617,7 +9584,7 @@ public:
 
     // 2024
     const getAverages = new ProblemModel();
-    getAverages.id = 2024;
+    getAverages.id = 533;
     getAverages.title = '子数组平均值';
     getAverages.description = '给你一个下标从 0 开始的数组 nums ，数组中有 n 个整数，另给你一个整数 k 。半径为 k 的子数组平均值 是指：nums 中一个以下标 i 为 中心 且 半径 为 k 的子数组中所有元素的平均值，即下标在 i - k 和 i + k 范围（含 i - k 和 i + k）内所有元素的平均值。如果 i - k < 0 或 i + k >= n ，则 不存在 这样的子数组。请你返回一个长度为 n 的数组 avgs ，其中 avgs[i] 是以下标 i 为中心的子数组的 半径为 k 的子数组平均值 。如果不存在这样的子数组，则 avgs[i] = -1 。';
     getAverages.difficulty = ProblemDifficulty.MEDIUM;
@@ -9636,7 +9603,7 @@ public:
     // 三、滑动窗口类（10题）
     // 3015
     const lengthOfLongestSubstringTwoDistinct = new ProblemModel();
-    lengthOfLongestSubstringTwoDistinct.id = 3015;
+    lengthOfLongestSubstringTwoDistinct.id = 534;
     lengthOfLongestSubstringTwoDistinct.title = '至多包含两个不同字符的最长子串';
     lengthOfLongestSubstringTwoDistinct.description = '给定一个字符串 s ，找出 至多 包含两个不同字符的最长子串 t ，并返回该子串的长度。';
     lengthOfLongestSubstringTwoDistinct.difficulty = ProblemDifficulty.MEDIUM;
@@ -9653,7 +9620,7 @@ public:
 
     // 3016
     const numKLenSubstrNoRepeats = new ProblemModel();
-    numKLenSubstrNoRepeats.id = 3016;
+    numKLenSubstrNoRepeats.id = 535;
     numKLenSubstrNoRepeats.title = '长度为K的无重复字符子串';
     numKLenSubstrNoRepeats.description = '给你一个字符串 S，找出所有长度为 K 且不含重复字符的子串，请返回其数目。';
     numKLenSubstrNoRepeats.difficulty = ProblemDifficulty.MEDIUM;
@@ -9670,7 +9637,7 @@ public:
 
     // 3017
     const maxConsecutiveAnswers = new ProblemModel();
-    maxConsecutiveAnswers.id = 3017;
+    maxConsecutiveAnswers.id = 536;
     maxConsecutiveAnswers.title = '最大连续1的个数 IV（扩展）';
     maxConsecutiveAnswers.description = '给你一个二进制字符串 s 和一个整数 k 。你可以最多翻转 k 个 0 到 1 ，返回 经过翻转后，最长连续 1 的数目 。';
     maxConsecutiveAnswers.difficulty = ProblemDifficulty.MEDIUM;
@@ -9687,7 +9654,7 @@ public:
 
     // 3018
     const longestRepeatingCharacterReplacement = new ProblemModel();
-    longestRepeatingCharacterReplacement.id = 3018;
+    longestRepeatingCharacterReplacement.id = 537;
     longestRepeatingCharacterReplacement.title = '替换后的最长重复字符';
     longestRepeatingCharacterReplacement.description = '给你一个字符串 s 和一个整数 k 。你可以选择字符串中的任一字符，并将其更改为任何其他大写英文字符。该操作最多可执行 k 次。在执行上述操作后，找到包含相同字母的最长子串的长度。';
     longestRepeatingCharacterReplacement.difficulty = ProblemDifficulty.MEDIUM;
@@ -9704,7 +9671,7 @@ public:
 
     // 3019
     const minimumWindowSubsequence = new ProblemModel();
-    minimumWindowSubsequence.id = 3019;
+    minimumWindowSubsequence.id = 538;
     minimumWindowSubsequence.title = '最小窗口子序列';
     minimumWindowSubsequence.description = '给定字符串 S 和 T，找出 S 中最短的（连续）子串 W ，使得 T 是 W 的子序列 。如果 S 中没有窗口可以包含 T 作为子序列，则返回空字符串 ""。如果有多个最短长度的窗口，返回开始位置最靠左的那个。';
     minimumWindowSubsequence.difficulty = ProblemDifficulty.HARD;
@@ -9721,7 +9688,7 @@ public:
 
     // 3020
     const numSubarraysWithSumII = new ProblemModel();
-    numSubarraysWithSumII.id = 3020;
+    numSubarraysWithSumII.id = 539;
     numSubarraysWithSumII.title = '和在[lower, upper]范围内的子数组数目';
     numSubarraysWithSumII.description = '给定一个整数数组 nums ，返回满足 子数组元素之和 在 [lower, upper] 范围内的 非空 子数组的数目。';
     numSubarraysWithSumII.difficulty = ProblemDifficulty.HARD;
@@ -9738,7 +9705,7 @@ public:
 
     // 3021
     const findMaxConsecutiveOnes = new ProblemModel();
-    findMaxConsecutiveOnes.id = 3021;
+    findMaxConsecutiveOnes.id = 540;
     findMaxConsecutiveOnes.title = '最大连续1的个数';
     findMaxConsecutiveOnes.description = '给定一个二进制数组 nums ， 计算其中最大连续 1 的个数。';
     findMaxConsecutiveOnes.difficulty = ProblemDifficulty.EASY;
@@ -9755,7 +9722,7 @@ public:
 
     // 3022
     const countGoodSubstrings = new ProblemModel();
-    countGoodSubstrings.id = 3022;
+    countGoodSubstrings.id = 541;
     countGoodSubstrings.title = '统计好子字符串';
     countGoodSubstrings.description = '给你一个字符串 s ，请你返回长度为 3 的 好子字符串 的数量。注意，如果 s 的长度小于 3 ，则返回 0 。一个字符串是 好 的，如果这个字符串中所有字符都不相同。';
     countGoodSubstrings.difficulty = ProblemDifficulty.EASY;
@@ -9772,7 +9739,7 @@ public:
 
     // 3023
     const maxVowels = new ProblemModel();
-    maxVowels.id = 3023;
+    maxVowels.id = 542;
     maxVowels.title = '字符串中元音的最大数目';
     maxVowels.description = '给你字符串 s 和整数 k 。请返回字符串 s 中长度为 k 的单个子字符串中可能包含的最大元音字母数。元音字母包括 a、e、i、o、u。';
     maxVowels.difficulty = ProblemDifficulty.MEDIUM;
@@ -9789,7 +9756,7 @@ public:
 
     // 3024
     const maxSatisfied = new ProblemModel();
-    maxSatisfied.id = 3024;
+    maxSatisfied.id = 543;
     maxSatisfied.title = '爱生气的书店老板';
     maxSatisfied.description = '有一个书店老板，他的书店开了 n 分钟。每分钟都有一些顾客进入这家商店。给定一个数组 customers ，其中 customers[i] 是在第 i 分钟开始时进入商店的顾客数量，所有这些顾客在第 i 分钟结束后离开。在某些分钟内，书店老板会生气。如果书店老板在第 i 分钟生气，那么那一分钟的顾客就会不满意，否则他们就会满意。给定一个数组 grumpy ，其中 grumpy[i] 是 1 表示书店老板在第 i 分钟生气，0 表示不生气。书店老板知道一个秘密技巧，能让自己连续 m 分钟不生气，但只能使用一次。请你返回这一天营业下来，最多有多少顾客能够感到满意。';
     maxSatisfied.difficulty = ProblemDifficulty.MEDIUM;
@@ -9807,7 +9774,7 @@ public:
 
     // 1026
     const reconstructQueue = new ProblemModel();
-    reconstructQueue.id = 1026;
+    reconstructQueue.id = 544;
     reconstructQueue.title = '根据身高重建队列';
     reconstructQueue.description = '假设有打乱顺序的一群人站成一个队列，数组 people 表示队列中一些人的属性（不一定按顺序）。每个 people[i] = [h, k] 表示第 i 个人的身高为 h ，前面 正好 有 k 个身高大于或等于 h 的人。请你重新构造并返回输入数组 people 所表示的队列。返回的队列应该格式化为数组 queue ，其中 queue[j] = [hj, kj] 是队列中第 j 个人的属性（queue[0] 是排在队列前面的人）。';
     reconstructQueue.difficulty = ProblemDifficulty.MEDIUM;
@@ -9826,7 +9793,7 @@ public:
 
     // 1031
     const findDuplicates = new ProblemModel();
-    findDuplicates.id = 1031;
+    findDuplicates.id = 545;
     findDuplicates.title = '找到所有数组中消失的数字 II';
     findDuplicates.description = '给你一个长度为 n 的整数数组 nums ，其中 nums 的所有整数都在范围 [1, n] 内，且每个整数出现 一次 或 两次 。请你找出所有出现 两次 的整数。你必须设计并实现一个时间复杂度为 O(n) 且仅使用常量额外空间的算法解决此问题。';
     findDuplicates.difficulty = ProblemDifficulty.MEDIUM;
@@ -9843,7 +9810,7 @@ public:
 
     // 1032
     const hIndex = new ProblemModel();
-    hIndex.id = 1032;
+    hIndex.id = 546;
     hIndex.title = 'H 指数';
     hIndex.description = '给你一个整数数组 citations ，其中 citations[i] 表示研究者的第 i 篇论文被引用的次数。计算并返回该研究者的 h 指数。h 指数的定义：h 代表"高引用次数"（high citations），一名科研人员的 h 指数是指他（她）的 （n 篇论文中）总共有 h 篇论文分别被引用了至少 h 次。且其余的 n - h 篇论文每篇被引用次数 不超过 h 次。';
     hIndex.difficulty = ProblemDifficulty.MEDIUM;
@@ -9860,7 +9827,7 @@ public:
 
     // 2026
     const rangeSumQuery2DImmutable = new ProblemModel();
-    rangeSumQuery2DImmutable.id = 2026;
+    rangeSumQuery2DImmutable.id = 547;
     rangeSumQuery2DImmutable.title = '二维区域和检索 - Immutable';
     rangeSumQuery2DImmutable.description = '给定一个二维矩阵 matrix，以下类型的多个请求：计算其子矩形范围内元素的总和，该子矩阵的 左上角 为 (row1, col1) ，右下角 为 (row2, col2) 。实现 NumMatrix 类：NumMatrix(int[][] matrix) 给定整数矩阵 matrix 进行初始化。int sumRegion(int row1, int col1, int row2, int col2) 返回 左上角 (row1, col1) 、右下角 (row2, col2) 所描述的子矩阵的元素 总和 。';
     rangeSumQuery2DImmutable.difficulty = ProblemDifficulty.MEDIUM;
@@ -9877,7 +9844,7 @@ public:
 
     // 2027
     const findTheLongestSubstring = new ProblemModel();
-    findTheLongestSubstring.id = 2027;
+    findTheLongestSubstring.id = 548;
     findTheLongestSubstring.title = '每个元音包含偶数次的最长子字符串';
     findTheLongestSubstring.description = '给你一个字符串 s ，请你返回满足以下条件的最长子字符串的长度：每个元音字母（a, e, i, o, u）在子字符串中都恰好出现了偶数次。';
     findTheLongestSubstring.difficulty = ProblemDifficulty.MEDIUM;
@@ -9894,7 +9861,7 @@ public:
 
     // 2028
     const pivotIndex = new ProblemModel();
-    pivotIndex.id = 2028;
+    pivotIndex.id = 549;
     pivotIndex.title = '寻找数组的中心索引 II';
     pivotIndex.description = '给你一个整数数组 nums ，请计算数组的 中心下标 。数组 中心下标 是数组的一个下标，其左侧所有元素相加的和等于右侧所有元素相加的和。如果中心下标位于数组最左端，那么左侧数之和视为 0 ，因为在下标的左侧不存在元素。这一点对于中心下标位于数组最右端同样适用。如果数组有多个中心下标，应该返回 最靠近左边 的那一个。如果数组不存在中心下标，返回 -1 。（进阶：数组可能包含负数）';
     pivotIndex.difficulty = ProblemDifficulty.EASY;
@@ -9911,7 +9878,7 @@ public:
 
     // 2029
     const subarraySumsDivisibleByK = new ProblemModel();
-    subarraySumsDivisibleByK.id = 2029;
+    subarraySumsDivisibleByK.id = 550;
     subarraySumsDivisibleByK.title = '和可被 K 整除的子数组';
     subarraySumsDivisibleByK.description = '给定一个整数数组 A 和一个整数 K，返回其中元素之和可被 K 整除的（连续、非空）子数组的数目。';
     subarraySumsDivisibleByK.difficulty = ProblemDifficulty.MEDIUM;
@@ -9928,7 +9895,7 @@ public:
 
     // 2030
     const checkSubarraySum = new ProblemModel();
-    checkSubarraySum.id = 2030;
+    checkSubarraySum.id = 551;
     checkSubarraySum.title = '连续的子数组和';
     checkSubarraySum.description = '给你一个整数数组 nums 和一个整数 k ，编写一个函数来判断该数组是否含有同时满足下述条件的连续子数组：子数组长度 至少为 2 ，且子数组元素总和为 k 的倍数。如果存在，返回 true ；否则，返回 false 。';
     checkSubarraySum.difficulty = ProblemDifficulty.MEDIUM;
@@ -9945,7 +9912,7 @@ public:
 
     // 2032
     const sumOfSubarrayMinimums = new ProblemModel();
-    sumOfSubarrayMinimums.id = 2032;
+    sumOfSubarrayMinimums.id = 552;
     sumOfSubarrayMinimums.title = '子数组的最小值之和';
     sumOfSubarrayMinimums.description = '给定一个整数数组 arr，找到子数组中每个元素作为最小值的总和。一个子数组定义为原数组中的一个连续子序列。请你返回这个总和。由于答案可能很大，所以请返回 10^9 + 7 的模。';
     sumOfSubarrayMinimums.difficulty = ProblemDifficulty.MEDIUM;
@@ -9962,7 +9929,7 @@ public:
 
     // 2033
     const countRangeSum = new ProblemModel();
-    countRangeSum.id = 2033;
+    countRangeSum.id = 553;
     countRangeSum.title = '区间和的个数';
     countRangeSum.description = '给你一个整数数组 nums 以及两个整数 lower 和 upper 。求数组中，值位于范围 [lower, upper] （包含 lower 和 upper）之内的 区间和的个数 。区间和 S(i, j) 表示在 nums 中，位置从 i 到 j 的元素之和，包含 i 和 j (i ≤ j)。';
     countRangeSum.difficulty = ProblemDifficulty.HARD;
@@ -9980,7 +9947,7 @@ public:
 
     // 3030
     const numSubarrayProductLessThanK = new ProblemModel();
-    numSubarrayProductLessThanK.id = 3030;
+    numSubarrayProductLessThanK.id = 554;
     numSubarrayProductLessThanK.title = '乘积小于K的子数组';
     numSubarrayProductLessThanK.description = '给你一个整数数组 nums 和一个整数 k ，请你返回子数组内所有元素的乘积严格小于 k 的连续子数组的数目。';
     numSubarrayProductLessThanK.difficulty = ProblemDifficulty.MEDIUM;
@@ -9998,10 +9965,10 @@ public:
 
     // 3032
     const minOperations = new ProblemModel();
-    minOperations.id = 3032;
+    minOperations.id = 555;
     minOperations.title = '最少交换次数来组合所有的1 II';
     minOperations.description = '交换 定义为选中一个数组中的两个 不同 位置并交换二者的值。环形 数组是一个数组，可以认为 第一个 元素和 最后一个 元素 相邻 。给你一个 二进制环形 数组 nums ，返回在 任意位置 将数组中的所有 1 聚集在一起需要的最少交换次数。';
-    minOperations.id = 3032;
+    minOperations.id = 556;
     minOperations.difficulty = ProblemDifficulty.HARD;
     minOperations.category = ProblemCategory.SLIDING_WINDOW;
     minOperations.choices = [
@@ -10016,7 +9983,7 @@ public:
 
     // 3033
     const maxSatisfiedII = new ProblemModel();
-    maxSatisfiedII.id = 3033;
+    maxSatisfiedII.id = 557;
     maxSatisfiedII.title = '爱生气的书店老板 II';
     maxSatisfiedII.description = '有一个书店老板，他的书店开了 n 分钟。每分钟都有一些顾客进入这家商店。给定一个数组 customers ，其中 customers[i] 是在第 i 分钟开始时进入商店的顾客数量，所有这些顾客在第 i 分钟结束后离开。在某些分钟内，书店老板会生气。如果书店老板在第 i 分钟生气，那么那一分钟的顾客就会不满意，否则他们就会满意。给定一个数组 grumpy ，其中 grumpy[i] 是 1 表示书店老板在第 i 分钟生气，0 表示不生气。书店老板知道一个秘密技巧，能让自己连续 m 分钟不生气，但可以使用 多次 （可重叠）。请你返回这一天营业下来，最多有多少顾客能够感到满意。';
     maxSatisfiedII.difficulty = ProblemDifficulty.MEDIUM;
@@ -10033,7 +10000,7 @@ public:
 
     // 3034
     const characterReplacementII = new ProblemModel();
-    characterReplacementII.id = 3034;
+    characterReplacementII.id = 558;
     characterReplacementII.title = '替换后的最长重复字符 II';
     characterReplacementII.description = '给你一个字符串 s 和一个整数 k 。你可以选择字符串中的任一字符，并将其更改为任何其他大写英文字符。该操作最多可执行 任意次 ，但每次操作后必须保证替换后的子串是 连续的 。返回包含相同字母的最长子串的长度。';
     characterReplacementII.difficulty = ProblemDifficulty.MEDIUM;
@@ -10050,7 +10017,7 @@ public:
 
     // 6. 不同的二叉搜索树 II
     const generateTrees = new ProblemModel();
-    generateTrees.id = 1006;
+    generateTrees.id = 559;
     generateTrees.title = '不同的二叉搜索树 II';
     generateTrees.description = '给你一个整数 n ，请你生成并返回所有由 n 个节点组成且节点值从 1 到 n 互不相同的不同 二叉搜索树 。可以按 任意顺序 返回答案。';
     generateTrees.difficulty = ProblemDifficulty.MEDIUM;
@@ -10068,7 +10035,7 @@ public:
 
     // 10. 为运算表达式设计优先级
     const diffWaysToCompute = new ProblemModel();
-    diffWaysToCompute.id = 1010;
+    diffWaysToCompute.id = 560;
     diffWaysToCompute.title = '为运算表达式设计优先级';
     diffWaysToCompute.description = '给你一个由数字和运算符组成的字符串 expression ，按不同优先级组合数字和运算符，计算并返回所有可能的结果。你可以 按任意顺序 返回答案。';
     diffWaysToCompute.difficulty = ProblemDifficulty.MEDIUM;
@@ -10085,7 +10052,7 @@ public:
 
     // 13. 给表达式添加括号
     const generateParenthesisDivide = new ProblemModel();
-    generateParenthesisDivide.id = 1013;
+    generateParenthesisDivide.id = 561;
     generateParenthesisDivide.title = '给表达式添加括号';
     generateParenthesisDivide.description = '数字 n 代表生成括号的对数，请你设计一个函数，用于能够生成所有可能的并且 有效的 括号组合。';
     generateParenthesisDivide.difficulty = ProblemDifficulty.MEDIUM;
@@ -10102,7 +10069,7 @@ public:
 
     // 14. 区间子数组个数
     const numSubarrayBoundedMax = new ProblemModel();
-    numSubarrayBoundedMax.id = 1014;
+    numSubarrayBoundedMax.id = 562;
     numSubarrayBoundedMax.title = '区间子数组个数';
     numSubarrayBoundedMax.description = '给你一个整数数组 nums 和两个整数 left 和 right 。找出 nums 中连续、非空且其中最大元素在范围 [left, right] 内的子数组数目。';
     numSubarrayBoundedMax.difficulty = ProblemDifficulty.MEDIUM;
@@ -10119,7 +10086,7 @@ public:
 
     // 15. 最大二叉树
     const constructMaximumBinaryTree = new ProblemModel();
-    constructMaximumBinaryTree.id = 1015;
+    constructMaximumBinaryTree.id = 563;
     constructMaximumBinaryTree.title = '最大二叉树';
     constructMaximumBinaryTree.description = '给定一个不重复的整数数组 nums 。 最大二叉树 可以用下面的算法从 nums 递归地构建:创建一个根节点，其值为 nums 中的最大值。递归地在最大值 左边 的 子数组前缀上 构建左子树。递归地在最大值 右边 的 子数组后缀上 构建右子树。返回 nums 构建的 最大二叉树 。';
     constructMaximumBinaryTree.difficulty = ProblemDifficulty.MEDIUM;
@@ -10137,7 +10104,7 @@ public:
 
     // 18. 计算右侧小于当前元素的个数
     const countSmaller = new ProblemModel();
-    countSmaller.id = 1018;
+    countSmaller.id = 564;
     countSmaller.title = '计算右侧小于当前元素的个数';
     countSmaller.description = '给你一个整数数组 nums ，按要求返回一个新数组 counts 。数组 counts 有该性质： counts[i] 的值是 nums[i] 右侧小于 nums[i] 的元素的数量。';
     countSmaller.difficulty = ProblemDifficulty.HARD;
@@ -10154,7 +10121,7 @@ public:
 
     // 2. 2的幂
     const isPowerOfTwo = new ProblemModel();
-    isPowerOfTwo.id = 2002;
+    isPowerOfTwo.id = 565;
     isPowerOfTwo.title = '2的幂';
     isPowerOfTwo.description = '给你一个整数 n，请你判断该整数是否是 2 的幂次方。如果是，返回 true ；否则，返回 false 。如果存在一个整数 x 使得 n == 2^x ，则认为 n 是 2 的幂次方。';
     isPowerOfTwo.difficulty = ProblemDifficulty.EASY;
@@ -10171,7 +10138,7 @@ public:
 
     // 3. 两整数之和
     const getSum = new ProblemModel();
-    getSum.id = 2003;
+    getSum.id = 566;
     getSum.title = '两整数之和';
     getSum.description = '给你两个整数 a 和 b ，不使用 运算符 + 和 -，计算并返回两整数之和。';
     getSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -10188,7 +10155,7 @@ public:
 
     // 4. 只出现一次的数字
     const singleNumber = new ProblemModel();
-    singleNumber.id = 2004;
+    singleNumber.id = 567;
     singleNumber.title = '只出现一次的数字';
     singleNumber.description = '给定一个非空整数数组，除了某个元素只出现一次以外，其余每个元素均出现两次。找出那个只出现了一次的元素。说明：你的算法应该具有线性时间复杂度。 你可以不使用额外空间来实现吗？';
     singleNumber.difficulty = ProblemDifficulty.EASY;
@@ -10205,7 +10172,7 @@ public:
 
     // 5. 数字范围按位与
     const rangeBitwiseAnd = new ProblemModel();
-    rangeBitwiseAnd.id = 2005;
+    rangeBitwiseAnd.id = 568;
     rangeBitwiseAnd.title = '数字范围按位与';
     rangeBitwiseAnd.description = '给你两个整数 left 和 right ，表示区间 [left, right] ，返回此区间内所有数字 按位与 的结果（包含 left 和 right 端点）。';
     rangeBitwiseAnd.difficulty = ProblemDifficulty.MEDIUM;
@@ -10222,7 +10189,7 @@ public:
 
     // 6. 颠倒二进制位
     const reverseBits = new ProblemModel();
-    reverseBits.id = 2006;
+    reverseBits.id = 569;
     reverseBits.title = '颠倒二进制位';
     reverseBits.description = '颠倒给定的 32 位无符号整数的二进制位。';
     reverseBits.difficulty = ProblemDifficulty.EASY;
@@ -10239,7 +10206,7 @@ public:
 
     // 7. 只出现一次的数字 II
     const singleNumberII = new ProblemModel();
-    singleNumberII.id = 2007;
+    singleNumberII.id = 570;
     singleNumberII.title = '只出现一次的数字 II';
     singleNumberII.description = '给你一个整数数组 nums ，除某个元素仅出现 一次 外，其余每个元素都恰出现 三次 。请你找出并返回那个只出现了一次的元素。';
     singleNumberII.difficulty = ProblemDifficulty.MEDIUM;
@@ -10256,7 +10223,7 @@ public:
 
     // 9. 子集
     const subsetsBit = new ProblemModel();
-    subsetsBit.id = 2009;
+    subsetsBit.id = 571;
     subsetsBit.title = '子集';
     subsetsBit.description = '给你一个整数数组 nums ，数组中的元素 互不相同 。返回该数组所有可能的子集（幂集）。解集 不能 包含重复的子集。你可以按 任意顺序 返回答案。';
     subsetsBit.difficulty = ProblemDifficulty.MEDIUM;
@@ -10273,7 +10240,7 @@ public:
 
     // 10. 格雷编码
     const grayCode = new ProblemModel();
-    grayCode.id = 2010;
+    grayCode.id = 572;
     grayCode.title = '格雷编码';
     grayCode.description = 'n 位格雷码序列 是一个由 2^n 个整数组成的序列，其中：每个整数都在范围 [0, 2^n - 1] 内（含 0 和 2^n - 1）。第一个整数是 0。一个整数在序列中出现 不超过一次 。每对 相邻 整数的二进制表示 恰好一位不同 。 第一个 和 最后一个 整数的二进制表示 恰好一位不同 。给你一个整数 n ，返回任一有效的 n 位格雷码序列 。';
     grayCode.difficulty = ProblemDifficulty.MEDIUM;
@@ -10290,7 +10257,7 @@ public:
 
     // 11. 缺失的数字
     const missingNumber = new ProblemModel();
-    missingNumber.id = 2011;
+    missingNumber.id = 573;
     missingNumber.title = '缺失的数字';
     missingNumber.description = '给定一个包含 [0, n] 中 n 个数的数组 nums ，找出 [0, n] 这个范围内没有出现在数组中的那个数。';
     missingNumber.difficulty = ProblemDifficulty.EASY;
@@ -10307,7 +10274,7 @@ public:
 
     // 12. 只出现一次的数字 III
     const singleNumberIII = new ProblemModel();
-    singleNumberIII.id = 2012;
+    singleNumberIII.id = 574;
     singleNumberIII.title = '只出现一次的数字 III';
     singleNumberIII.description = '给定一个整数数组 nums，其中恰好有两个元素只出现一次，其余所有元素均出现两次。 找出只出现一次的那两个元素。你可以按 任意顺序 返回答案。';
     singleNumberIII.difficulty = ProblemDifficulty.MEDIUM;
@@ -10324,7 +10291,7 @@ public:
 
     // 13. 整数替换
     const integerReplacement = new ProblemModel();
-    integerReplacement.id = 2013;
+    integerReplacement.id = 575;
     integerReplacement.title = '整数替换';
     integerReplacement.description = '给定一个正整数 n ，你可以做如下操作：如果 n 是偶数，则用 n / 2替换 n 。如果 n 是奇数，则可以用 n + 1或n - 1替换 n 。返回使 n 变为 1 所需的 最小替换次数 。';
     integerReplacement.difficulty = ProblemDifficulty.MEDIUM;
@@ -10341,7 +10308,7 @@ public:
 
     // 14. 两数相除
     const divide = new ProblemModel();
-    divide.id = 2014;
+    divide.id = 576;
     divide.title = '两数相除';
     divide.description = '给定两个整数，被除数 dividend 和除数 divisor。将两数相除，要求不使用乘法、除法和 mod 运算符。返回被除数 dividend 除以除数 divisor 得到的商。整数除法的结果应当截去（truncate）其小数部分，例如：truncate(8.345) = 8 以及 truncate(-2.7335) = -2。';
     divide.difficulty = ProblemDifficulty.MEDIUM;
@@ -10358,7 +10325,7 @@ public:
 
     // 15. 最大单词长度乘积
     const maxProduct = new ProblemModel();
-    maxProduct.id = 2015;
+    maxProduct.id = 577;
     maxProduct.title = '最大单词长度乘积';
     maxProduct.description = '给你一个字符串数组 words ，找出并返回 length(words[i]) * length(words[j]) 的最大值，并且这两个单词不含有公共字母。如果不存在这样的两个单词，返回 0 。';
     maxProduct.difficulty = ProblemDifficulty.MEDIUM;
@@ -10375,7 +10342,7 @@ public:
 
     // 16. 二进制手表
     const readBinaryWatchBit = new ProblemModel();
-    readBinaryWatchBit.id = 2016;
+    readBinaryWatchBit.id = 578;
     readBinaryWatchBit.title = '二进制手表';
     readBinaryWatchBit.description = '二进制手表顶部有 4 个 LED 代表 小时（0-11），底部的 6 个 LED 代表 分钟（0-59）。每个 LED 代表一个 0 或 1，最低位在右侧。例如，下面的二进制手表读取 "3:25" 。给你一个整数 turnedOn ，表示当前亮着的 LED 的数量，返回二进制手表可以表示的所有可能时间。你可以 按任意顺序 返回答案。小时不会以零开头：例如，"01:00" 是无效的，正确的写法应该是 "1:00" 。分钟必须由两位数组成，可能会以零开头：例如，"10:2" 是无效的，正确的写法应该是 "10:02" 。';
     readBinaryWatchBit.difficulty = ProblemDifficulty.EASY;
@@ -10392,7 +10359,7 @@ public:
 
     // 17. 数字的补数
     const findComplement = new ProblemModel();
-    findComplement.id = 2017;
+    findComplement.id = 579;
     findComplement.title = '数字的补数';
     findComplement.description = '对整数的二进制表示取反（0 变 1 ，1 变 0）后，再转换为十进制表示，可以得到这个整数的补数。例如，整数 5 的二进制表示是 "101" ，取反后得到 "010" ，再转回十进制是 2 ，所以 5 的补数是 2 。给你一个整数 num ，输出它的补数。';
     findComplement.difficulty = ProblemDifficulty.EASY;
@@ -10409,7 +10376,7 @@ public:
 
     // 18. 交换数字
     const swapNumbers = new ProblemModel();
-    swapNumbers.id = 2018;
+    swapNumbers.id = 580;
     swapNumbers.title = '交换数字';
     swapNumbers.description = '编写一个函数，不用临时变量，直接交换numbers = [a, b]中a与b的值。';
     swapNumbers.difficulty = ProblemDifficulty.EASY;
@@ -10426,7 +10393,7 @@ public:
 
     // 19. 翻转数位
     const reverseBitsMax = new ProblemModel();
-    reverseBitsMax.id = 2019;
+    reverseBitsMax.id = 581;
     reverseBitsMax.title = '翻转数位';
     reverseBitsMax.description = '给定一个32位整数 num，你可以将一个数位从0变为1。请编写一个程序，找出你能够获得的最长的一串1的长度。';
     reverseBitsMax.difficulty = ProblemDifficulty.MEDIUM;
@@ -10443,7 +10410,7 @@ public:
 
     // 20. 交替位二进制数
     const hasAlternatingBits = new ProblemModel();
-    hasAlternatingBits.id = 2020;
+    hasAlternatingBits.id = 582;
     hasAlternatingBits.title = '交替位二进制数';
     hasAlternatingBits.description = '给定一个正整数，检查它的二进制表示是否总是 0、1 交替出现：换句话说，就是二进制表示中相邻两位的数字永不相同。';
     hasAlternatingBits.difficulty = ProblemDifficulty.EASY;
@@ -10462,7 +10429,7 @@ public:
 
     // 3. 子集
     const subsetsBacktrack = new ProblemModel();
-    subsetsBacktrack.id = 3003;
+    subsetsBacktrack.id = 583;
     subsetsBacktrack.title = '子集（回溯法）';
     subsetsBacktrack.description = '给你一个整数数组 nums ，数组中的元素 互不相同 。返回该数组所有可能的子集（幂集）。解集 不能 包含重复的子集。你可以按 任意顺序 返回答案。';
     subsetsBacktrack.difficulty = ProblemDifficulty.MEDIUM;
@@ -10479,7 +10446,7 @@ public:
 
     // 4. N 皇后
     const solveNQueens = new ProblemModel();
-    solveNQueens.id = 3004;
+    solveNQueens.id = 584;
     solveNQueens.title = 'N 皇后';
     solveNQueens.description = '按照国际象棋的规则，皇后可以攻击与之处在同一行或同一列或同一斜线上的棋子。n 皇后问题 研究的是如何将 n 个皇后放置在 n×n 的棋盘上，并且使皇后彼此之间不能相互攻击。给你一个整数 n ，返回所有不同的 n 皇后问题 的解决方案。每一种解法包含一个不同的 n 皇后问题 的棋子放置方案，该方案中 \'Q\' 和 \'.\' 分别代表了皇后和空位。';
     solveNQueens.difficulty = ProblemDifficulty.HARD;
@@ -10496,7 +10463,7 @@ public:
 
     // 6. 括号生成
     const generateParenthesisBacktrack = new ProblemModel();
-    generateParenthesisBacktrack.id = 3006;
+    generateParenthesisBacktrack.id = 585;
     generateParenthesisBacktrack.title = '括号生成（回溯法）';
     generateParenthesisBacktrack.description = '数字 n 代表生成括号的对数，请你设计一个函数，用于能够生成所有可能的并且 有效的 括号组合。';
     generateParenthesisBacktrack.difficulty = ProblemDifficulty.MEDIUM;
@@ -10512,7 +10479,7 @@ public:
     problems.push(generateParenthesisBacktrack);
     // 11. 复原 IP 地址
     const restoreIpAddresses = new ProblemModel();
-    restoreIpAddresses.id = 3011;
+    restoreIpAddresses.id = 586;
     restoreIpAddresses.title = '复原 IP 地址';
     restoreIpAddresses.description = '有效 IP 地址 正好由四个整数（每个整数位于 0 到 255 之间组成，且不能含有前导 0），整数之间用 \'.\' 分隔。例如："0.1.2.201" 和 "192.168.1.1" 是 有效 IP 地址，但是 "0.011.255.245"、"192.168.1.312" 和 "192.168@1.1" 是 无效 IP 地址。给定一个只包含数字的字符串 s ，用以表示一个 IP 地址，返回所有可能的有效 IP 地址，这些地址可以通过在 s 中插入 \'.\' 来形成。你 不能 重新排序或删除 s 中的任何数字。你可以按 任何 顺序返回答案。';
     restoreIpAddresses.difficulty = ProblemDifficulty.MEDIUM;
@@ -10529,7 +10496,7 @@ public:
 
     // 12. 解数独
     const solveSudoku = new ProblemModel();
-    solveSudoku.id = 3012;
+    solveSudoku.id = 587;
     solveSudoku.title = '解数独';
     solveSudoku.description = '编写一个程序，通过填充空格来解决数独问题。数独的解法需 遵循如下规则：数字 1-9 在每一行只能出现一次。数字 1-9 在每一列只能出现一次。数字 1-9 在每一个以粗实线分隔的 3x3 宫内只能出现一次。空白格用 \'.\' 表示。';
     solveSudoku.difficulty = ProblemDifficulty.HARD;
@@ -10546,7 +10513,7 @@ public:
 
     // 14. 路径总和 II
     const pathSum = new ProblemModel();
-    pathSum.id = 3014;
+    pathSum.id = 588;
     pathSum.title = '路径总和 II';
     pathSum.description = '给你二叉树的根节点 root 和一个整数目标和 targetSum ，找出所有 从根节点到叶子节点 路径总和等于给定目标和的路径。叶子节点 是指没有子节点的节点。';
     pathSum.difficulty = ProblemDifficulty.MEDIUM;
@@ -10564,7 +10531,7 @@ public:
 
     // 16. 二进制手表
     const readBinaryWatchBacktrack = new ProblemModel();
-    readBinaryWatchBacktrack.id = 3016;
+    readBinaryWatchBacktrack.id = 589;
     readBinaryWatchBacktrack.title = '二进制手表（回溯法）';
     readBinaryWatchBacktrack.description = '二进制手表顶部有 4 个 LED 代表 小时（0-11），底部的 6 个 LED 代表 分钟（0-59）。每个 LED 代表一个 0 或 1，最低位在右侧。例如，下面的二进制手表读取 "3:25" 。给你一个整数 turnedOn ，表示当前亮着的 LED 的数量，返回二进制手表可以表示的所有可能时间。你可以 按任意顺序 返回答案。小时不会以零开头：例如，"01:00" 是无效的，正确的写法应该是 "1:00" 。分钟必须由两位数组成，可能会以零开头：例如，"10:2" 是无效的，正确的写法应该是 "10:02" 。';
     readBinaryWatchBacktrack.difficulty = ProblemDifficulty.EASY;
@@ -10581,7 +10548,7 @@ public:
 
     // 18. 优美的排列
     const countArrangement = new ProblemModel();
-    countArrangement.id = 3018;
+    countArrangement.id = 590;
     countArrangement.title = '优美的排列';
     countArrangement.description = '假设有从 1 到 n 的 n 个整数。用这些整数构造一个数组 perm（下标从 1 开始），只要满足下述条件 之一 ，该数组就是一个 优美的排列 ：perm[i] 能够被 i 整除。i 能够被 perm[i] 整除。给你一个整数 n ，返回可以构造的 优美排列 的 数量 。';
     countArrangement.difficulty = ProblemDifficulty.MEDIUM;
@@ -10598,7 +10565,7 @@ public:
 
     // 19. 字母大小写全排列
     const letterCasePermutation = new ProblemModel();
-    letterCasePermutation.id = 3019;
+    letterCasePermutation.id = 591;
     letterCasePermutation.title = '字母大小写全排列';
     letterCasePermutation.description = '给定一个字符串 s ，通过将字符串 s 中的每个字母转变大小写，我们可以获得一个新的字符串。返回 所有可能得到的字符串集合 。以 任意顺序 返回输出。';
     letterCasePermutation.difficulty = ProblemDifficulty.MEDIUM;
@@ -10612,6 +10579,1304 @@ public:
     letterCasePermutation.explanation = '回溯解法：①定义递归函数，参数为当前字符串和索引；②若索引=s长度，加入结果；③否则获取当前字符，若为数字，添加后递归下一位；④若为字母，分别添加小写和大写形式，递归下一位，回溯。时间O(n*2^k)（k为字母数），空间O(n)。';
     letterCasePermutation.hint = '对每个字母递归尝试两种大小写状态，数字则直接处理，生成所有可能组合';
     problems.push(letterCasePermutation);
+
+    const circularQueue = new ProblemModel();
+    circularQueue.id = 592;
+    circularQueue.title = '设计循环队列';
+    circularQueue.description = '设计一个循环队列，支持入队、出队、获取队首队尾元素、判断队列是否为空或已满。';
+    circularQueue.difficulty = ProblemDifficulty.MEDIUM;
+    circularQueue.category = ProblemCategory.QUEUE;
+    circularQueue.choices = [
+      { id: 'A', text: '使用数组并通过取模实现首尾相连', isCorrect: true },
+      { id: 'B', text: '使用链表但不记录长度', isCorrect: false },
+      { id: 'C', text: '使用二叉树存储节点', isCorrect: false },
+      { id: 'D', text: '用栈模拟队列', isCorrect: false }
+    ];
+    circularQueue.explanation = '循环队列常用数组加取模运算实现，能高效复用空间。';
+    circularQueue.hint = '考虑 head 和 tail 两个指针，通过 (index % capacity) 控制循环。';
+    problems.push(circularQueue);
+
+    const bitCount = new ProblemModel();
+    bitCount.id = 593;
+    bitCount.title = '位1的个数';
+    bitCount.description = '编写一个函数，输入一个无符号整数，返回其二进制表示中 1 的个数（也称为汉明重量）。';
+    bitCount.difficulty = ProblemDifficulty.EASY;
+    bitCount.category = ProblemCategory.BIT_MANIPULATION;
+    bitCount.choices = [
+      { id: 'A', text: '循环右移，每次与 1 相与', isCorrect: true },
+      { id: 'B', text: '使用 n & (n-1) 消去最低位的 1', isCorrect: true },
+      { id: 'C', text: '把整数转成字符串后统计', isCorrect: false },
+      { id: 'D', text: '随机猜测', isCorrect: false }
+    ];
+    bitCount.explanation = '常见方法有逐位判断和 n & (n-1)。后者时间复杂度 O(k)，k 是 1 的个数。';
+    bitCount.hint = '试试用 n & (n-1)，每次可以去掉最低位的 1。';
+    problems.push(bitCount);
+
+    const palindromePartitioning = new ProblemModel();
+    palindromePartitioning.id = 595;
+    palindromePartitioning.title = '分割回文串';
+    palindromePartitioning.description = '给你一个字符串 s，将 s 分割成一些子串，使每个子串都是回文串，返回所有可能的分割方案。';
+    palindromePartitioning.difficulty = ProblemDifficulty.MEDIUM;
+    palindromePartitioning.category = ProblemCategory.BACKTRACKING;
+    palindromePartitioning.choices = [
+      { id: 'A', text: '递归回溯尝试所有分割点', isCorrect: true },
+      { id: 'B', text: '只检查前缀是否回文', isCorrect: false },
+      { id: 'C', text: '动态规划记录是否回文子串', isCorrect: true },
+      { id: 'D', text: '贪心地取最长回文', isCorrect: false }
+    ];
+    palindromePartitioning.explanation = '常见方法是回溯+动态规划预处理回文。';
+    palindromePartitioning.hint = '考虑回溯时先判断子串是否为回文。';
+    problems.push(palindromePartitioning);
+
+    const courseSchedule = new ProblemModel();
+    courseSchedule.id = 596;
+    courseSchedule.title = '课程表';
+    courseSchedule.description = '你需要修 numCourses 门课程，给定课程之间的先修关系 prerequisites，判断是否能完成所有课程。';
+    courseSchedule.difficulty = ProblemDifficulty.MEDIUM;
+    courseSchedule.category = ProblemCategory.GRAPH;
+    courseSchedule.choices = [
+      { id: 'A', text: '使用拓扑排序检测有向图是否有环', isCorrect: true },
+      { id: 'B', text: 'DFS 检测图中是否存在环', isCorrect: true },
+      { id: 'C', text: '随便挑课程上', isCorrect: false },
+      { id: 'D', text: '使用二分查找判断环', isCorrect: false }
+    ];
+    courseSchedule.explanation = '拓扑排序或 DFS 均可检测环。若有环则无法完成课程。';
+    courseSchedule.hint = '把课程看作图的节点，先修关系是边。';
+    problems.push(courseSchedule);
+
+    const wordDictionary = new ProblemModel();
+    wordDictionary.id = 597;
+    wordDictionary.title = '添加与搜索单词 - 数据结构设计';
+    wordDictionary.description = '设计一个支持添加单词和搜索单词的数据结构。搜索时可以使用 \'.\' 表示任意一个字母。';
+    wordDictionary.difficulty = ProblemDifficulty.MEDIUM;
+    wordDictionary.category = ProblemCategory.TRIE;
+    wordDictionary.choices = [
+      { id: 'A', text: '使用 Trie 树存储单词', isCorrect: true },
+      { id: 'B', text: '直接存储到哈希表', isCorrect: false },
+      { id: 'C', text: '用队列保存所有单词', isCorrect: false },
+      { id: 'D', text: '随机生成搜索结果', isCorrect: false }
+    ];
+    wordDictionary.explanation = 'Trie 树支持高效的前缀匹配和模糊匹配（如 \'.\'）。';
+    wordDictionary.hint = '考虑用 Trie 递归匹配，每遇到 \'.\' 尝试所有可能分支。';
+    problems.push(wordDictionary);
+
+    const kthLargest = new ProblemModel();
+    kthLargest.id = 598;
+    kthLargest.title = '数据流中的第K大元素';
+    kthLargest.description = '设计一个类，找到数据流中第 k 大的元素。';
+    kthLargest.difficulty = ProblemDifficulty.MEDIUM;
+    kthLargest.category = ProblemCategory.HEAP;
+    kthLargest.choices = [
+      { id: 'A', text: '维护一个大小为 k 的最小堆', isCorrect: true },
+      { id: 'B', text: '每次排序所有元素', isCorrect: false },
+      { id: 'C', text: '使用单调栈', isCorrect: false },
+      { id: 'D', text: '用哈希表存储元素', isCorrect: false }
+    ];
+    kthLargest.explanation = '最小堆大小为 k，每次新数入堆，若堆超过 k 就弹出堆顶，堆顶即为第 k 大数。';
+    kthLargest.hint = '考虑用优先队列维护前 k 大的元素。';
+    problems.push(kthLargest);
+
+    const trapRainWater2D = new ProblemModel();
+    trapRainWater2D.id = 599;
+    trapRainWater2D.title = '接雨水 II';
+    trapRainWater2D.description = '给定一个 m x n 的矩阵表示高度图，计算雨水能接多少。';
+    trapRainWater2D.difficulty = ProblemDifficulty.HARD;
+    trapRainWater2D.category = ProblemCategory.HEAP;
+    trapRainWater2D.choices = [
+      { id: 'A', text: '按边界最低高度向内扩展，使用最小堆', isCorrect: true },
+      { id: 'B', text: 'DFS 暴力填充水', isCorrect: false },
+      { id: 'C', text: '用排序数组模拟水位', isCorrect: false },
+      { id: 'D', text: '用栈保存高度', isCorrect: false }
+    ];
+    trapRainWater2D.explanation = '类似 Dijkstra 算法，边界入堆，逐步向内扩展计算水位。';
+    trapRainWater2D.hint = '考虑从边界最低点开始，用堆维护最小高度。';
+    problems.push(trapRainWater2D);
+
+    const shortestBridge = new ProblemModel();
+    shortestBridge.id = 600;
+    shortestBridge.title = '最短的桥';
+    shortestBridge.description = '给定一个二维二进制矩阵，只有两个岛屿。你可以把水变成陆地，要求连接两个岛屿的最短步数。';
+    shortestBridge.difficulty = ProblemDifficulty.MEDIUM;
+    shortestBridge.category = ProblemCategory.GRAPH;
+    shortestBridge.choices = [
+      { id: 'A', text: '先 DFS 找出第一个岛屿，再 BFS 扩展', isCorrect: true },
+      { id: 'B', text: '随机填充水域', isCorrect: false },
+      { id: 'C', text: '直接用并查集随机合并', isCorrect: false },
+      { id: 'D', text: '贪心搜索最短路径', isCorrect: false }
+    ];
+    shortestBridge.explanation = '常见做法：DFS 标记一个岛屿，然后 BFS 向外扩展，直到碰到另一个岛屿。';
+    shortestBridge.hint = '先找出一个岛屿，用队列扩展搜索。';
+    problems.push(shortestBridge);
+
+    const monotoneIncreasingDigits = new ProblemModel();
+    monotoneIncreasingDigits.id = 601;
+    monotoneIncreasingDigits.title = '单调递增的数字';
+    monotoneIncreasingDigits.description = '给定一个非负整数 N，找出小于或等于 N 的最大数字，使得其每一位上的数字从左到右是单调递增的。';
+    monotoneIncreasingDigits.difficulty = ProblemDifficulty.MEDIUM;
+    monotoneIncreasingDigits.category = ProblemCategory.GREEDY;
+    monotoneIncreasingDigits.choices = [
+      { id: 'A', text: '从高位到低位遍历，发现下降则回退并调整为9', isCorrect: true },
+      { id: 'B', text: '直接把所有位变成9', isCorrect: false },
+      { id: 'C', text: '用栈存储数字递增性', isCorrect: false },
+      { id: 'D', text: '用动态规划判断', isCorrect: false }
+    ];
+    monotoneIncreasingDigits.explanation = '贪心法：当出现下降趋势时，将前一位减一，并把后续位都变成 9。';
+    monotoneIncreasingDigits.hint = '考虑从左到右扫描，遇到下降时回退调整。';
+    problems.push(monotoneIncreasingDigits);
+
+    const longestArithmeticSubsequence = new ProblemModel();
+    longestArithmeticSubsequence.id = 602;
+    longestArithmeticSubsequence.title = '最长等差子序列';
+    longestArithmeticSubsequence.description = '给你一个整数数组 nums ，返回 nums 中最长等差子序列的长度。';
+    longestArithmeticSubsequence.difficulty = ProblemDifficulty.MEDIUM;
+    longestArithmeticSubsequence.category = ProblemCategory.DYNAMIC_PROGRAMMING;
+    longestArithmeticSubsequence.choices = [
+      { id: 'A', text: '使用哈希表存储以 nums[i] 为结尾、差值为 d 的子序列长度', isCorrect: true },
+      { id: 'B', text: '暴力枚举所有子序列', isCorrect: false },
+      { id: 'C', text: '先排序再取最长连续子序列', isCorrect: false },
+      { id: 'D', text: '使用栈维护递增关系', isCorrect: false }
+    ];
+    longestArithmeticSubsequence.explanation = '典型 DP：dp[i][d] 表示以 i 结尾，差值为 d 的子序列长度。';
+    longestArithmeticSubsequence.hint = '状态转移依赖于前一个元素和差值。';
+    problems.push(longestArithmeticSubsequence);
+
+    const robotRoomCleaner = new ProblemModel();
+    robotRoomCleaner.id = 603;
+    robotRoomCleaner.title = '扫地机器人';
+    robotRoomCleaner.description = '给定一个机器人在房间里的 API 接口，房间为未知大小的网格，1 表示可以走，0 表示障碍。请让机器人清理所有可到达的位置。';
+    robotRoomCleaner.difficulty = ProblemDifficulty.HARD;
+    robotRoomCleaner.category = ProblemCategory.BACKTRACKING;
+    robotRoomCleaner.choices = [
+      { id: 'A', text: '使用 DFS 回溯模拟机器人移动', isCorrect: true },
+      { id: 'B', text: '广度优先搜索填满房间', isCorrect: false },
+      { id: 'C', text: '随机走直到完成', isCorrect: false },
+      { id: 'D', text: '只清理机器人起点', isCorrect: false }
+    ];
+    robotRoomCleaner.explanation = '通过 DFS 递归模拟移动+回溯，确保所有方向都访问。';
+    robotRoomCleaner.hint = '考虑给每个位置打标记，并用回溯探索所有方向。';
+    problems.push(robotRoomCleaner);
+
+    const shortestPathBinaryMatrix = new ProblemModel();
+    shortestPathBinaryMatrix.id = 604;
+    shortestPathBinaryMatrix.title = '二进制矩阵中的最短路径';
+    shortestPathBinaryMatrix.description = '在一个 n x n 的二进制矩阵 grid 中，0 表示空，1 表示障碍，求从左上角到右下角的最短路径长度（8方向）。';
+    shortestPathBinaryMatrix.difficulty = ProblemDifficulty.MEDIUM;
+    shortestPathBinaryMatrix.category = ProblemCategory.GRAPH;
+    shortestPathBinaryMatrix.choices = [
+      { id: 'A', text: '使用 BFS 分层遍历', isCorrect: true },
+      { id: 'B', text: 'DFS 搜索所有路径', isCorrect: false },
+      { id: 'C', text: '贪心走最短方向', isCorrect: false },
+      { id: 'D', text: '用堆维护最大值', isCorrect: false }
+    ];
+    shortestPathBinaryMatrix.explanation = '典型 BFS，时间复杂度 O(n^2)。';
+    shortestPathBinaryMatrix.hint = '考虑用队列存储当前层的节点。';
+    problems.push(shortestPathBinaryMatrix);
+
+    const kthSmallestMatrix = new ProblemModel();
+    kthSmallestMatrix.id = 605;
+    kthSmallestMatrix.title = '有序矩阵中第K小的元素';
+    kthSmallestMatrix.description = '给定一个 n x n 的矩阵，其中每行和每列均按升序排序，找出其中第 k 小的元素。';
+    kthSmallestMatrix.difficulty = ProblemDifficulty.MEDIUM;
+    kthSmallestMatrix.category = ProblemCategory.HEAP;
+    kthSmallestMatrix.choices = [
+      { id: 'A', text: '最小堆逐步弹出元素', isCorrect: true },
+      { id: 'B', text: '直接展平成数组并排序', isCorrect: false },
+      { id: 'C', text: '二分查找矩阵元素范围', isCorrect: true },
+      { id: 'D', text: 'DFS 遍历所有路径', isCorrect: false }
+    ];
+    kthSmallestMatrix.explanation = '常见解法：堆+二分查找。堆 O(k log n)，二分 O(n log(max-min))。';
+    kthSmallestMatrix.hint = '试试二分查找 + 计数函数。';
+    problems.push(kthSmallestMatrix);
+
+    const countSmallerNumbers = new ProblemModel();
+    countSmallerNumbers.id = 606;
+    countSmallerNumbers.title = '计算右侧小于当前元素的个数';
+    countSmallerNumbers.description = '给定一个整数数组 nums，返回一个数组 counts，counts[i] 表示 nums[i] 右侧小于 nums[i] 的元素个数。';
+    countSmallerNumbers.difficulty = ProblemDifficulty.HARD;
+    countSmallerNumbers.category = ProblemCategory.DIVIDE_CONQUER;
+    countSmallerNumbers.choices = [
+      { id: 'A', text: '归并排序过程中统计逆序对', isCorrect: true },
+      { id: 'B', text: '用单调栈维护最小值', isCorrect: false },
+      { id: 'C', text: '动态规划累加计数', isCorrect: false },
+      { id: 'D', text: '暴力双重循环', isCorrect: false }
+    ];
+    countSmallerNumbers.explanation = '典型解法：改造归并排序，时间复杂度 O(n log n)。';
+    countSmallerNumbers.hint = '在归并时统计右侧比左侧小的数量。';
+    problems.push(countSmallerNumbers);
+
+    const randomPickIndex = new ProblemModel();
+    randomPickIndex.id = 607;
+    randomPickIndex.title = '随机数索引';
+    randomPickIndex.description = '给定一个数组，元素可能重复，实现一个方法 pick(target) 随机返回 target 的索引。';
+    randomPickIndex.difficulty = ProblemDifficulty.MEDIUM;
+    randomPickIndex.category = ProblemCategory.DESIGN;
+    randomPickIndex.choices = [
+      { id: 'A', text: '水塘抽样算法', isCorrect: true },
+      { id: 'B', text: '遍历数组返回第一个匹配', isCorrect: false },
+      { id: 'C', text: '使用哈希表固定索引', isCorrect: false },
+      { id: 'D', text: '随机生成索引直到成功', isCorrect: false }
+    ];
+    randomPickIndex.explanation = '水塘抽样保证每个索引被选中的概率相等。';
+    randomPickIndex.hint = '考虑用水塘抽样而不是全部存储。';
+    problems.push(randomPickIndex);
+
+    const largestRectangleHistogram = new ProblemModel();
+    largestRectangleHistogram.id = 608;
+    largestRectangleHistogram.title = '柱状图中最大的矩形';
+    largestRectangleHistogram.description = '给定 n 个非负整数，表示柱状图中柱子的高度，求能勾勒出的最大矩形面积。';
+    largestRectangleHistogram.difficulty = ProblemDifficulty.HARD;
+    largestRectangleHistogram.category = ProblemCategory.MONOTONIC_STACK;
+    largestRectangleHistogram.choices = [
+      { id: 'A', text: '单调栈存储高度递增的下标', isCorrect: true },
+      { id: 'B', text: '暴力枚举所有矩形', isCorrect: false },
+      { id: 'C', text: '使用二分查找', isCorrect: false },
+      { id: 'D', text: '动态规划维护最大面积', isCorrect: false }
+    ];
+    largestRectangleHistogram.explanation = '单调栈可在 O(n) 内解决，维护递增高度。';
+    largestRectangleHistogram.hint = '考虑在入栈前不断弹出比当前高的柱子。';
+    problems.push(largestRectangleHistogram);
+
+    const distinctSubsequences = new ProblemModel();
+    distinctSubsequences.id = 611;
+    distinctSubsequences.title = '不同的子序列';
+    distinctSubsequences.description = '给定字符串 s 和 t，计算 s 的子序列中 t 出现的个数。';
+    distinctSubsequences.difficulty = ProblemDifficulty.HARD;
+    distinctSubsequences.category = ProblemCategory.DYNAMIC_PROGRAMMING;
+    distinctSubsequences.choices = [
+      { id: 'A', text: 'dp[i][j] 表示 s 前 i 个字符中 t 前 j 个字符出现次数', isCorrect: true },
+      { id: 'B', text: '贪心匹配每个字符', isCorrect: false },
+      { id: 'C', text: '暴力枚举所有子序列', isCorrect: false },
+      { id: 'D', text: '栈模拟匹配过程', isCorrect: false }
+    ];
+    distinctSubsequences.explanation = 'DP 转移：若 s[i]=t[j]，则 dp[i][j]=dp[i-1][j-1]+dp[i-1][j]。';
+    distinctSubsequences.hint = '考虑用二维 DP。';
+    problems.push(distinctSubsequences);
+
+    // 盛最多水的容器
+    const containerWithMostWater = new ProblemModel();
+    containerWithMostWater.id = 612;
+    containerWithMostWater.title = '盛最多水的容器';
+    containerWithMostWater.description = '给定一个长度为 n 的整数数组 height 。有 n 条垂线，第 i 条线的两个端点是 (i, 0) 和 (i, height[i]) 。找出其中的两条线，使得它们与 x 轴共同构成的容器可以容纳最多的水。返回容器可以储存的最大水量。';
+    containerWithMostWater.difficulty = ProblemDifficulty.MEDIUM;
+    containerWithMostWater.category = ProblemCategory.ARRAY;
+    containerWithMostWater.source = ProblemSource.WRITTEN_TEST;
+    containerWithMostWater.choices = [
+      { id: 'A', text: '双指针：从两端开始，每次移动高度较小的指针', isCorrect: true },
+      { id: 'B', text: '暴力枚举所有可能的两条线组合', isCorrect: false },
+      { id: 'C', text: '动态规划记录最大面积', isCorrect: false },
+      { id: 'D', text: '单调栈维护递减高度', isCorrect: false }
+    ];
+    containerWithMostWater.explanation = '双指针是最优解法。从数组两端开始，计算当前容器面积，然后移动高度较小的指针。因为容器的高度由较短的线决定，移动较高的线不会增加面积，而移动较短的线可能找到更高的线。时间复杂度O(n)，空间复杂度O(1)。';
+    containerWithMostWater.hint = '使用双指针，总是移动高度较小的指针';
+    containerWithMostWater.multiLanguageCode = {
+      java: `public int maxArea(int[] height) {
+    int left = 0, right = height.length - 1;
+    int maxArea = 0;
+    
+    while (left < right) {
+        // 计算当前容器面积
+        int area = Math.min(height[left], height[right]) * (right - left);
+        maxArea = Math.max(maxArea, area);
+        
+        // 移动高度较小的指针
+        if (height[left] < height[right]) {
+            left++;
+        } else {
+            right--;
+        }
+    }
+    
+    return maxArea;
+}
+
+// 时间复杂度: O(n)
+// 空间复杂度: O(1)`,
+      python: `def max_area(height):
+    """
+    使用双指针找到盛最多水的容器
+    """
+    left, right = 0, len(height) - 1
+    max_area = 0
+    
+    while left < right:
+        # 计算当前容器面积
+        area = min(height[left], height[right]) * (right - left)
+        max_area = max(max_area, area)
+        
+        # 移动高度较小的指针
+        if height[left] < height[right]:
+            left += 1
+        else:
+            right -= 1
+    
+    return max_area
+
+# 时间复杂度: O(n)
+# 空间复杂度: O(1)`,
+      cpp: `#include <vector>
+#include <algorithm>
+using namespace std;
+
+class Solution {
+public:
+    int maxArea(vector<int>& height) {
+        int left = 0, right = height.size() - 1;
+        int maxArea = 0;
+        
+        while (left < right) {
+            // 计算当前容器面积
+            int area = min(height[left], height[right]) * (right - left);
+            maxArea = max(maxArea, area);
+            
+            // 移动高度较小的指针
+            if (height[left] < height[right]) {
+                left++;
+            } else {
+                right--;
+            }
+        }
+        
+        return maxArea;
+    }
+};
+
+// 时间复杂度: O(n)
+// 空间复杂度: O(1)`
+    };
+    problems.push(containerWithMostWater);
+
+    // 下一个排列
+    const nextPermutation = new ProblemModel();
+    nextPermutation.id = 613;
+    nextPermutation.title = '下一个排列';
+    nextPermutation.description = '实现获取下一个排列的函数，算法需要将给定数字序列重新排列成字典序中下一个更大的排列。如果不存在下一个更大的排列，则将数字重新排列成最小的排列（即升序排列）。必须原地修改，只允许使用额外常数空间。';
+    nextPermutation.difficulty = ProblemDifficulty.MEDIUM;
+    nextPermutation.category = ProblemCategory.ARRAY;
+    nextPermutation.source = ProblemSource.WRITTEN_TEST;
+    nextPermutation.choices = [
+      { id: 'A', text: '从右往左找第一个递减位置，然后找到刚好大于它的数交换，最后反转后面部分', isCorrect: true },
+      { id: 'B', text: '生成所有排列，找到当前排列的下一个', isCorrect: false },
+      { id: 'C', text: '使用递归生成下一个排列', isCorrect: false },
+      { id: 'D', text: '直接对数组排序', isCorrect: false }
+    ];
+    nextPermutation.explanation = '三步算法：1) 从右往左找第一个nums[i] < nums[i+1]的位置i；2) 如果找到，从右往左找第一个nums[j] > nums[i]的位置j，交换nums[i]和nums[j]；3) 反转i+1到末尾的部分。如果步骤1没找到，说明是最大排列，直接反转整个数组。时间复杂度O(n)，空间复杂度O(1)。';
+    nextPermutation.hint = '找到需要调整的位置，交换后反转';
+    nextPermutation.multiLanguageCode = {
+      java: `public void nextPermutation(int[] nums) {
+    int n = nums.length;
+    int i = n - 2;
+    
+    // 1. 从右往左找第一个递减位置
+    while (i >= 0 && nums[i] >= nums[i + 1]) {
+        i--;
+    }
+    
+    if (i >= 0) {
+        // 2. 找到刚好大于nums[i]的数
+        int j = n - 1;
+        while (nums[j] <= nums[i]) {
+            j--;
+        }
+        // 交换
+        swap(nums, i, j);
+    }
+    
+    // 3. 反转i+1到末尾的部分
+    reverse(nums, i + 1, n - 1);
+}
+
+private void swap(int[] nums, int i, int j) {
+    int temp = nums[i];
+    nums[i] = nums[j];
+    nums[j] = temp;
+}
+
+private void reverse(int[] nums, int start, int end) {
+    while (start < end) {
+        swap(nums, start, end);
+        start++;
+        end--;
+    }
+}`,
+      python: `def next_permutation(nums):
+    """
+    获取下一个排列
+    """
+    n = len(nums)
+    i = n - 2
+    
+    # 1. 从右往左找第一个递减位置
+    while i >= 0 and nums[i] >= nums[i + 1]:
+        i -= 1
+    
+    if i >= 0:
+        # 2. 找到刚好大于nums[i]的数
+        j = n - 1
+        while nums[j] <= nums[i]:
+            j -= 1
+        # 交换
+        nums[i], nums[j] = nums[j], nums[i]
+    
+    # 3. 反转i+1到末尾的部分
+    nums[i + 1:] = reversed(nums[i + 1:])`,
+      cpp: `#include <vector>
+#include <algorithm>
+using namespace std;
+
+class Solution {
+public:
+    void nextPermutation(vector<int>& nums) {
+        int n = nums.size();
+        int i = n - 2;
+        
+        // 1. 从右往左找第一个递减位置
+        while (i >= 0 && nums[i] >= nums[i + 1]) {
+            i--;
+        }
+        
+        if (i >= 0) {
+            // 2. 找到刚好大于nums[i]的数
+            int j = n - 1;
+            while (nums[j] <= nums[i]) {
+                j--;
+            }
+            // 交换
+            swap(nums[i], nums[j]);
+        }
+        
+        // 3. 反转i+1到末尾的部分
+        reverse(nums.begin() + i + 1, nums.end());
+    }
+};`
+    };
+    problems.push(nextPermutation);
+
+
+
+    // 组合总和
+    const combinationSum = new ProblemModel();
+    combinationSum.id = 615;
+    combinationSum.title = '组合总和';
+    combinationSum.description = '给你一个无重复元素的整数数组 candidates 和一个目标整数 target ，找出 candidates 中可以使数字和为目标数 target 的所有不同组合，并以列表形式返回。你可以按任意顺序返回这些组合。candidates 中的同一个数字可以无限制重复被选取。';
+    combinationSum.difficulty = ProblemDifficulty.MEDIUM;
+    combinationSum.category = ProblemCategory.BACKTRACKING;
+    combinationSum.source = ProblemSource.WRITTEN_TEST;
+    combinationSum.choices = [
+      { id: 'A', text: '回溯算法：递归选择每个数字，可以重复选择同一个数字', isCorrect: true },
+      { id: 'B', text: '动态规划：dp[i]表示和为i的所有组合', isCorrect: false },
+      { id: 'C', text: '暴力枚举所有可能的组合', isCorrect: false },
+      { id: 'D', text: '贪心算法：优先选择大的数字', isCorrect: false }
+    ];
+    combinationSum.explanation = '使用回溯算法。对于每个位置，可以选择candidates中的任意数字（包括之前选过的），递归构建组合。当和等于target时，将当前组合加入结果；当和大于target时，剪枝返回。为避免重复，从当前索引开始选择。时间复杂度O(S)，S为所有可行解的长度之和。';
+    combinationSum.hint = '使用回溯，注意可以重复选择同一个数字';
+    combinationSum.multiLanguageCode = {
+      java: `public List<List<Integer>> combinationSum(int[] candidates, int target) {
+    List<List<Integer>> result = new ArrayList<>();
+    backtrack(candidates, target, 0, new ArrayList<>(), result);
+    return result;
+}
+
+private void backtrack(int[] candidates, int target, int start, 
+                      List<Integer> path, List<List<Integer>> result) {
+    if (target == 0) {
+        result.add(new ArrayList<>(path));
+        return;
+    }
+    
+    for (int i = start; i < candidates.length; i++) {
+        if (candidates[i] <= target) {
+            path.add(candidates[i]);
+            // 可以重复选择同一个数字，所以传入i而不是i+1
+            backtrack(candidates, target - candidates[i], i, path, result);
+            path.remove(path.size() - 1);
+        }
+    }
+}`,
+      python: `def combination_sum(candidates, target):
+    """
+    组合总和 - 回溯算法
+    """
+    result = []
+    
+    def backtrack(start, path, remaining):
+        if remaining == 0:
+            result.append(path[:])  # 复制当前路径
+            return
+        
+        for i in range(start, len(candidates)):
+            if candidates[i] <= remaining:
+                path.append(candidates[i])
+                # 可以重复选择，所以传入i
+                backtrack(i, path, remaining - candidates[i])
+                path.pop()
+    
+    backtrack(0, [], target)
+    return result`,
+      cpp: `#include <vector>
+using namespace std;
+
+class Solution {
+public:
+    vector<vector<int>> combinationSum(vector<int>& candidates, int target) {
+        vector<vector<int>> result;
+        vector<int> path;
+        backtrack(candidates, target, 0, path, result);
+        return result;
+    }
+    
+private:
+    void backtrack(vector<int>& candidates, int target, int start,
+                   vector<int>& path, vector<vector<int>>& result) {
+        if (target == 0) {
+            result.push_back(path);
+            return;
+        }
+        
+        for (int i = start; i < candidates.size(); i++) {
+            if (candidates[i] <= target) {
+                path.push_back(candidates[i]);
+                backtrack(candidates, target - candidates[i], i, path, result);
+                path.pop_back();
+            }
+        }
+    }
+};`
+    };
+    problems.push(combinationSum);
+
+    // 接雨水
+    const trapRainWater = new ProblemModel();
+    trapRainWater.id = 616;
+    trapRainWater.title = '接雨水';
+    trapRainWater.description = '给定 n 个非负整数表示每个宽度为 1 的柱子的高度图，计算按此排列的柱子，下雨之后能够接多少雨水。';
+    trapRainWater.difficulty = ProblemDifficulty.HARD;
+    trapRainWater.category = ProblemCategory.ARRAY;
+    trapRainWater.source = ProblemSource.WRITTEN_TEST;
+    trapRainWater.choices = [
+      { id: 'A', text: '双指针：维护左右最大高度，从两端向中间移动', isCorrect: true },
+      { id: 'B', text: '单调栈：维护递减栈，遇到更高柱子时计算积水', isCorrect: true },
+      { id: 'C', text: '动态规划：预计算每个位置的左右最大高度', isCorrect: true },
+      { id: 'D', text: '暴力法：对每个位置计算能接的水', isCorrect: false }
+    ];
+    trapRainWater.explanation = '双指针是最优解法。使用两个指针从两端开始，维护左右最大高度。当左指针对应的高度小于右指针时，移动左指针，此时左边的积水量确定；反之移动右指针。关键是理解：当height[left] < height[right]时，左边的积水只取决于left_max。时间复杂度O(n)，空间复杂度O(1)。';
+    trapRainWater.hint = '使用双指针，关键是理解积水高度的决定因素';
+    trapRainWater.multiLanguageCode = {
+      java: `public int trap(int[] height) {
+    if (height == null || height.length <= 2) {
+        return 0;
+    }
+    
+    int left = 0, right = height.length - 1;
+    int leftMax = 0, rightMax = 0;
+    int water = 0;
+    
+    while (left < right) {
+        if (height[left] < height[right]) {
+            if (height[left] >= leftMax) {
+                leftMax = height[left];
+            } else {
+                water += leftMax - height[left];
+            }
+            left++;
+        } else {
+            if (height[right] >= rightMax) {
+                rightMax = height[right];
+            } else {
+                water += rightMax - height[right];
+            }
+            right--;
+        }
+    }
+    
+    return water;
+}`,
+      python: `def trap(height):
+    """
+    接雨水 - 双指针解法
+    """
+    if not height or len(height) <= 2:
+        return 0
+    
+    left, right = 0, len(height) - 1
+    left_max = right_max = 0
+    water = 0
+    
+    while left < right:
+        if height[left] < height[right]:
+            if height[left] >= left_max:
+                left_max = height[left]
+            else:
+                water += left_max - height[left]
+            left += 1
+        else:
+            if height[right] >= right_max:
+                right_max = height[right]
+            else:
+                water += right_max - height[right]
+            right -= 1
+    
+    return water`,
+      cpp: `#include <vector>
+#include <algorithm>
+using namespace std;
+
+class Solution {
+public:
+    int trap(vector<int>& height) {
+        if (height.size() <= 2) {
+            return 0;
+        }
+        
+        int left = 0, right = height.size() - 1;
+        int leftMax = 0, rightMax = 0;
+        int water = 0;
+        
+        while (left < right) {
+            if (height[left] < height[right]) {
+                if (height[left] >= leftMax) {
+                    leftMax = height[left];
+                } else {
+                    water += leftMax - height[left];
+                }
+                left++;
+            } else {
+                if (height[right] >= rightMax) {
+                    rightMax = height[right];
+                } else {
+                    water += rightMax - height[right];
+                }
+                right--;
+            }
+        }
+        
+        return water;
+    }
+};`
+    };
+    problems.push(trapRainWater);
+
+    // 最长回文子串
+    const longestPalindrome = new ProblemModel();
+    longestPalindrome.id = 617;
+    longestPalindrome.title = '最长回文子串';
+    longestPalindrome.description = '给你一个字符串 s，找到 s 中最长的回文子串。';
+    longestPalindrome.difficulty = ProblemDifficulty.MEDIUM;
+    longestPalindrome.category = ProblemCategory.STRING;
+    longestPalindrome.source = ProblemSource.WRITTEN_TEST;
+    longestPalindrome.choices = [
+      { id: 'A', text: '中心扩展法：以每个字符为中心向两边扩展', isCorrect: true },
+      { id: 'B', text: 'Manacher算法：线性时间复杂度', isCorrect: true },
+      { id: 'C', text: '动态规划：dp[i][j]表示s[i:j+1]是否为回文', isCorrect: true },
+      { id: 'D', text: '暴力枚举所有子串并检查是否为回文', isCorrect: false }
+    ];
+    longestPalindrome.explanation = '中心扩展法是最直观的解法。对于每个可能的中心（字符或两字符之间），向两边扩展直到不再是回文。需要考虑奇数长度和偶数长度的回文串。时间复杂度O(n²)，空间复杂度O(1)。Manacher算法可以达到O(n)时间复杂度。';
+    longestPalindrome.hint = '考虑以每个位置为中心的回文串，包括奇数和偶数长度';
+    longestPalindrome.multiLanguageCode = {
+      java: `public String longestPalindrome(String s) {
+    if (s == null || s.length() < 2) {
+        return s;
+    }
+    
+    int start = 0, maxLen = 1;
+    
+    for (int i = 0; i < s.length(); i++) {
+        // 奇数长度回文串
+        int len1 = expandAroundCenter(s, i, i);
+        // 偶数长度回文串
+        int len2 = expandAroundCenter(s, i, i + 1);
+        
+        int len = Math.max(len1, len2);
+        if (len > maxLen) {
+            maxLen = len;
+            start = i - (len - 1) / 2;
+        }
+    }
+    
+    return s.substring(start, start + maxLen);
+}
+
+private int expandAroundCenter(String s, int left, int right) {
+    while (left >= 0 && right < s.length() && s.charAt(left) == s.charAt(right)) {
+        left--;
+        right++;
+    }
+    return right - left - 1;
+}`,
+      python: `def longest_palindrome(s):
+    """
+    最长回文子串 - 中心扩展法
+    """
+    if not s or len(s) < 2:
+        return s
+    
+    start = 0
+    max_len = 1
+    
+    def expand_around_center(left, right):
+        while left >= 0 and right < len(s) and s[left] == s[right]:
+            left -= 1
+            right += 1
+        return right - left - 1
+    
+    for i in range(len(s)):
+        # 奇数长度回文串
+        len1 = expand_around_center(i, i)
+        # 偶数长度回文串
+        len2 = expand_around_center(i, i + 1)
+        
+        length = max(len1, len2)
+        if length > max_len:
+            max_len = length
+            start = i - (length - 1) // 2
+    
+    return s[start:start + max_len]`,
+      cpp: `#include <string>
+#include <algorithm>
+using namespace std;
+
+class Solution {
+public:
+    string longestPalindrome(string s) {
+        if (s.empty() || s.length() < 2) {
+            return s;
+        }
+        
+        int start = 0, maxLen = 1;
+        
+        for (int i = 0; i < s.length(); i++) {
+            int len1 = expandAroundCenter(s, i, i);
+            int len2 = expandAroundCenter(s, i, i + 1);
+            
+            int len = max(len1, len2);
+            if (len > maxLen) {
+                maxLen = len;
+                start = i - (len - 1) / 2;
+            }
+        }
+        
+        return s.substr(start, maxLen);
+    }
+    
+private:
+    int expandAroundCenter(string s, int left, int right) {
+        while (left >= 0 && right < s.length() && s[left] == s[right]) {
+            left--;
+            right++;
+        }
+        return right - left - 1;
+    }
+};`
+    };
+    problems.push(longestPalindrome);
+
+    // 字符串转换整数 (atoi)
+    const stringToInteger = new ProblemModel();
+    stringToInteger.id = 618;
+    stringToInteger.title = '字符串转换整数 (atoi)';
+    stringToInteger.description = '请你来实现一个 myAtoi(string s) 函数，使其能将字符串转换成一个 32 位有符号整数（类似 C/C++ 中的 atoi 函数）。函数 myAtoi(string s) 的算法如下：读入字符串并丢弃无用的前导空格；检查下一个字符（假设还未到字符末尾）为正还是负号，读取该字符（如果有）；读入下一个字符，直到到达下一个非数字字符或到达输入的结尾；将前面步骤读入的这些数字转换为整数。';
+    stringToInteger.difficulty = ProblemDifficulty.MEDIUM;
+    stringToInteger.category = ProblemCategory.STRING;
+    stringToInteger.source = ProblemSource.WRITTEN_TEST;
+    stringToInteger.choices = [
+      { id: 'A', text: '按步骤处理：跳过空格、处理符号、转换数字、检查溢出', isCorrect: true },
+      { id: 'B', text: '使用正则表达式匹配数字部分', isCorrect: false },
+      { id: 'C', text: '直接使用内置的parseInt函数', isCorrect: false },
+      { id: 'D', text: '先去除所有非数字字符再转换', isCorrect: false }
+    ];
+    stringToInteger.explanation = '需要严格按照题目要求的步骤处理：1) 跳过前导空格；2) 检查正负号；3) 逐个字符转换数字，遇到非数字字符停止；4) 检查整数溢出，超出32位有符号整数范围时返回边界值。关键是处理各种边界情况和溢出检查。时间复杂度O(n)，空间复杂度O(1)。';
+    stringToInteger.hint = '注意处理空格、符号、溢出等边界情况';
+    stringToInteger.multiLanguageCode = {
+      java: `public int myAtoi(String s) {
+    if (s == null || s.length() == 0) {
+        return 0;
+    }
+    
+    int index = 0;
+    int n = s.length();
+    
+    // 1. 跳过前导空格
+    while (index < n && s.charAt(index) == ' ') {
+        index++;
+    }
+    
+    if (index == n) {
+        return 0;
+    }
+    
+    // 2. 处理符号
+    int sign = 1;
+    if (s.charAt(index) == '+' || s.charAt(index) == '-') {
+        sign = s.charAt(index) == '-' ? -1 : 1;
+        index++;
+    }
+    
+    // 3. 转换数字
+    int result = 0;
+    while (index < n && Character.isDigit(s.charAt(index))) {
+        int digit = s.charAt(index) - '0';
+        
+        // 检查溢出
+        if (result > (Integer.MAX_VALUE - digit) / 10) {
+            return sign == 1 ? Integer.MAX_VALUE : Integer.MIN_VALUE;
+        }
+        
+        result = result * 10 + digit;
+        index++;
+    }
+    
+    return result * sign;
+}`,
+      python: `def my_atoi(s):
+    """
+    字符串转换整数 (atoi)
+    """
+    if not s:
+        return 0
+    
+    index = 0
+    n = len(s)
+    
+    # 1. 跳过前导空格
+    while index < n and s[index] == ' ':
+        index += 1
+    
+    if index == n:
+        return 0
+    
+    # 2. 处理符号
+    sign = 1
+    if s[index] in ['+', '-']:
+        sign = -1 if s[index] == '-' else 1
+        index += 1
+    
+    # 3. 转换数字
+    result = 0
+    INT_MAX = 2**31 - 1
+    INT_MIN = -2**31
+    
+    while index < n and s[index].isdigit():
+        digit = int(s[index])
+        
+        # 检查溢出
+        if result > (INT_MAX - digit) // 10:
+            return INT_MAX if sign == 1 else INT_MIN
+        
+        result = result * 10 + digit
+        index += 1
+    
+    return result * sign`,
+      cpp: `#include <string>
+#include <climits>
+using namespace std;
+
+class Solution {
+public:
+    int myAtoi(string s) {
+        if (s.empty()) {
+            return 0;
+        }
+        
+        int index = 0;
+        int n = s.length();
+        
+        // 1. 跳过前导空格
+        while (index < n && s[index] == ' ') {
+            index++;
+        }
+        
+        if (index == n) {
+            return 0;
+        }
+        
+        // 2. 处理符号
+        int sign = 1;
+        if (s[index] == '+' || s[index] == '-') {
+            sign = s[index] == '-' ? -1 : 1;
+            index++;
+        }
+        
+        // 3. 转换数字
+        long result = 0;
+        while (index < n && isdigit(s[index])) {
+            int digit = s[index] - '0';
+            result = result * 10 + digit;
+            
+            // 检查溢出
+            if (result * sign > INT_MAX) {
+                return INT_MAX;
+            }
+            if (result * sign < INT_MIN) {
+                return INT_MIN;
+            }
+            
+            index++;
+        }
+        
+        return result * sign;
+    }
+};`
+    };
+    problems.push(stringToInteger);
+
+    // 反转链表
+    const reverseLinkedList = new ProblemModel();
+    reverseLinkedList.id = 619;
+    reverseLinkedList.title = '反转链表';
+    reverseLinkedList.description = '给你单链表的头节点 head ，请你反转链表，并返回反转后的链表。';
+    reverseLinkedList.difficulty = ProblemDifficulty.EASY;
+    reverseLinkedList.category = ProblemCategory.LINKED_LIST;
+    reverseLinkedList.source = ProblemSource.WRITTEN_TEST;
+    reverseLinkedList.choices = [
+      { id: 'A', text: '迭代法：使用三个指针prev、curr、next', isCorrect: true },
+      { id: 'B', text: '递归法：递归到链表末尾再反转', isCorrect: true },
+      { id: 'C', text: '使用栈存储所有节点再重新连接', isCorrect: false },
+      { id: 'D', text: '创建新链表，逆序插入原链表节点', isCorrect: false }
+    ];
+    reverseLinkedList.explanation = '迭代法是最直观的解法。使用三个指针：prev（前一个节点）、curr（当前节点）、next（下一个节点）。遍历链表，将当前节点的next指向prev，然后移动三个指针。递归法更简洁但需要O(n)栈空间。时间复杂度O(n)，迭代法空间复杂度O(1)。';
+    reverseLinkedList.hint = '使用三个指针：prev、curr、next';
+    reverseLinkedList.multiLanguageCode = {
+      java: `// 迭代法
+public ListNode reverseList(ListNode head) {
+    ListNode prev = null;
+    ListNode curr = head;
+    
+    while (curr != null) {
+        ListNode next = curr.next;
+        curr.next = prev;
+        prev = curr;
+        curr = next;
+    }
+    
+    return prev;
+}
+
+// 递归法
+public ListNode reverseListRecursive(ListNode head) {
+    if (head == null || head.next == null) {
+        return head;
+    }
+    
+    ListNode newHead = reverseListRecursive(head.next);
+    head.next.next = head;
+    head.next = null;
+    
+    return newHead;
+}`,
+      python: `# 迭代法
+def reverse_list(head):
+    """
+    反转链表 - 迭代法
+    """
+    prev = None
+    curr = head
+    
+    while curr:
+        next_node = curr.next
+        curr.next = prev
+        prev = curr
+        curr = next_node
+    
+    return prev
+
+# 递归法
+def reverse_list_recursive(head):
+    """
+    反转链表 - 递归法
+    """
+    if not head or not head.next:
+        return head
+    
+    new_head = reverse_list_recursive(head.next)
+    head.next.next = head
+    head.next = None
+    
+    return new_head`,
+      cpp: `// 迭代法
+class Solution {
+public:
+    ListNode* reverseList(ListNode* head) {
+        ListNode* prev = nullptr;
+        ListNode* curr = head;
+        
+        while (curr != nullptr) {
+            ListNode* next = curr->next;
+            curr->next = prev;
+            prev = curr;
+            curr = next;
+        }
+        
+        return prev;
+    }
+    
+    // 递归法
+    ListNode* reverseListRecursive(ListNode* head) {
+        if (head == nullptr || head->next == nullptr) {
+            return head;
+        }
+        
+        ListNode* newHead = reverseListRecursive(head->next);
+        head->next->next = head;
+        head->next = nullptr;
+        
+        return newHead;
+    }
+};`
+    };
+    problems.push(reverseLinkedList);
+
+    // 合并两个有序链表
+    const mergeTwoSortedLists = new ProblemModel();
+    mergeTwoSortedLists.id = 620;
+    mergeTwoSortedLists.title = '合并两个有序链表';
+    mergeTwoSortedLists.description = '将两个升序链表合并为一个新的升序链表并返回。新链表是通过拼接给定的两个链表的所有节点组成的。';
+    mergeTwoSortedLists.difficulty = ProblemDifficulty.EASY;
+    mergeTwoSortedLists.category = ProblemCategory.LINKED_LIST;
+    mergeTwoSortedLists.source = ProblemSource.WRITTEN_TEST;
+    mergeTwoSortedLists.choices = [
+      { id: 'A', text: '迭代法：使用哨兵节点，比较两个链表的当前节点', isCorrect: true },
+      { id: 'B', text: '递归法：选择较小的节点，递归合并剩余部分', isCorrect: true },
+      { id: 'C', text: '将两个链表的所有节点放入数组排序后重建', isCorrect: false },
+      { id: 'D', text: '使用优先队列存储所有节点', isCorrect: false }
+    ];
+    mergeTwoSortedLists.explanation = '迭代法使用哨兵节点简化边界处理。比较两个链表当前节点的值，选择较小的节点连接到结果链表，然后移动对应指针。当一个链表遍历完后，直接连接另一个链表的剩余部分。递归法更简洁但需要O(m+n)栈空间。时间复杂度O(m+n)，迭代法空间复杂度O(1)。';
+    mergeTwoSortedLists.hint = '使用哨兵节点简化边界处理';
+    mergeTwoSortedLists.multiLanguageCode = {
+      java: `// 迭代法
+public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
+    ListNode dummy = new ListNode(0);
+    ListNode curr = dummy;
+    
+    while (list1 != null && list2 != null) {
+        if (list1.val <= list2.val) {
+            curr.next = list1;
+            list1 = list1.next;
+        } else {
+            curr.next = list2;
+            list2 = list2.next;
+        }
+        curr = curr.next;
+    }
+    
+    // 连接剩余部分
+    curr.next = list1 != null ? list1 : list2;
+    
+    return dummy.next;
+}
+
+// 递归法
+public ListNode mergeTwoListsRecursive(ListNode list1, ListNode list2) {
+    if (list1 == null) return list2;
+    if (list2 == null) return list1;
+    
+    if (list1.val <= list2.val) {
+        list1.next = mergeTwoListsRecursive(list1.next, list2);
+        return list1;
+    } else {
+        list2.next = mergeTwoListsRecursive(list1, list2.next);
+        return list2;
+    }
+}`,
+      python: `# 迭代法
+def merge_two_lists(list1, list2):
+    """
+    合并两个有序链表 - 迭代法
+    """
+    dummy = ListNode(0)
+    curr = dummy
+    
+    while list1 and list2:
+        if list1.val <= list2.val:
+            curr.next = list1
+            list1 = list1.next
+        else:
+            curr.next = list2
+            list2 = list2.next
+        curr = curr.next
+    
+    # 连接剩余部分
+    curr.next = list1 if list1 else list2
+    
+    return dummy.next
+
+# 递归法
+def merge_two_lists_recursive(list1, list2):
+    """
+    合并两个有序链表 - 递归法
+    """
+    if not list1:
+        return list2
+    if not list2:
+        return list1
+    
+    if list1.val <= list2.val:
+        list1.next = merge_two_lists_recursive(list1.next, list2)
+        return list1
+    else:
+        list2.next = merge_two_lists_recursive(list1, list2.next)
+        return list2`,
+      cpp: `// 迭代法
+class Solution {
+public:
+    ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
+        ListNode* dummy = new ListNode(0);
+        ListNode* curr = dummy;
+        
+        while (list1 != nullptr && list2 != nullptr) {
+            if (list1->val <= list2->val) {
+                curr->next = list1;
+                list1 = list1->next;
+            } else {
+                curr->next = list2;
+                list2 = list2->next;
+            }
+            curr = curr->next;
+        }
+        
+        curr->next = list1 != nullptr ? list1 : list2;
+        
+        return dummy->next;
+    }
+    
+    // 递归法
+    ListNode* mergeTwoListsRecursive(ListNode* list1, ListNode* list2) {
+        if (list1 == nullptr) return list2;
+        if (list2 == nullptr) return list1;
+        
+        if (list1->val <= list2->val) {
+            list1->next = mergeTwoListsRecursive(list1->next, list2);
+            return list1;
+        } else {
+            list2->next = mergeTwoListsRecursive(list1, list2->next);
+            return list2;
+        }
+    }
+};`
+    };
+    problems.push(mergeTwoSortedLists);
+
+    // 环形链表
+    const linkedListCycle = new ProblemModel();
+    linkedListCycle.id = 621;
+    linkedListCycle.title = '环形链表';
+    linkedListCycle.description = '给你一个链表的头节点 head ，判断链表中是否有环。如果链表中有某个节点，可以通过连续跟踪 next 指针再次到达，则链表中存在环。为了表示给定链表中的环，评测系统内部使用整数 pos 来表示链表尾连接到链表中的位置（索引从 0 开始）。注意：pos 不作为参数进行传递。仅仅是为了标识链表的实际情况。如果链表中存在环 ，则返回 true 。 否则，返回 false 。';
+    linkedListCycle.difficulty = ProblemDifficulty.EASY;
+    linkedListCycle.category = ProblemCategory.LINKED_LIST;
+    linkedListCycle.source = ProblemSource.WRITTEN_TEST;
+    linkedListCycle.choices = [
+      { id: 'A', text: '快慢指针（Floyd判圈算法）：快指针每次走2步，慢指针每次走1步', isCorrect: true },
+      { id: 'B', text: '哈希表：记录访问过的节点', isCorrect: true },
+      { id: 'C', text: '修改链表结构：将访问过的节点指向特殊值', isCorrect: false },
+      { id: 'D', text: '计算链表长度，超过阈值就认为有环', isCorrect: false }
+    ];
+    linkedListCycle.explanation = '快慢指针是最优解法。使用两个指针，快指针每次移动2步，慢指针每次移动1步。如果链表有环，快指针最终会追上慢指针；如果没有环，快指针会先到达链表末尾。这是Floyd判圈算法的应用。时间复杂度O(n)，空间复杂度O(1)。哈希表方法也可行但需要O(n)额外空间。';
+    linkedListCycle.hint = '使用快慢指针，如果有环快指针会追上慢指针';
+    linkedListCycle.multiLanguageCode = {
+      java: `// 快慢指针法
+public boolean hasCycle(ListNode head) {
+    if (head == null || head.next == null) {
+        return false;
+    }
+    
+    ListNode slow = head;
+    ListNode fast = head.next;
+    
+    while (slow != fast) {
+        if (fast == null || fast.next == null) {
+            return false;
+        }
+        slow = slow.next;
+        fast = fast.next.next;
+    }
+    
+    return true;
+}
+
+// 哈希表法
+public boolean hasCycleHashSet(ListNode head) {
+    Set<ListNode> visited = new HashSet<>();
+    
+    while (head != null) {
+        if (visited.contains(head)) {
+            return true;
+        }
+        visited.add(head);
+        head = head.next;
+    }
+    
+    return false;
+}`,
+      python: `# 快慢指针法
+def has_cycle(head):
+    """
+    环形链表 - 快慢指针法
+    """
+    if not head or not head.next:
+        return False
+    
+    slow = head
+    fast = head.next
+    
+    while slow != fast:
+        if not fast or not fast.next:
+            return False
+        slow = slow.next
+        fast = fast.next.next
+    
+    return True
+
+# 哈希表法
+def has_cycle_hash_set(head):
+    """
+    环形链表 - 哈希表法
+    """
+    visited = set()
+    
+    while head:
+        if head in visited:
+            return True
+        visited.add(head)
+        head = head.next
+    
+    return False`,
+      cpp: `// 快慢指针法
+class Solution {
+public:
+    bool hasCycle(ListNode *head) {
+        if (head == nullptr || head->next == nullptr) {
+            return false;
+        }
+        
+        ListNode* slow = head;
+        ListNode* fast = head->next;
+        
+        while (slow != fast) {
+            if (fast == nullptr || fast->next == nullptr) {
+                return false;
+            }
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+        
+        return true;
+    }
+    
+    // 哈希表法
+    bool hasCycleHashSet(ListNode *head) {
+        unordered_set<ListNode*> visited;
+        
+        while (head != nullptr) {
+            if (visited.count(head)) {
+                return true;
+            }
+            visited.insert(head);
+            head = head->next;
+        }
+        
+        return false;
+    }
+};`
+    };
+    problems.push(linkedListCycle);
 
     return problems;
   }

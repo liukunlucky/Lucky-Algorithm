@@ -916,62 +916,94 @@ export struct TodayPracticePage {
 
   @Builder
   buildFunctionGrid() {
-    Column({ space: 16 }) {
-      // 笔试专区标题
-      Row() {
-        Text('功能专区')
-          .fontSize(18)
-          .fontWeight(FontWeight.Bold)
-          .fontColor('#333333')
-      }
-      .width('100%')
-      .justifyContent(FlexAlign.Start)
-      .padding({ left: 4 })
-      // 第一行：学习路线、题库、考核、统计
-      Row({ space: 20 }) {
-        this.buildFunctionItem($r('app.media.icon_fun_note'), '笔记', () => this.navigateToPage('pages/StudyNotesPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_error'), '错题本', () => this.navigateToPage('pages/WrongProblemsPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_like'), '我的收藏', () => this.navigateToPage('pages/FavoritesPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_tj'), '统计', () => this.navigateToPage('pages/StatisticsPage'))
-      }
-      .width('100%')
-      .justifyContent(FlexAlign.SpaceAround)
+    Column() {
+      Column({ space: 16 }) {
+        // 笔试专区标题
+        Row() {
+          Text('功能专区')
+            .fontSize(18)
+            .fontWeight(FontWeight.Bold)
+            .fontColor('#333333')
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.Start)
+        .padding({ left: 4 })
+        // 第一行：学习路线、题库、考核、统计
+        Row({ space: 20 }) {
+          this.buildFunctionItem($r('app.media.icon_fun_note'), '笔记', () => this.navigateToPage('pages/StudyNotesPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_error'), '错题本', () => this.navigateToPage('pages/WrongProblemsPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_like'), '我的收藏', () => this.navigateToPage('pages/FavoritesPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_tj'), '统计', () => this.navigateToPage('pages/StatisticsPage'))
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.SpaceAround)
 
-      // 第二行：学习笔记、错题本、我的收藏、学习日记
-      Row({ space: 20 }) {
-        this.buildFunctionItem($r('app.media.icon_fun_target'), '学习目标', () => this.navigateToPage('pages/StudyGoalsPage'))// 添加占位空间，保持与上一行对齐
-        this.buildFunctionItem($r('app.media.icon_fun_dairy'), '学习日记', () => this.navigateToPage('pages/StudyDiaryPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_chengjiu'), '学习成就', () => this.navigateToPage('pages/StudyAchievementPage'))// 添加占位空间，保持与上一行对齐
-        this.buildFunctionItem($r('app.media.icon_fun_beisong'), '知识背诵', () => this.navigateToPage('pages/KnowledgeRecitePage'))
+        // 第二行：学习笔记、错题本、我的收藏、学习日记
+        Row({ space: 20 }) {
+          this.buildFunctionItem($r('app.media.icon_fun_target'), '学习目标', () => this.navigateToPage('pages/StudyGoalsPage'))// 添加占位空间，保持与上一行对齐
+          this.buildFunctionItem($r('app.media.icon_fun_dairy'), '学习日记', () => this.navigateToPage('pages/StudyDiaryPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_chengjiu'), '学习成就', () => this.navigateToPage('pages/StudyAchievementPage'))// 添加占位空间，保持与上一行对齐
+          this.buildFunctionItem($r('app.media.icon_fun_beisong'), '知识背诵', () => this.navigateToPage('pages/KnowledgeRecitePage'))
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.SpaceAround)
+
+        // 第三行：学习笔记、错题本、我的收藏、学习日记
+        Row({ space: 20 }) {
+          this.buildFunctionItem($r('app.media.icon_fun_baodian'), '面试宝典', () => this.navigateToPage('pages/InterviewGuideePage'))
+          this.buildFunctionItem($r('app.media.icon_fun_dachang'), '大厂真题', () => this.navigateToPage('pages/BigCompanyPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_mianshi'), '面试记录', () => this.navigateToPage('pages/MyRecordPage'))
+          this.buildFunctionItem($r('app.media.icon_fun_offer'), '我的offer', () => this.navigateToPage('pages/MyOfferPage'))
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.SpaceAround)
+
       }
       .width('100%')
-      .justifyContent(FlexAlign.SpaceAround)
+      .padding(16)
+      .borderRadius(12)
+      .backgroundColor(Color.White)
+      .shadow({ radius: 4, color: '#00000010', offsetX: 0, offsetY: 2 })
+      Blank().height(16)
+      Column({ space: 16 }) {
+        // 笔试专区标题
+        Row() {
+          Text('程序员常用工具')
+            .fontSize(18)
+            .fontWeight(FontWeight.Bold)
+            .fontColor('#333333')
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.Start)
+        .padding({ left: 4 })
+        // 第一行：学习路线、题库、考核、统计
+        Row({ space: 20 }) {
+          this.buildFunctionToolItem($r('app.media.icon_vs'), 'offer对比', () => this.navigateToPage('pages/OfferComparisonPage'))
+          this.buildFunctionToolItem($r('app.media.icon_json'), 'json格式化', () => this.navigateToPage('pages/JsonFormatterPage'))
+          this.buildFunctionToolItem($r('app.media.icon_base64'), 'Base64', () => this.navigateToPage('pages/Base64ToolPage'))
+          this.buildFunctionToolItem($r('app.media.icon_url'), 'URL解析', () => this.navigateToPage('pages/UrlToolPage'))
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.SpaceAround)
 
-      // 第三行：学习笔记、错题本、我的收藏、学习日记
-      Row({ space: 20 }) {
-        this.buildFunctionItem($r('app.media.icon_fun_baodian'), '面试宝典', () => this.navigateToPage('pages/InterviewGuideePage'))
-        this.buildFunctionItem($r('app.media.icon_fun_dachang'), '大厂真题', () => this.navigateToPage('pages/BigCompanyPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_mianshi'), '面试记录', () => this.navigateToPage('pages/MyRecordPage'))
-        this.buildFunctionItem($r('app.media.icon_fun_offer'), '我的offer', () => this.navigateToPage('pages/MyOfferPage'))
+        // 第二行：学习笔记、错题本、我的收藏、学习日记
+        Row({ space: 20 }) {
+          this.buildFunctionToolItem($r('app.media.icon_timestamp'), '时间戳转换', () => this.navigateToPage('pages/TimestampToolPage'))// 添加占位空间，保持与上一行对齐
+          this.buildFunctionToolItem($r('app.media.icon_pass'), '密码生成', () => this.navigateToPage('pages/PasswordGeneratorPage'))
+          this.buildFunctionToolItem($r('app.media.icon_color_trans'), '颜色转换', () => this.navigateToPage('pages/ColorConverterPage'))// 添加占位空间，保持与上一行对齐
+          this.buildFunctionToolItem($r('app.media.icon_qrcode'), '二维码生成', () => this.navigateToPage('pages/QRCodePage'))
+        }
+        .width('100%')
+        .justifyContent(FlexAlign.SpaceAround)
+
       }
       .width('100%')
-      .justifyContent(FlexAlign.SpaceAround)
-
-      // 第三行：学习笔记、错题本、我的收藏、学习日记
-      Row({ space: 20 }) {
-        this.buildFunctionItem($r('app.media.icon_vs'), 'offer对比', () => this.navigateToPage('pages/OfferComparisonPage'))
-        Column().width(60)
-        Column().width(60)
-        Column().width(60)
-      }
-      .width('100%')
-      .justifyContent(FlexAlign.SpaceAround)
-
+      .padding(16)
+      .borderRadius(12)
+      .backgroundColor(Color.White)
+      .shadow({ radius: 4, color: '#00000010', offsetX: 0, offsetY: 2 })
     }
-    .width('100%')
-    .padding(16)
-    .borderRadius(12)
-    .shadow({ radius: 4, color: '#00000010', offsetX: 0, offsetY: 2 })
+
   }
 
   @Builder
@@ -990,6 +1022,36 @@ export struct TodayPracticePage {
         Image(icon)
           .width(48)
           .height(48)
+      }
+      .width(60)
+      .height(60)
+
+      Text(title)
+        .fontSize(12)
+        .fontColor('#333333')
+        .textAlign(TextAlign.Center)
+    }
+    .width(60)
+    .onClick(onClickAction)
+  }
+
+  @Builder
+  buildFunctionToolItem(icon: Resource, title: string, onClickAction: () => void) {
+    Column({ space: 8 }) {
+      Stack() {
+        Circle({ width: 60, height: 60 })
+          .fill('#FFFFFF')
+          .shadow({
+            radius: 8,
+            color: '#00000010',
+            offsetX: 0,
+            offsetY: 2
+          })
+
+        Image(icon)
+          .width(48)
+          .height(48)
+          .fillColor('#FF6B35')
       }
       .width(60)
       .height(60)

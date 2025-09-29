@@ -688,7 +688,7 @@ export struct PracticeCenterPage {
       case 2: return '并发编程';
       case 3: return 'JVM原理';
       case 4: return '异常处理';
-      case 5: return '注解反射';
+      case 5: return 'Java进阶';
       case 6: return '新特性';
       default: return '其他';
     }
@@ -851,8 +851,8 @@ export struct PracticeCenterPage {
       })
 
     // 弹窗内容
-    Column({ space: 20 }) {
-      // 标题栏
+    Column({ space: 0 }) {
+      // 标题栏 - 固定不滚动
       Row() {
         Text('题目详情')
           .fontSize(18)
@@ -868,66 +868,78 @@ export struct PracticeCenterPage {
           })
       }
       .width('100%')
+      .height(60)
+      .padding({ left: 20, right: 20, top: 20, bottom: 0 })
       .justifyContent(FlexAlign.SpaceBetween)
       .alignItems(VerticalAlign.Center)
+      .backgroundColor(Color.White)
 
-      // 题目信息
-      if (this.selectedQuestion) {
+      // 可滚动的内容区域
+      Scroll() {
         Column({ space: 16 }) {
-          // 分类和难度标签
-          Row({ space: 8 }) {
-            Text(this.getInterviewCategoryName(this.selectedQuestion.category))
-              .fontSize(12)
-              .fontColor('#4A90E2')
-              .backgroundColor('#E3F2FD')
-              .padding({ left: 8, right: 8, top: 4, bottom: 4 })
-              .borderRadius(12)
+          if (this.selectedQuestion) {
+            // 分类和难度标签
+            Row({ space: 8 }) {
+              Text(this.getInterviewCategoryName(this.selectedQuestion.category))
+                .fontSize(12)
+                .fontColor('#4A90E2')
+                .backgroundColor('#E3F2FD')
+                .padding({ left: 8, right: 8, top: 4, bottom: 4 })
+                .borderRadius(12)
 
-            Text(this.getInterviewDifficultyName(this.selectedQuestion.difficulty))
-              .fontSize(12)
-              .fontColor(this.getInterviewDifficultyColor(this.selectedQuestion.difficulty))
-              .backgroundColor(this.getInterviewDifficultyBgColor(this.selectedQuestion.difficulty))
-              .padding({ left: 8, right: 8, top: 4, bottom: 4 })
-              .borderRadius(12)
-          }
-          .width('100%')
-          .justifyContent(FlexAlign.Start)
-
-          // 题目标题
-          Text(this.selectedQuestion.title)
-            .fontSize(16)
-            .fontWeight(FontWeight.Medium)
+              Text(this.getInterviewDifficultyName(this.selectedQuestion.difficulty))
+                .fontSize(12)
+                .fontColor(this.getInterviewDifficultyColor(this.selectedQuestion.difficulty))
+                .backgroundColor(this.getInterviewDifficultyBgColor(this.selectedQuestion.difficulty))
+                .padding({ left: 8, right: 8, top: 4, bottom: 4 })
+                .borderRadius(12)
+            }
             .width('100%')
-            .textAlign(TextAlign.Start)
+            .justifyContent(FlexAlign.Start)
 
-          // 答案
-          Column({ space: 8 }) {
-            Text('参考答案')
-              .fontSize(14)
+            // 题目标题
+            Text(this.selectedQuestion.title)
+              .fontSize(16)
               .fontWeight(FontWeight.Medium)
-              .fontColor('#333333')
               .width('100%')
               .textAlign(TextAlign.Start)
+              .margin({ top: 8 })
 
-            Text(this.selectedQuestion.answer)
-              .fontSize(14)
-              .fontColor('#666666')
-              .lineHeight(22)
-              .width('100%')
-              .textAlign(TextAlign.Start)
+            // 答案
+            Column({ space: 8 }) {
+              Text('参考答案')
+                .fontSize(14)
+                .fontWeight(FontWeight.Medium)
+                .fontColor('#333333')
+                .width('100%')
+                .textAlign(TextAlign.Start)
+
+              Text(this.selectedQuestion.answer)
+                .fontSize(14)
+                .fontColor('#666666')
+                .lineHeight(22)
+                .width('100%')
+                .textAlign(TextAlign.Start)
+            }
+            .width('100%')
+            .alignItems(HorizontalAlign.Start)
+            .margin({ top: 16 })
           }
-          .width('100%')
-          .alignItems(HorizontalAlign.Start)
         }
         .width('100%')
+        .padding({ left: 20, right: 20, top: 20, bottom: 20 })
         .alignItems(HorizontalAlign.Start)
       }
+      .width('100%')
+      .layoutWeight(1)
+      .scrollable(ScrollDirection.Vertical)
+      .scrollBar(BarState.Auto)
+      .backgroundColor(Color.White)
     }
     .width('90%')
     .height('80%')
     .backgroundColor(Color.White)
     .borderRadius(12)
-    .padding(20)
     .shadow({ radius: 8, color: '#00000020', offsetX: 0, offsetY: 4 })
     .position({ x: '5%', y: '10%' })
   }

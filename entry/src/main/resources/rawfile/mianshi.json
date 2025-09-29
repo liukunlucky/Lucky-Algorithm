@@ -1398,5 +1398,1090 @@
     "answer": "密封类与Records结合可创建简洁、安全的数据模型：密封类限制继承，Records提供不可变数据载体，两者结合确保数据类型的完整性和可控性，适合代数数据类型（如表达式树、状态模式），代码更简洁且意图明确。",
     "category": 6,
     "difficulty": 2
+  },
+  {
+    "id": 1201,
+    "title": "Java 中 String 为什么是不可变的？",
+    "answer": "Java 中 String 不可变的核心原因源于其底层设计和安全考量，具体如下：\n1. 底层存储结构：JDK 8 及之前，String 底层基于final char[]数组存储字符；JDK 9 后优化为final byte[]数组（根据编码节省内存）。final修饰的数组意味着数组引用不可变，且 String 类未提供修改数组元素的公开方法（如 setCharAt ()），无法直接修改底层字符。\n2. 方法设计：String 的所有修改方法（如substring()、concat()、replace()）均不会修改原对象，而是创建并返回新的 String 对象，确保原对象始终不变。\n3. 不可变的优势：\n - 线程安全：多线程并发访问 String 时，无需额外同步，避免线程安全问题；\n - 缓存复用：字符串常量池（String Pool）可复用相同内容的 String 对象（如String a = \"abc\"; String b = \"abc\";中 a 和 b 指向同一对象），节省内存；\n - 哈希值稳定：String 的hashCode()基于字符内容计算，不可变特性确保哈希值一旦生成便固定，适合作为 HashMap 等集合的 key（避免 key 值变化导致哈希冲突）。",
+    "category": 0,
+    "difficulty": 0
+  },
+  {
+    "id": 1202,
+    "title": "Java 中 equals () 方法和 == 的区别是什么？",
+    "answer": "equals () 和 == 的核心区别在于作用维度（值对比 vs 地址对比），具体差异如下：\n1. == 运算符：\n - 作用于基本数据类型（如 int、char、boolean）时，对比的是变量的值是否相等（如int a=1; int b=1; a==b结果为 true）；\n - 作用于引用数据类型（如 String、Object）时，对比的是变量的内存地址（即是否指向同一对象，如new String(\"a\") == new String(\"a\")结果为 false，因两个对象地址不同）。\n2. equals () 方法：\n - 本质是 Object 类的方法，默认实现为return (this == obj);，即与 == 作用一致（对比地址）；\n - 当类重写 equals () 后，通常用于对比对象的内容是否相等（如 String 重写 equals ()，对比字符序列；Integer 重写 equals ()，对比数值）。\n3. 关键约定：\n - 重写 equals () 时必须遵守「自反性、对称性、传递性、一致性」（如 a.equals (b) 为 true，则 b.equals (a) 也需为 true）；\n - 需同时重写hashCode()：若 a.equals (b) 为 true，则 a.hashCode () 必须等于 b.hashCode ()（反之不强制），否则会导致 HashMap 等集合无法正确存储和获取对象。",
+    "category": 0,
+    "difficulty": 1
+  },
+  {
+    "id": 1203,
+    "title": "Java 的自动装箱和拆箱机制是什么？有哪些常见问题？",
+    "answer": " 自动装箱（Autoboxing）和拆箱（Unboxing）是 Java 为简化基本类型与包装类转换的语法糖，底层依赖 JVM 自动调用相关方法实现：\n### 1. 核心机制 \n- 自动装箱：基本类型（如 int）自动转换为对应包装类（如 Integer），底层调用包装类.valueOf(基本类型)（如Integer.valueOf(10)）；\n 示例：Integer a = 10;（等价于Integer a = Integer.valueOf(10);）。\n- 自动拆箱：包装类自动转换为对应基本类型，底层调用包装类.xxxValue()（如Integer.intValue()）；\n 示例：int b = a;（等价于int b = a.intValue();）。\n\n### 2. 常见问题 \n- NullPointerException（NPE）：若包装类对象为 null，拆箱时会抛出 NPE（因 null 无法调用xxxValue()方法）；\n 示例：Integer c = null; int d = c;（运行时抛 NPE）。\n- 缓存机制陷阱：Integer、Short、Byte 等包装类默认缓存 **-128~127范围内的值，超出范围时会创建新对象，导致 == 对比地址不一致；\n 示例：Integer e = 127; Integer f = 127; e==f为 true（复用缓存）；Integer g = 128; Integer h = 128; g==h为 false（新建对象）。\n- 性能损耗：循环中频繁装箱会创建大量临时对象（如for (int i=0; i<10000; i++) { list.add(i); }），导致 GC 压力增大，建议优先使用基本类型数组或手动控制装箱逻辑。",
+    "category": 0,
+    "difficulty": 2
+  },
+  {
+    "id": 1204,
+    "title": "ArrayList 和 LinkedList 的核心区别是什么？各自适用场景？",
+    "answer": "ArrayList 和 LinkedList 是 Java 集合框架中 List 接口的两大实现，核心差异源于底层数据结构，进而影响性能和适用场景：\n\n| 对比维度 | ArrayList | LinkedList |\n|------------------|------------------------------------|------------------------------------| \n| 底层结构 | 动态数组（Object [] elementData） | 双向链表（每个节点存前后指针 + 数据）| \n| 随机访问效率 | 高（O (1)，通过索引直接定位） | 低（O (n)，需从表头 / 表尾遍历） | \n| 增删效率（中间） | 低（O (n)，需移动后续元素） | 高（O (1)，找到节点后修改指针） | \n| 增删效率（尾部） | 高（默认 O (1)，需扩容时 O (n)） | 高（O (1)，直接操作表尾节点） | \n| 内存占用 | 有冗余（数组扩容预留空间） | 较高（每个节点额外存储前后指针） | \n| 线程安全 | 不安全（多线程修改可能导致数据错乱）| 不安全（同上） | \n\n### 适用场景 \n- ArrayList：适合「查询频繁、增删少」的场景（如数据展示、报表生成），或增删操作集中在尾部的场景（如日志收集）；\n- LinkedList：适合「增删频繁、查询少」的场景（如队列、栈实现，或频繁在中间插入 / 删除数据的场景），也可作为双端队列（Deque）使用（如LinkedList<String> deque = new LinkedList<>();）。\n\n 注意：两者均为线程不安全，多线程环境下需使用Collections.synchronizedList()包装，或改用CopyOnWriteArrayList（ArrayList 线程安全版）。",
+    "category": 1,
+    "difficulty": 0
+  },
+  {
+    "id": 1205,
+    "title": "JDK 1.8 中 HashMap 的实现原理是什么？",
+    "answer": "JDK 1.8 中 HashMap 基于「数组 + 链表 + 红黑树」的混合结构实现，核心目标是平衡查询和增删效率，具体原理如下：\n\n### 1. 底层结构 \n- 数组（Node [] table）：又称「哈希桶」，存储链表 / 红黑树的头节点，数组长度默认 16（必须为 2 的幂，便于通过hash & (length-1)计算桶位，等价于取模且效率更高）；\n- 链表：当桶内元素个数≤8 时使用，解决哈希冲突（不同 key 计算出同一桶位）；\n- 红黑树：当桶内元素个数≥8 且数组长度≥64 时，链表转为红黑树（查询效率从 O (n) 提升至 O (logn)）；若后续元素减少至≤6，红黑树会转回链表（节省内存）。\n\n### 2. 核心流程（以 put () 为例）\n1. 计算哈希值：通过key.hashCode()获取原始哈希值，再经「扰动函数」（(h = key.hashCode()) ^ (h >>> 16)）混合高位和低位，减少哈希冲突；\n2. 确定桶位：通过hash & (table.length - 1)计算 key 对应的桶位索引；\n3. 插入元素：\n - 若桶位为空，直接创建 Node 节点存入；\n - 若桶位非空：\n - 若头节点 key 与当前 key 相等（key == null ? otherKey == null : key.equals(otherKey)），则替换 value；\n - 若头节点是红黑树节点（TreeNode），则通过红黑树插入逻辑添加；\n - 若头节点是链表节点，遍历链表：存在相等 key 则替换 value，否则尾插新节点；插入后若链表长度≥8，触发链表转红黑树；\n4. 扩容判断：若当前元素个数（size）≥阈值（threshold = table.length * loadFactor，默认负载因子 0.75），则触发扩容（数组长度翻倍，重新计算所有节点的桶位并迁移）。\n\n### 3. 关键特性 \n- 线程不安全：并发 put () 可能导致链表死循环（JDK 1.8 已修复，但仍可能数据丢失），多线程环境需用ConcurrentHashMap；\n- 允许 key 为 null（存于 table [0] 桶位），value 可为 null；\n- 无序：元素存储顺序与插入顺序无关（扩容会打乱顺序）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1206,
+    "title": "ConcurrentHashMap 在 JDK 1.7 和 JDK 1.8 中的实现差异是什么？",
+    "answer": "ConcurrentHashMap 是线程安全的 HashMap 实现，JDK 1.7 和 1.8 通过不同锁机制优化并发性能，核心差异如下：\n\n| 对比维度 | JDK 1.7 ConcurrentHashMap | JDK 1.8 ConcurrentHashMap |\n|------------------|------------------------------------|------------------------------------| \n| 底层结构 | 分段锁（Segment 数组 + HashEntry 数组） | 数组 + 链表 + 红黑树（无 Segment） | \n| 锁粒度 | Segment（每个 Segment 是可重入锁） | 哈希桶（Node 节点） | \n| 并发度 | 固定（等于 Segment 数组长度，默认 16）| 动态（与桶位数相关，支持更高并发） | \n| 锁实现 | ReentrantLock（重入锁） | synchronized（锁桶头节点）+ CAS | \n| 哈希冲突处理 | 链表（无红黑树） | 链表 + 红黑树（桶内元素≥8 转树） | \n| size 统计 | 遍历 Segment 累加 count（加锁，效率低）| baseCount + CounterCells（无锁统计）| \n| 功能支持 | 不支持原子化方法（如 computeIfAbsent）| 支持原子化方法（computeIfAbsent、merge 等） | \n\n### 核心差异解析 \n1. 锁机制优化：\n - JDK 1.7：通过 Segment 将数组分为 16 段，每段独立加锁，仅当多个线程操作不同 Segment 时可并发执行，但锁粒度较粗（Segment 内仍串行）；\n - JDK 1.8：取消 Segment，直接对哈希桶的头节点加 synchronized 锁（锁粒度细化到桶），并结合 CAS 操作（如桶空时 CAS 插入节点），减少锁竞争，支持更高并发。\n2. 性能提升：\n - JDK 1.8 引入红黑树，解决链表查询效率低的问题；\n - 无锁统计 size：通过 baseCount 记录基础数量，并发修改时用 CounterCells 分散竞争，避免全局锁；\n - 支持原子化方法：如computeIfAbsent(key, k -> new Value())，确保多线程下 key 对应的值仅创建一次。\n\n### 适用场景 \n 两者均适用于多线程并发读写的场景，但 JDK 1.8 性能更优，尤其在高并发、大数据量场景下，是目前企业级开发的首选。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1207,
+    "title": "Java 中创建线程的常见方式有哪些？",
+    "answer": "Java 中创建线程的核心是围绕「线程执行逻辑（run () 方法）」和「线程启动（start () 方法）」，常见方式有 4 种，各有适用场景：\n\n1. 继承 Thread 类：\n - 步骤：自定义类继承 Thread，重写run()方法（定义线程执行逻辑），创建子类实例并调用start()方法（启动线程，JVM 会调用 run ()）；\n - 示例：\n java\n class MyThread extends Thread { @Override public void run() { System.out.println(\"线程执行\"); } }\n new MyThread().start();\n \n - 缺点：Java 单继承限制，子类无法再继承其他类；无法共享线程执行逻辑（多个线程需创建多个子类实例）。\n\n2. 实现 Runnable 接口：\n - 步骤：自定义类实现 Runnable，重写run()方法，创建 Runnable 实例并传入 Thread 构造器，调用 Thread 的start()；\n - 示例：\n java\n class MyRunnable implements Runnable { @Override public void run() { System.out.println(\"线程执行\"); } }\n new Thread(new MyRunnable()).start();\n \n - 优点：规避单继承限制，可共享 Runnable 实例（多个 Thread 传入同一 MyRunnable，共享逻辑和数据）。\n\n3. 实现 Callable 接口（带返回值）：\n - 特点：相比 Runnable，Callable 的call()方法可返回结果、可抛出异常，需结合 FutureTask 获取结果；\n - 步骤：实现 Callable，重写call()，创建 Callable 实例传入 FutureTask，将 FutureTask 传入 Thread 并启动，通过futureTask.get()获取返回值（会阻塞直到结果返回）；\n - 示例：\n java\n class MyCallable implements Callable<Integer> { @Override public Integer call() { return 1+1; } }\n FutureTask<Integer> task = new FutureTask<>(new MyCallable());\n new Thread(task).start();\n System.out.println(\"结果：\" + task.get()); // 输出2\n \n - 适用场景：需要获取线程执行结果的场景（如异步计算）。\n\n4. 使用线程池（推荐）：\n - 特点：通过线程池管理线程生命周期（复用线程、控制线程数量），避免频繁创建销毁线程的开销，是企业级开发的首选；\n - 步骤：通过ThreadPoolExecutor（或 Executors 工具类）创建线程池，调用execute(Runnable)或submit(Callable)提交任务；\n - 示例：\n java\n ExecutorService pool = Executors.newFixedThreadPool(5); // 创建固定5线程的池\n pool.execute(() -> System.out.println(\"Runnable任务\")); // 提交Runnable\n Future<Integer> future = pool.submit(() -> 1+1); // 提交Callable\n pool.shutdown(); // 关闭线程池\n \n - 注意：避免使用 Executors 的默认方法（如newCachedThreadPool()可能创建过多线程），推荐用 ThreadPoolExecutor 自定义核心参数（如核心线程数、最大线程数）。",
+    "category": 2,
+    "difficulty": 0
+  },
+  {
+    "id": 1208,
+    "title": "Java 中 synchronized 关键字和 volatile 关键字的区别是什么？",
+    "answer": "synchronized 和 volatile 是 Java 中保证线程安全的核心关键字，但作用维度和场景不同，核心区别如下：\n\n| 对比维度 | synchronized | volatile |\n|------------------|------------------------------------|------------------------------------| \n| 作用范围 | 可修饰方法（实例方法、静态方法）、代码块 | 仅修饰成员变量、静态变量 | \n| 原子性 | 保证（如i++等复合操作可原子执行） | 不保证（仅保证单个变量的读写原子性）| \n| 可见性 | 保证（解锁时刷新缓存到主存，加锁时从主存加载） | 保证（写时强制刷新缓存，读时从主存加载） | \n| 有序性 | 保证（通过互斥锁避免指令重排序） | 保证（通过内存屏障禁止指令重排序） | \n| 锁机制 | 重量级锁（JDK 1.6 后优化为偏向锁、轻量级锁、重量级锁） | 无锁（仅内存屏障） | \n| 性能开销 | 较高（锁竞争时涉及线程切换） | 较低（仅内存操作，无线程切换） | \n\n### 核心差异解析 \n1. 原子性差异：\n - synchronized 可包裹多个操作（如i++; j--;），确保整体原子执行；\n - volatile 仅保证单个变量的读写原子性（如volatile int i; i++仍非原子操作，因i++分「读 - 改 - 写」三步，volatile 无法保证三步原子）。\n2. 有序性实现方式：\n - synchronized 通过「互斥执行」保证有序（同一时间仅一个线程执行同步代码，避免指令重排序的影响）；\n - volatile 通过「内存屏障」禁止重排序（写操作后加 StoreStore 屏障，读操作前加 LoadLoad 屏障，确保变量读写顺序与代码顺序一致）。\n3. 适用场景：\n - synchronized：用于多线程竞争共享资源的复合操作（如计数器更新、集合修改），或需要互斥执行的代码块；\n - volatile：用于状态标记（如volatile boolean flag;控制线程启停）、单例模式双重检查（避免指令重排序导致的空指针），或需实时感知变量变化的场景。\n\n 示例：\n- synchronized 保证原子性：synchronized (this) { count++; }；\n- volatile 保证可见性：volatile boolean isRunning = true;，线程 A 修改isRunning = false，线程 B 可立即感知。",
+    "category": 2,
+    "difficulty": 1
+  },
+  {
+    "id": 1209,
+    "title": "Java 线程池的核心参数有哪些？常见的拒绝策略是什么？",
+    "answer": "Java 线程池的核心实现是java.util.concurrent.ThreadPoolExecutor，其功能由 7 个核心参数控制，当任务超出线程池处理能力时，通过拒绝策略处理，具体如下：\n\n### 一、核心参数（ThreadPoolExecutor 构造器）\n1. corePoolSize（核心线程数）：\n - 线程池长期维持的最小线程数，即使线程空闲也不会销毁（除非设置allowCoreThreadTimeOut(true)）；\n - 任务提交时，若核心线程未满，直接创建新线程执行任务。\n2. maximumPoolSize（最大线程数）：\n - 线程池允许创建的最大线程数，核心线程满 + 任务队列满后，才会创建非核心线程（数量 = maximumPoolSize - corePoolSize）。\n3. keepAliveTime（非核心线程空闲时间）：\n - 非核心线程空闲超过该时间后，会被销毁以释放资源；\n - 若设置allowCoreThreadTimeOut(true)，核心线程也会遵守该规则。\n4. unit（时间单位）：\n - keepAliveTime 的时间单位（如TimeUnit.SECONDS、TimeUnit.MILLISECONDS）。\n5. workQueue（任务队列）：\n - 核心线程满后，用于存放待执行任务的队列，常见实现：\n - LinkedBlockingQueue（无界队列，默认容量 Integer.MAX_VALUE，可能导致任务堆积）；\n - ArrayBlockingQueue（有界队列，需指定容量，避免任务过多）；\n - SynchronousQueue（同步队列，无容量，提交任务时必须有线程立即执行，否则创建新线程）。\n6. threadFactory（线程工厂）：\n - 用于创建线程的工厂，可自定义线程名（如threadFactory = r -> new Thread(r, \"my-thread-\")）、优先级、是否为守护线程，便于问题排查。\n7. handler（拒绝策略）：\n - 当线程池（核心线程满 + 队列满 + 最大线程满）无法接收新任务时，执行的拒绝逻辑。\n\n### 二、常见拒绝策略（实现 RejectedExecutionHandler 接口）\n1. AbortPolicy（默认）：\n - 直接抛出RejectedExecutionException异常，中断任务提交，适用于不允许任务丢失的场景（如金融交易）。\n2. CallerRunsPolicy（调用者运行）：\n - 由提交任务的线程（如 main 线程）自己执行任务，避免任务丢失，但会阻塞调用者线程，适用于并发量较小的场景。\n3. DiscardPolicy（默默丢弃）：\n - 默默丢弃无法处理的任务，无任何提示，适用于任务可丢失的场景（如日志收集）。\n4. DiscardOldestPolicy（丢弃最老任务）：\n - 丢弃任务队列中最老的任务（队列头部任务），再尝试提交当前任务，适用于任务时效性要求高的场景（如实时数据处理）。\n\n### 三、核心原则 \n 线程池参数需根据业务场景调整（如 CPU 密集型任务核心线程数 = CPU 核心数 + 1，IO 密集型任务核心线程数 = CPU 核心数 * 2），避免使用 Executors 默认方法（如newFixedThreadPool()用无界队列，可能 OOM），推荐用 ThreadPoolExecutor 自定义配置。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1210,
+    "title": "JVM 中常见的垃圾收集（GC）算法有哪些？",
+    "answer": "JVM 的垃圾收集（GC）算法核心目标是高效识别并回收 “无用对象”（不再被引用的对象），释放内存，常见算法分为基础算法和分代收集算法，具体如下：\n\n### 一、基础 GC 算法 \n1. 标记 - 清除算法（Mark-Sweep）：\n - 执行步骤：\n 1. 标记：从 GC Roots（如栈引用、静态变量引用）出发，遍历对象图，标记所有可达对象（存活对象）；\n 2. 清除：遍历堆内存，清除所有未被标记的对象（垃圾对象），并记录空闲内存块；\n - 优点：实现简单，无需移动对象；\n - 缺点：\n - 效率低：标记和清除均需遍历全堆，耗时较长；\n - 内存碎片：清除后产生大量不连续的空闲内存块，可能导致后续大对象无法分配内存（即使总空闲内存足够）。\n\n2. 复制算法（Copying）：\n - 执行步骤：\n 1. 将堆内存划分为大小相等的两块（如 From 区和 To 区），仅使用其中一块（From 区）；\n 2. 标记：从 GC Roots 出发，标记 From 区的存活对象；\n 3. 复制：将 From 区的存活对象复制到 To 区（按顺序排列，无碎片）；\n 4. 切换：清空 From 区，将 From 区和 To 区角色互换（下次 GC 使用新的 From 区）；\n - 优点：\n - 效率高：仅复制存活对象，且无需遍历全堆清除；\n - 无内存碎片：复制后存活对象连续排列；\n - 缺点：内存利用率低（仅 50%），不适用于存活对象多的区域（如老年代）。\n\n3. 标记 - 整理算法（Mark-Compact）：\n - 执行步骤：\n 1. 标记：与标记 - 清除算法一致，标记所有存活对象；\n 2. 整理：将所有存活对象向堆内存的一端移动，按顺序排列；\n 3. 清除：清除存活对象边界以外的所有垃圾对象；\n - 优点：无内存碎片，内存利用率高（100%）；\n - 缺点：移动对象需更新引用地址，耗时较长，效率低于复制算法。\n\n### 二、分代收集算法（Generational Collection）\n- 核心思想：根据对象存活周期的不同，将堆内存分为年轻代（Young Generation）和老年代（Old Generation），针对不同区域使用合适的基础算法（扬长避短）；\n- 年轻代（存活周期短，存活率低）：\n - 结构：Eden 区（80%）+ Survivor From 区（10%）+ Survivor To 区（10%）；\n - 算法：复制算法（Eden 区满时，将存活对象复制到 Survivor To 区，清空 Eden 和 From 区，From/To 区角色互换；对象多次存活后进入老年代）；\n- 老年代（存活周期长，存活率高）：\n - 算法：标记 - 清除算法（优先，避免移动对象）或标记 - 整理算法（内存碎片过多时触发，确保大对象分配）；\n- 优势：结合不同区域的对象特性，平衡效率和内存利用率，是 HotSpot 等主流 JVM 的默认 GC 算法（如 Serial GC、Parallel GC、CMS GC、G1 GC 均基于分代思想）。",
+    "category": 3,
+    "difficulty": 0
+  },
+  {
+    "id": 1211,
+    "title": "JVM 中永久代（PermGen）和元空间（Metaspace）的区别是什么？",
+    "answer": " 永久代（PermGen）和元空间（Metaspace）是 JVM 中存储类元数据的区域，元空间从 JDK 1.8 开始替代永久代，核心区别源于内存位置和管理机制，具体如下：\n\n| 对比维度 | 永久代（PermGen） | 元空间（Metaspace） |\n|------------------|------------------------------------|------------------------------------| \n| 内存位置 | JVM 堆内存的一部分（与年轻代、老年代同属堆） | 本地内存（Native Memory，独立于 JVM 堆） | \n| 大小限制 | 默认有固定上限（如 JDK 1.7 默认 MaxPermSize=64M），需通过-XX:MaxPermSize调整 | 默认无固定上限（受本地内存大小限制），可通过-XX:MaxMetaspaceSize设置上限 | \n| 存储内容 | 类元数据（类信息、方法信息、字段信息）、JIT 编译后的代码、字符串常量池（JDK 7 后移至堆） | 类元数据、JIT 编译后的代码（不存储字符串常量池） | \n| 垃圾回收 | 依赖 JVM 堆 GC，回收效率低，易因类元数据过多导致OutOfMemoryError: PermGen space | 类元数据随类加载器回收而回收（当类加载器被 GC 时，其加载的类元数据也被回收），回收效率高 | \n| 出现版本 | JDK 1.7 及之前 | JDK 1.8 及之后（替代永久代） | \n| 配置参数 | -XX:PermSize（初始大小）、-XX:MaxPermSize（最大大小） | -XX:MetaspaceSize（初始阈值，触发 GC 的阈值）、-XX:MaxMetaspaceSize（最大大小） | \n\n### 核心差异解析 \n1. 内存溢出风险：\n - 永久代：因内存位于 JVM 堆且有固定上限，频繁动态生成类（如 Spring 动态代理、JSP 编译）时，易触发PermGen space OOM；\n - 元空间：使用本地内存，默认无上限（仅受操作系统内存限制），大幅降低 OOM 风险，仅当本地内存耗尽时才会抛出OutOfMemoryError: Metaspace。\n2. 字符串常量池迁移：\n - JDK 7 前：字符串常量池存于永久代，导致永久代内存占用过高；\n - JDK 7 及后：字符串常量池移至堆内存，元空间不再存储，进一步减少元空间的内存压力。\n3. GC 效率：\n - 永久代：类元数据的回收与堆对象绑定，需等待堆 GC 触发，回收不及时；\n - 元空间：类元数据的回收与类加载器生命周期绑定（如自定义类加载器被回收时，其加载的类元数据立即回收），回收更及时高效。\n\n### 注意事项 \nJDK 1.8 后，无需再配置PermSize和MaxPermSize（配置也无效），若需限制元空间大小，需通过-XX:MaxMetaspaceSize设置（如-XX:MaxMetaspaceSize=256m），避免元空间无限制占用本地内存。",
+    "category": 3,
+    "difficulty": 1
+  },
+  {
+    "id": 1212,
+    "title": "JVM 的类加载机制是什么？简述类加载的全过程。",
+    "answer": "JVM 的类加载机制是指将.class 文件（字节码）加载到内存，经过验证、准备、解析、初始化等步骤，最终形成可使用的 Java 类的过程，核心遵循「双亲委派模型」，全过程分为 7 个阶段：\n\n### 一、类加载机制核心原则 \n- 双亲委派模型：类加载器加载类时，先委托父加载器加载，父加载器无法加载时才由子加载器自行加载，避免类重复加载和核心类被篡改（如 java.lang.String 被自定义类覆盖）；\n- 按需加载：类仅在「主动使用」时才会被加载（如 new 对象、调用静态方法、反射），被动使用（如引用静态常量）不会触发加载。\n\n### 二、类加载全过程（7 个阶段）\n1. 加载（Loading）：\n - 核心任务：通过类的全限定名（如 com.example.User）找到对应的.class 文件，读取字节流，将其转化为方法区的「运行时类数据结构」（如类的字段、方法、接口信息），并在堆内存中创建一个java.lang.Class对象（作为方法区数据的访问入口）；\n - 实现者：类加载器（如 Bootstrap ClassLoader、Extension ClassLoader、Application ClassLoader）。\n\n2. 验证（Verification）：\n - 核心任务：确保.class 文件的字节码合法、安全，避免危害 JVM，是类加载的安全屏障，分为 4 个阶段：\n - 文件格式验证：验证字节码文件格式（如魔数 0xCAFEBABE、版本号兼容）；\n - 元数据验证：验证类的结构合法（如类是否有父类、是否实现接口的所有方法）；\n - 字节码验证：验证指令逻辑正确（如跳转地址合法、操作数类型匹配）；\n - 符号引用验证：验证常量池中的符号引用（如类名、方法名）是否存在且可访问。\n\n3. 准备（Preparation）：\n - 核心任务：为类的静态变量 **（static 修饰）分配内存（存储在方法区），并设置默认初始值（而非代码中定义的初始值）；\n - 示例：public static int num = 10;，准备阶段 num 被设为 0（int 默认值），10 的赋值在初始化阶段执行；\n - 例外：若静态变量被final修饰（如public static final int num = 10;），准备阶段会直接赋值为 10（编译期常量）。\n\n4. 解析（Resolution）：\n - 核心任务：将常量池中的「符号引用」（如 “Ljava/lang/String;”）转化为「直接引用」（内存地址），建立类、字段、方法的直接访问关系；\n - 触发时机：部分 JVM 会在初始化后延迟解析（动态解析），而非立即解析（静态解析），如接口方法的引用。\n\n5. 初始化（Initialization）：\n - 核心任务：执行类的初始化代码（静态变量赋值语句、静态代码块static {}），是类加载过程中唯一由程序员控制的阶段；\n - 执行顺序：父类初始化→子类初始化（因子类静态代码块依赖父类静态变量），静态代码块按定义顺序执行；\n - 触发条件：仅「主动使用」时触发（如 new 对象、调用静态方法、反射、初始化子类时父类未初始化），且仅执行一次。\n\n6. 使用（Using）：\n - 核心任务：创建类的实例对象（new User()），调用实例方法 / 静态方法，访问实例变量 / 静态变量，类进入正常使用阶段。\n\n7. 卸载（Unloading）：\n - 核心任务：类的Class对象被回收，方法区的运行时类数据结构被清除，类彻底销毁；\n - 触发条件：仅当类加载器被回收时才可能发生（如自定义类加载器创建后被 GC），系统类加载器（如 Application ClassLoader）加载的核心类（如 java.lang.String）不会被卸载。\n\n### 三、核心意义 \n 类加载机制通过分阶段处理和双亲委派模型，确保类的安全性、唯一性和可扩展性，是 JVM 实现跨平台和动态加载的基础（如 OSGi 模块化开发依赖类加载器的灵活配置）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1213,
+    "title": "Java 中的 Checked 异常和 Unchecked 异常有什么区别？",
+    "answer": "Java 中的异常分为 Checked 异常（受检异常）和 Unchecked 异常（非受检异常），核心区别在于编译期是否强制检查处理，具体如下：\n\n| 对比维度 | Checked 异常（受检异常） | Unchecked 异常（非受检异常） |\n|------------------|------------------------------------|------------------------------------| \n| 继承关系 | 继承java.lang.Exception，但不继承RuntimeException | 继承java.lang.RuntimeException或java.lang.Error | \n| 编译期检查 | 强制检查，必须显式处理（捕获或抛出），否则编译报错 | 不检查，无需显式处理，编译通过 | \n| 代表场景 | 可预测、需开发者处理的异常（如 IO 失败、数据库连接失败） | 编程错误、不可恢复的异常（如空指针、数组越界） | \n| 常见示例 | IOException（文件读写）、SQLException（数据库操作）、ClassNotFoundException（类未找到） | NullPointerException（空指针）、ArrayIndexOutOfBoundsException（数组越界）、ClassCastException（类型转换）、ArithmeticException（算术错误，如除 0） | \n| 处理方式 | 必须通过try-catch捕获，或通过throws声明抛出给调用者 | 无需显式处理，通常通过规范代码避免（如判空、检查下标），也可捕获处理 | \n| 设计目的 | 提醒开发者关注外部依赖风险（如文件可能不存在），确保异常被处理 | 暴露编程逻辑错误（如未判空），需通过代码优化修复，而非异常处理 | \n\n### 核心差异解析 \n1. 编译期约束：\n - Checked 异常：编译器会强制检查，若未处理（无 try-catch 且无 throws），直接编译报错（如new FileReader(\"test.txt\")必须处理IOException）；\n - Unchecked 异常：编译器不检查，即使未处理也能编译通过，但运行时可能抛出（如String s = null; s.length();编译通过，运行抛 NPE）。\n2. 处理责任：\n - Checked 异常：责任在开发者，需主动处理（如文件读取前判断文件是否存在，或捕获异常后提示用户）；\n - Unchecked 异常：责任在代码逻辑，需通过预防避免（如调用方法前判空，数组操作前检查下标范围），而非依赖异常捕获。\n3. Error 与 Unchecked 异常：\n - Error（如OutOfMemoryError、StackOverflowError）属于 Unchecked 异常的特殊子类，代表 JVM 级别的严重错误，通常无法恢复，无需捕获（捕获也无法有效处理）。\n\n### 实践建议 \n- Checked 异常：仅用于外部可控风险（如网络请求、文件操作），避免滥用（如自定义业务异常不建议设为 Checked，否则增加代码冗余）；\n- Unchecked 异常：用于编程错误，通过单元测试和代码审查减少（如用Objects.requireNonNull()判空，避免 NPE）；\n- 无论哪种异常，处理时需记录日志（便于排查问题），避免空 catch 块（吞掉异常，无法定位问题）。",
+    "category": 4,
+    "difficulty": 0
+  },
+  {
+    "id": 1214,
+    "title": "Java 中 try-catch-finally 语句块的执行顺序是怎样的？如果 try 和 finally 中都有 return，结果是什么？",
+    "answer": "try-catch-finally 是 Java 处理异常的核心结构，其执行顺序严格遵循「异常优先、finally 必执行」原则，具体分场景说明：\n\n### 一、基础执行顺序（无 return 时）\n1. 无异常场景：\n - 执行try块中的代码→try块执行完毕→执行finally块→整个结构结束；\n - 示例：\n java\n try { System.out.println(\"try\"); } \n catch (Exception e) { System.out.println(\"catch\"); } \n finally { System.out.println(\"finally\"); } \n // 输出：try → finally\n \n2. 有异常且被 catch 捕获：\n - 执行try块中异常发生前的代码→触发异常→跳转到匹配的catch块执行→catch块执行完毕→执行finally块→整个结构结束；\n - 示例：\n java\n try { System.out.println(\"try1\"); int i = 1/0; System.out.println(\"try2\"); } \n catch (ArithmeticException e) { System.out.println(\"catch\"); } \n finally { System.out.println(\"finally\"); } \n // 输出：try1 → catch → finally\n \n3. 有异常但未被 catch 捕获：\n - 执行try块中异常发生前的代码→触发异常→try块终止→执行finally块→异常向上抛出（由调用者处理）；\n - 示例：\n java\n try { System.out.println(\"try\"); int i = 1/0; } \n catch (NullPointerException e) { System.out.println(\"catch\"); } \n finally { System.out.println(\"finally\"); } \n // 输出：try → finally → 抛ArithmeticException\n \n\n### 二、含 return 的复杂场景 \nfinally块的执行优先级高于try和catch的return，即无论try/catch是否有 return，finally都会先执行，再返回结果，核心规则如下：\n1. try 有 return，无异常：\n - 执行try块到 return 前的代码→暂存 try 的 return 值→执行finally块→返回暂存的 try 值；\n - 示例：\n java\n public static int test() { \n try { return 1; } \n finally { System.out.println(\"finally\"); } \n } \n // 执行：输出\"finally\" → 返回1\n \n2. try 和 catch 有 return，有异常：\n - 执行try块异常前代码→触发异常→跳转到catch块，执行到 return 前→暂存 catch 的 return 值→执行finally块→返回暂存的 catch 值；\n - 示例：\n java\n public static int test() { \n try { int i=1/0; return 1; } \n catch (Exception e) { return 2; } \n finally { System.out.println(\"finally\"); } \n } \n // 执行：输出\"finally\" → 返回2\n \n3. try/catch 和 finally 都有 return：\n - finally的 return 会覆盖try/catch 的暂存值，直接返回 finally 的结果（try/catch 的 return 值会被忽略），且 finally 执行完后直接返回，不再回到 try/catch；\n - 示例：\n java\n public static int test() { \n try { return 1; } \n finally { return 3; } \n } \n // 执行：输出\"finally\"（若有打印）→ 返回3\n \n\n### 三、关键注意事项 \n- finally唯一不执行的情况：在try/catch中调用System.exit(0)（强制终止 JVM），此时 JVM 直接退出，finally块无法执行；\n- 避免在finally中写 return：会覆盖正常返回值，且可能掩盖try/catch中的异常（如 try 抛异常，finally return 后，异常会被吞掉），属于不良编程习惯。",
+    "category": 4,
+    "difficulty": 1
+  },
+  {
+    "id": 1220,
+    "title": "JDK 1.8 中引入的函数式接口有哪些常见类型？@FunctionalInterface 注解的作用是什么？",
+    "answer": "JDK 1.8 引入的函数式接口是 Lambda 表达式的核心依赖 ——仅含一个抽象方法的接口称为函数式接口，Lambda 表达式本质是函数式接口的匿名实现。JDK 不仅定义了函数式接口的规范，还在java.util.function包中提供了大量常用函数式接口，覆盖多数数据处理场景。\n\n### 一、函数式接口的核心定义与 @FunctionalInterface 注解 \n#### 1. 函数式接口的定义 \n- 核心条件：\n 1. 接口中仅包含一个抽象方法（可含多个默认方法default、静态方法static或从 Object 继承的方法，如equals()、toString()）；\n 2. 可显式声明为函数式接口（通过@FunctionalInterface注解），也可隐式满足条件（但显式声明更规范，避免误加抽象方法）。\n- 示例（自定义函数式接口）：\n java\n // 显式声明为函数式接口（@FunctionalInterface可选，但推荐）\n @FunctionalInterface\n public interface Calculator { \n // 仅一个抽象方法\n int calculate(int a, int b); \n // 允许默认方法\n default int add(int a, int b) { return a + b; } \n // 允许静态方法\n static int multiply(int a, int b) { return a * b; } \n }\n // Lambda实现\n Calculator subtractor = (a, b) -> a - b; \n System.out.println(subtractor.calculate(5, 3)); // 输出：2\n \n\n#### 2. @FunctionalInterface 注解的作用 \n- 编译期校验：若接口标注此注解，但不满足函数式接口条件（如含多个抽象方法），编译器会直接报错，避免后续使用 Lambda 时出现问题；\n- 代码可读性：明确告知其他开发者 “此接口是函数式接口，可用于 Lambda 表达式”，提升代码可维护性；\n- 注意事项：\n - @FunctionalInterface是可选注解—— 即使不标注，只要接口满足 “仅一个抽象方法”，仍为函数式接口；\n - 注解仅作用于接口，不可用于类、枚举或方法。\n\n### 二、JDK 1.8 中常见的函数式接口（java.util.function 包）\nJDK 在java.util.function包中定义了 4 类核心函数式接口，覆盖「消费型」「供给型」「函数型」「断言型」场景，具体如下：\n\n#### 1. 消费型接口（Consumer<T>）\n- 核心作用：接收一个参数（类型 T），执行操作但无返回值（消费参数）；\n- 抽象方法：void accept(T t)；\n- 常见子接口：\n - BiConsumer<T, U>：接收两个参数（T 和 U），无返回值（void accept(T t, U u)）；\n - DoubleConsumer/IntConsumer/LongConsumer：接收对应基本类型参数（避免自动装箱）；\n- 使用场景：集合遍历（forEach()）、参数处理（如打印、修改对象属性）；\n- 示例：\n java\n // Consumer：打印字符串\n Consumer<String> printer = s -> System.out.println(s);\n printer.accept(\"Hello Lambda\"); // 输出：Hello Lambda\n \n // BiConsumer：修改用户年龄\n BiConsumer<User, Integer> ageUpdater = (user, age) -> user.setAge(age);\n User user = new User(1, \"张三\", 18);\n ageUpdater.accept(user, 20);\n System.out.println(user.getAge()); // 输出：20\n \n\n#### 2. 供给型接口（Supplier<T>）\n- 核心作用：无参数，返回一个值（类型 T，供给数据）；\n- 抽象方法：T get()；\n- 常见子接口：\n - DoubleSupplier/IntSupplier/LongSupplier：返回对应基本类型值；\n- 使用场景：生成数据（如随机数、对象实例）、延迟加载；\n- 示例：\n java\n // Supplier：生成随机整数\n Supplier<Integer> randomIntSupplier = () -> new Random().nextInt(100);\n System.out.println(randomIntSupplier.get()); // 输出：0-99的随机数\n \n // Supplier：延迟创建用户对象\n Supplier<User> userSupplier = () -> new User(2, \"李四\", 25);\n User lazyUser = userSupplier.get(); // 调用时才创建对象\n \n\n#### 3. 函数型接口（Function<T, R>）\n- 核心作用：接收一个参数（类型 T），返回一个值（类型 R，将 T 映射为 R）；\n- 抽象方法：R apply(T t)；\n- 常见子接口：\n - BiFunction<T, U, R>：接收两个参数（T 和 U），返回一个值 R（R apply(T t, U u)）；\n - UnaryOperator<T>：特殊的 Function（T=R），接收和返回同类型参数（如元素翻倍）；\n - BinaryOperator<T>：特殊的 BiFunction（T=U=R），接收两个同类型参数，返回同类型值（如两数相加）；\n - DoubleFunction<R>/IntToLongFunction等：针对基本类型的函数（避免装箱）；\n- 使用场景：数据映射（Stream.map()）、类型转换、值计算；\n- 示例：\n java\n // Function：将字符串转为长度\n Function<String, Integer> strLengthFunc = s -> s.length();\n System.out.println(strLengthFunc.apply(\"Lambda\")); // 输出：6\n \n // UnaryOperator：整数翻倍（输入输出同类型）\n UnaryOperator<Integer> doubleOperator = n -> n * 2;\n System.out.println(doubleOperator.apply(5)); // 输出：10\n \n // BinaryOperator：两数求和（输入输出同类型）\n BinaryOperator<Integer> sumOperator = (a, b) -> a + b;\n System.out.println(sumOperator.apply(3, 7)); // 输出：10\n \n\n#### 4. 断言型接口（Predicate<T>）\n- 核心作用：接收一个参数（类型 T），返回boolean值（判断参数是否满足条件）；\n- 抽象方法：boolean test(T t)；\n- 常见子接口：\n - BiPredicate<T, U>：接收两个参数（T 和 U），返回 boolean（boolean test(T t, U u)）；\n - DoublePredicate/IntPredicate/LongPredicate：针对基本类型的断言；\n- 使用场景：数据过滤（Stream.filter()）、条件判断（如参数校验）；\n- 示例：\n java\n // Predicate：判断是否为偶数\n Predicate<Integer> evenPredicate = n -> n % 2 == 0;\n System.out.println(evenPredicate.test(4)); // 输出：true\n \n // BiPredicate：判断用户名和密码是否匹配\n BiPredicate<String, String> authPredicate = (username, password) -> \n \"admin\".equals(username) && \"123456\".equals(password);\n System.out.println(authPredicate.test(\"admin\", \"123456\")); // 输出：true\n \n\n### 三、函数式接口的核心应用 \n1. Lambda 表达式的载体：所有 Lambda 表达式都必须关联一个函数式接口，如(a, b) -> a + b可关联BinaryOperator<Integer>；\n2. 方法引用的基础：方法引用（类名::方法名）是 Lambda 的简化形式，其本质也是实现函数式接口，如System.out::println对应Consumer<String>；\n3. Stream API 的参数：Stream 的filter()（需 Predicate）、map()（需 Function）、forEach()（需 Consumer）等方法，均以函数式接口为参数；\n4. 自定义业务逻辑：如自定义回调函数（用 Consumer 接收回调逻辑）、自定义校验规则（用 Predicate 定义校验条件）。\n\n### 四、关键注意事项 \n- 函数式接口的抽象方法若抛出 Checked 异常，需在接口中显式声明（如@FunctionalInterface interface ThrowingFunction<T, R> { R apply(T t) throws IOException; }），否则 Lambda 中无法直接抛出该异常；\n- 优先使用 JDK 提供的函数式接口（如Function、Predicate），避免重复定义相同功能的自定义接口，提升代码一致性；\n- 若自定义函数式接口，务必添加@FunctionalInterface注解，利用编译器校验避免错误。",
+    "category": 6,
+    "difficulty": 1
+  },
+  {
+    "id": 1219,
+    "title": "JDK 1.8 中 Stream API 的核心作用是什么？简述其常见操作类型和执行流程。",
+    "answer": "JDK 1.8 引入的 Stream API（java.util.stream）是对集合操作的重大升级，核心作用是「以声明式方式高效处理数据」—— 通过链式调用的方式组合数据处理逻辑，替代传统的循环遍历（如for、while），同时支持并行处理，大幅提升大数据量下的处理效率。\n\n### 一、Stream API 的核心特性 \n1. 声明式编程：关注「做什么」（如过滤偶数、映射为字符串），而非「怎么做」（无需手动控制循环索引、迭代器）；\n2. 链式调用：多个 Stream 操作可串联成一个管道（Pipeline），代码简洁易读；\n3. 惰性求值：中间操作仅记录逻辑，不立即执行，直到触发终止操作才会一次性执行所有逻辑；\n4. 支持并行：通过parallelStream()获取并行流，底层依赖 Fork/Join 框架，自动拆分任务并利用多线程处理；\n5. 不可变性：Stream 操作不会修改原始数据源（如集合），而是返回新的 Stream 或结果（如列表、数值）。\n\n### 二、Stream 的常见操作类型 \nStream 操作分为「中间操作」和「终止操作」两类，两者需配合使用（中间操作链式调用，终止操作触发执行）：\n\n#### 1. 中间操作（Intermediate Operations）\n- 作用：定义数据处理逻辑（如过滤、映射、排序），返回新的 Stream，不立即执行；\n- 关键特点：惰性求值（仅记录操作，不处理数据），可多个连续调用；\n- 常见中间操作：\n - filter(Predicate<T> predicate)：过滤数据，保留满足 Predicate 条件的元素；\n 示例：stream.filter(n -> n % 2 == 0)（保留偶数）；\n - map(Function<T, R> mapper)：将元素映射为新类型（如将 Integer 转为 String，或计算新值）；\n 示例：stream.map(n -> n * 2)（元素翻倍）、stream.map(Object::toString)（转为字符串）；\n - sorted()/sorted(Comparator<T> comparator)：排序，无参时按元素自然顺序（需实现 Comparable），有参时按自定义 Comparator 排序；\n 示例：stream.sorted((a, b) -> b - a)（降序排序）；\n - distinct()：去重，基于元素的equals()方法判断；\n 示例：stream.distinct()（去除重复元素）；\n - limit(long maxSize)：截取前 maxSize 个元素；\n 示例：stream.limit(3)（保留前 3 个元素）；\n - skip(long n)：跳过前 n 个元素；\n 示例：stream.skip(2)（跳过前 2 个元素）。\n\n#### 2. 终止操作（Terminal Operations）\n- 作用：触发 Stream 管道执行，返回非 Stream 结果（如集合、数值、void），执行后 Stream 不可再使用；\n- 关键特点：立即执行（一次性处理所有中间操作定义的逻辑），一个 Stream 仅能有一个终止操作；\n- 常见终止操作：\n - forEach(Consumer<T> action)：遍历元素，对每个元素执行 Consumer 操作（无返回值）；\n 示例：stream.forEach(System.out::println)（打印每个元素）；\n - collect(Collector<T, A, R> collector)：将 Stream 结果收集为集合（如 List、Set、Map）或其他类型，是最常用的终止操作；\n 示例：\n java\n // 收集为List\n List<Integer> list = stream.collect(Collectors.toList());\n // 收集为Set\n Set<String> set = stream.collect(Collectors.toSet());\n // 按条件分组（如按奇偶分组）\n Map<Boolean, List<Integer>> groupMap = stream.collect(Collectors.groupingBy(n -> n % 2 == 0));\n \n - count()：返回 Stream 中元素的个数（long 类型）；\n 示例：long count = stream.filter(n -> n > 5).count()（统计大于 5 的元素个数）；\n - findFirst()/findAny()：获取第一个元素 / 任意一个元素，返回Optional<T>（避免空指针）；\n 示例：Optional<Integer> first = stream.findFirst()（获取第一个元素）；\n - allMatch(Predicate<T> predicate)/anyMatch(Predicate<T> predicate)/noneMatch(Predicate<T> predicate)：判断元素是否满足条件，返回 boolean；\n 示例：boolean allEven = stream.allMatch(n -> n % 2 == 0)（判断是否全为偶数）；\n - reduce(T identity, BinaryOperator<T> accumulator)：将元素累加 / 聚合为单个值（如求和、求最大值）；\n 示例：int sum = stream.reduce(0, (a, b) -> a + b)（求和，初始值为 0）。\n\n### 三、Stream 的执行流程（以链式调用为例）\n 以「过滤偶数→元素翻倍→收集为 List」为例，流程如下：\n1. 创建 Stream：从数据源（如集合）获取 Stream（list.stream()）；\n2. 添加中间操作：\n - 调用filter(n -> n % 2 == 0)：记录「过滤偶数」逻辑，返回新 Stream；\n - 调用map(n -> n * 2)：记录「元素翻倍」逻辑，返回新 Stream；\n （此时未处理任何数据，仅记录两个中间操作）；\n3. 触发终止操作：调用collect(Collectors.toList())，触发执行：\n - Stream 从数据源读取元素，依次执行「过滤偶数」→「元素翻倍」；\n - 将处理后的元素收集为 List 并返回；\n4. Stream 关闭：终止操作执行完毕后，Stream 不可再使用（若再次调用操作会抛异常）。\n\n### 四、并行 Stream 与串行 Stream 的区别 \n- 串行 Stream：list.stream()，单线程处理，适用于小数据量；\n- 并行 Stream：list.parallelStream()，多线程处理（默认使用 Fork/Join 框架，线程数为 CPU 核心数），适用于大数据量（可大幅提升效率）；\n- 注意事项：\n - 并行 Stream 处理时，需确保操作是「线程安全」的（如避免修改共享变量）；\n - 若数据量小，并行 Stream 的线程创建 / 销毁开销可能大于处理收益，反而效率更低。\n\n### 五、典型应用场景 \n- 数据过滤与转换（如从用户列表中筛选成年用户，提取用户名）；\n- 集合聚合计算（如求和、求平均值、分组统计）；\n- 大数据量批量处理（如日志分析、数据清洗，用并行 Stream 提升效率）。\n\n 示例（完整数据处理流程）：\njava\n// 数据源：用户列表\nList<User> userList = Arrays.asList(\n new User(1, \"张三\", 18),\n new User(2, \"李四\", 25),\n new User(3, \"王五\", 17),\n new User(4, \"赵六\", 30)\n);\n// Stream处理：筛选20岁以上用户→提取用户名→按字母排序→收集为List\nList<String> adultNames = userList.stream()\n .filter(user -> user.getAge() > 20) // 过滤20岁以上\n .map(User::getName) // 提取用户名（方法引用）\n .sorted() // 按自然顺序排序\n .collect(Collectors.toList());\nSystem.out.println(adultNames); // 输出：[李四, 赵六]\n",
+    "category": 6,
+    "difficulty": 1
+  },
+  {
+    "id": 1224,
+    "title": "JVM 中的 G1 收集器（Garbage-First）的工作原理是什么？有哪些核心特点？",
+    "answer": "G1（Garbage-First）收集器是 JDK 7 引入的面向服务器端应用的垃圾收集器，设计目标是在大堆内存（如 4GB 以上）场景下，兼顾高吞吐量和低延迟，是 JDK 9 及以上的默认 GC 收集器。其核心思想是「优先回收垃圾最多的区域」，工作原理和特点如下：\n\n### 一、G1 的内存布局（与传统分代的区别）\n- 传统分代布局：年轻代（Eden+Survivor）和老年代是连续的内存块，大小固定；\n- G1 的布局：\n - 堆内存被划分为多个大小相等的独立区域（Region）（默认大小 1MB~32MB，由堆大小决定，必须是 2 的幂）；\n - 每个 Region 可动态标记为 Eden 区、Survivor 区、老年代区，或巨型对象区（Humongous Region，存储大于 Region 一半的对象，直接放入老年代）；\n - 区域角色动态变化，无需连续，灵活适应不同代的内存需求。\n\n### 二、G1 的核心工作原理 \nG1 的垃圾回收过程分为「年轻代回收（Young GC）」和「混合回收（Mixed GC）」，必要时会触发 Full GC（但尽量避免）：\n\n#### 1. 年轻代回收（Young GC）\n- 触发条件：Eden 区满时触发；\n- 过程：\n 1. 标记 Eden 区和 Survivor 区的存活对象；\n 2. 将存活对象复制到新的 Survivor 区（或直接晋升到老年代，若年龄达标）；\n 3. 清空原 Eden 区和 Survivor 区，释放内存；\n- 特点：单线程或多线程并行执行（基于多线程收集器），暂停应用线程（STW，Stop-The-World）。\n\n#### 2. 混合回收（Mixed GC，G1 的核心）\n 当老年代内存占比达到「阈值（默认 45%）」时触发，同时回收年轻代和部分老年代 Region，步骤如下：\n\n##### （1）初始标记（Initial Mark，STW）\n- 标记 GC Roots 直接关联的存活对象（如栈引用、静态变量引用）；\n- 速度快，暂停时间短（仅标记根对象）。\n\n##### （2）并发标记（Concurrent Marking）\n- 从初始标记的对象出发，并发遍历整个对象图，标记所有存活对象；\n- 与应用线程并行执行，不暂停应用（几乎不影响吞吐量）；\n- 过程中会记录「SATB（Snapshot-At-The-Beginning）」快照，处理并发标记期间的对象引用变化（避免遗漏或误标）。\n\n##### （3）最终标记（Final Mark，STW）\n- 处理并发标记期间因应用线程操作产生的「漏标」对象（通过重新扫描线程的 Remembered Set 日志）；\n- 暂停时间短（仅处理少量日志）。\n\n##### （4）筛选回收（Live Data Counting and Evacuation，STW）\n- 计算每个 Region 的「垃圾占比」（垃圾空间 / 总空间）和「回收收益」（回收时间 / 回收空间）；\n- 优先选择回收收益最高的 Region（Garbage-First 名称由来），包括部分老年代 Region 和所有年轻代 Region；\n- 通过复制算法将选中 Region 的存活对象复制到新 Region（压缩内存，消除碎片）；\n- 多线程并行执行，暂停应用线程，暂停时间可通过参数控制（-XX:MaxGCPauseMillis，默认 200ms）。\n\n#### 3. Full GC（尽量避免）\n 当混合回收无法跟上内存分配速度（如内存碎片化严重、巨型对象分配失败）时触发，采用标记 - 整理算法，STW 时间长，性能差。G1 通过优化混合回收尽量避免 Full GC。\n\n### 三、G1 的核心特点 \n1. 兼顾吞吐量和延迟：\n - 通过-XX:MaxGCPauseMillis设置目标暂停时间（如 100ms），G1 会动态调整回收的 Region 数量，尽量满足目标；\n - 并发标记阶段不暂停应用，保证高吞吐量。\n2. 内存碎片少：\n - 筛选回收阶段采用复制算法，将存活对象集中到新 Region，天然压缩内存，减少碎片（优于 CMS 的标记 - 清除算法）。\n3. 灵活的内存布局：\n - Region 角色动态变化，无需预设年轻代和老年代大小，适应不同应用的内存需求（如短期对象多或长期对象多的场景）。\n4. 适合大堆内存：\n - 堆内存越大（如 10GB 以上），G1 的优势越明显（可针对性回收高收益 Region，避免全堆扫描）。\n5. Remembered Set（记忆集）：\n - 每个 Region 维护一个 Remembered Set，记录其他 Region 对本 Region 对象的引用，避免 GC 时扫描全堆，提高效率。\n\n### 四、关键参数配置 \n- -XX:+UseG1GC：启用 G1 收集器；\n- -XX:MaxGCPauseMillis=100：设置目标最大 GC 暂停时间（默认 200ms）；\n- -XX:G1HeapRegionSize=n：设置 Region 大小（1MB~32MB，必须是 2 的幂，默认根据堆大小自动计算）；\n- -XX:InitiatingHeapOccupancyPercent=45：老年代占比达到该值时触发混合回收（默认 45%）。\n\n### 五、适用场景 \n- 堆内存较大（4GB 以上）的应用（如服务器端服务、大数据处理）；\n- 对 GC 暂停时间敏感（要求低延迟，如 100ms 以内）且需要高吞吐量的应用；\n- 替代 CMS 收集器（解决 CMS 的内存碎片和 CPU 占用高问题）。\n\n 相比传统收集器（如 Parallel GC、CMS），G1 通过区域化、优先级回收和动态调整机制，在大内存场景下实现了更好的性能平衡，是现代 Java 应用的首选 GC 收集器之一。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1236,
+    "title": "JVM 中的 CMS 收集器（Concurrent Mark Sweep）的工作原理是什么？有哪些优缺点？",
+    "answer": "CMS（Concurrent Mark Sweep）收集器是一种以「最短回收停顿时间」为目标的垃圾收集器，主要针对老年代回收，采用「标记 - 清除」算法，适合对延迟敏感的应用（如 Web 服务器）。其工作原理和优缺点如下：\n\n### 一、CMS 的核心工作原理 \nCMS 主要处理老年代垃圾回收，过程分为 4 个阶段，其中 2 个阶段需要 STW（Stop-The-World）：\n\n#### 1. 初始标记（Initial Mark，STW）\n- 标记 GC Roots 直接关联的老年代对象（如年轻代引用到老年代的对象、静态变量引用的对象）；\n- 仅标记直接关联对象，速度快，停顿时间短（通常毫秒级）。\n\n#### 2. 并发标记（Concurrent Mark）\n- 从初始标记的对象出发，并发遍历老年代的对象图，标记所有存活对象；\n- 与应用线程并行执行，不暂停用户线程，几乎不影响应用响应时间；\n- 缺点：并发过程中，应用线程可能修改对象引用关系，导致部分对象漏标或误标。\n\n#### 3. 重新标记（Remark，STW）\n- 修正并发标记期间因应用线程操作导致的标记错误（如对象被回收或新创建）；\n- 采用「增量更新」机制记录并发期间的引用变化，重新扫描这些对象；\n- 停顿时间比初始标记长，但远短于 Full GC。\n\n#### 4. 并发清除（Concurrent Sweep）\n- 清除所有未被标记的对象（垃圾），释放内存；\n- 与应用线程并行执行，不暂停用户线程；\n- 采用「标记 - 清除」算法，不压缩内存，会产生内存碎片。\n\n### 二、CMS 的核心特点 \n1. 低延迟：大部分工作与应用线程并发执行，STW 时间短（主要在初始标记和重新标记阶段）；\n2. 并发执行：标记和清除阶段不暂停应用，适合对响应时间敏感的场景；\n3. 老年代优先：主要针对老年代回收，年轻代通常搭配 ParNew 收集器（并行年轻代回收）。\n\n### 三、CMS 的缺点 \n1. 内存碎片：采用「标记 - 清除」算法，不压缩内存，长期运行会产生大量碎片，可能导致大对象无法分配内存，触发 Full GC；\n2. CPU 资源敏感：并发阶段需要占用 CPU 资源（默认启动的回收线程数为 (CPU 核心数 + 3) / 4），在 CPU 核心少的环境中（如 2 核），可能影响应用吞吐量；\n3. 无法处理浮动垃圾：并发清除阶段，应用线程新产生的垃圾（浮动垃圾）无法被本次回收处理，需预留部分内存供并发阶段使用，若预留不足会触发「Concurrent Mode Failure」，导致 JVM 临时启用 Serial Old 收集器进行 Full GC，停顿时间变长；\n4. 年轻代依赖 ParNew：CMS 本身不处理年轻代，需搭配 ParNew 收集器，而 ParNew 在单 CPU 环境下性能不佳。\n\n### 四、关键参数配置 \n- -XX:+UseConcMarkSweepGC：启用 CMS 收集器；\n- -XX:ConcGCThreads：设置并发回收线程数（默认 (CPU 核心数 + 3)/4）；\n- -XX:CMSInitiatingOccupancyFraction：老年代占用率达到该值时触发 CMS 回收（默认 68%，可根据业务调整）；\n- -XX:+UseCMSCompactAtFullCollection：Full GC 时进行内存压缩（解决碎片问题，默认开启）；\n- -XX:CMSFullGCsBeforeCompaction：设置多少次 Full GC 后进行一次压缩（默认 0，即每次 Full GC 都压缩）。\n\n### 五、适用场景 \n- 对延迟敏感的应用（如 Web 服务、电商交易系统）；\n- 堆内存不太大（通常小于 8GB，避免并发标记时间过长）；\n- CPU 核心数较多（能承担并发回收的 CPU 开销）。\n\nCMS 是 JDK 5~8 中广泛使用的低延迟收集器，但因其内存碎片和 CPU 敏感问题，在 JDK 9 中被标记为 deprecated，推荐使用 G1 收集器替代。不过，理解 CMS 的工作原理仍对掌握垃圾回收机制有重要意义。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1237,
+    "title": "JVM 的类加载机制是什么？类加载的全过程包括哪些阶段？",
+    "answer": "JVM 的类加载机制是指将.class 文件中的字节码加载到内存，并对数据进行校验、转换解析和初始化，最终形成可被 JVM 直接使用的 Java 类型的过程。类加载由类加载器完成，整个过程严格按照顺序执行，分为以下 5 个阶段：\n\n### 一、类加载的全过程 \n#### 1. 加载（Loading）\n- 核心操作：\n 1. 通过类的全限定名（如java.lang.String）获取该类的二进制字节流（.class 文件）；\n 2. 将字节流所代表的静态存储结构转换为方法区的运行时数据结构；\n 3. 在内存中生成一个代表该类的java.lang.Class对象（作为方法区中该类数据的访问入口）。\n- 关键特点：\n - 字节流来源多样（本地文件、网络传输、动态生成如动态代理、数据库读取等）；\n - 类加载器在此阶段发挥作用，决定类的唯一性（相同全限定名的类，由不同类加载器加载则视为不同类）。\n\n#### 2. 验证（Verification）\n- 核心目的：确保.class 文件的字节流符合 JVM 规范，避免恶意或无效的字节流危害 JVM 安全。\n- 主要验证内容：\n 1. 文件格式验证：验证字节流是否符合.class 文件格式规范（如魔数 0xCAFEBABE、版本号是否兼容）；\n 2. 元数据验证：验证类的元数据信息（如是否有父类、是否继承了 final 类、字段和方法是否冲突）；\n 3. 字节码验证：验证方法体的字节码（如控制流是否合法、操作数栈与指令是否匹配、类型转换是否有效）；\n 4. 符号引用验证：验证常量池中的符号引用（如引用的类、方法、字段是否存在，访问权限是否合法）。\n- 优化：若确信代码安全，可通过-Xverify:none关闭验证以提高加载速度。\n\n#### 3. 准备（Preparation）\n- 核心操作：为类的静态变量（static 修饰）分配内存，并设置默认初始值（零值）。\n- 注意事项：\n - 仅分配静态变量内存，不包括实例变量（实例变量在对象实例化时分配在堆中）；\n - 默认初始值为对应类型的零值（如 int 为 0，boolean 为 false，引用类型为 null）；\n - 若静态变量被final修饰（常量），则在此阶段直接赋值为代码中指定的值（如public static final int VALUE = 10，准备阶段 VALUE 即被赋值为 10）。\n\n#### 4. 解析（Resolution）\n- 核心操作：将常量池中的符号引用转换为直接引用（内存地址）。\n- 关键概念：\n - 符号引用：以字符串形式描述目标（如类名、方法名、字段名，不依赖内存布局）；\n - 直接引用：指向目标的内存地址或句柄（与内存布局相关，可直接访问目标）。\n- 解析对象：类或接口、字段、类方法、接口方法、方法类型、方法句柄等。\n- 时机：不一定在准备阶段后立即执行，可延迟到首次使用时（如 JVM 为提高效率，可能在调用方法时才解析该方法的引用）。\n\n#### 5. 初始化（Initialization）\n- 核心操作：执行类的构造器<clinit>()方法，初始化静态变量和静态代码块。\n- <clinit>() 方法特点：\n 1. 由编译器自动收集类中所有静态变量的赋值语句和静态代码块（static {}）按顺序合并生成；\n 2. 父类的<clinit>()方法优先于子类执行（因此父类静态代码块先于子类执行）；\n 3. 接口的<clinit>()方法不执行父接口的<clinit>()（除非使用父接口的静态变量）；\n 4. JVM 保证<clinit>()方法在多线程环境下被同步加锁，避免并发初始化（如单例模式的静态内部类实现依赖此特性）。\n- 触发条件：只有当类被「主动使用」时才会触发初始化，包括：\n 1. 创建类的实例（如new Object()）；\n 2. 调用类的静态方法；\n 3. 访问类的静态变量（非 final 常量）；\n 4. 反射调用（如Class.forName(\"com.example.Test\")）；\n 5. 初始化子类时，父类未初始化则先初始化父类；\n 6. JVM 启动时被标明为启动类的类（如main方法所在类）。\n\n### 二、类加载机制的特点 \n1. 双亲委派模型：类加载器通过双亲委派机制加载类（先委托父加载器加载，父加载器无法加载时才自己加载），保证类的唯一性和安全性；\n2. 按需加载：类仅在被主动使用时才会被加载，而非一次性加载所有类；\n3. 阶段有序性：加载、验证、准备、初始化四个阶段按顺序执行，解析阶段可在初始化之后（动态绑定）。\n\n### 三、总结 \n 类加载机制是 JVM 执行 Java 程序的基础，通过加载、验证、准备、解析、初始化五个阶段将字节码转换为可执行的类。理解类加载过程有助于排查类冲突、类初始化顺序问题，以及设计灵活的类加载器（如热部署、模块化加载）。其中，初始化阶段的<clinit>()方法和双亲委派模型是类加载机制的核心要点。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1238,
+    "title": "JVM 的双亲委派模型是什么？它的工作原理和优势是什么？如何打破双亲委派模型？",
+    "answer": " 双亲委派模型（Parent Delegation Model）是 JVM 类加载器的一种工作机制，通过层级委派的方式加载类，确保类的唯一性和安全性。它是 Java 类加载机制的核心原则之一。\n\n### 一、类加载器的层级结构 \nJVM 默认提供三层类加载器，形成父子关系（逻辑上的继承，非 Java 类继承）：\n1. 启动类加载器（Bootstrap ClassLoader）：\n - 最顶层的类加载器，由 C++ 实现（非 Java 类），负责加载 JRE 核心类库（如rt.jar中的java.lang、java.util等包）；\n - 没有父加载器，加载路径由-Xbootclasspath参数指定；\n - 无法通过 Java 代码直接获取其实例（Class.getClassLoader()返回null）。\n\n2. 扩展类加载器（Extension ClassLoader）：\n - 由 Java 类sun.misc.Launcher$ExtClassLoader实现，父加载器为启动类加载器；\n - 负责加载 JRE 扩展目录（如jre/lib/ext或java.ext.dirs系统属性指定的目录）中的类。\n\n3. 应用程序类加载器（Application ClassLoader）：\n - 由 Java 类sun.misc.Launcher$AppClassLoader实现，父加载器为扩展类加载器；\n - 负责加载应用程序的类路径（classpath，包括用户自己编写的类和第三方库）；\n - 可通过ClassLoader.getSystemClassLoader()获取其实例，是默认的类加载器。\n\n4. 自定义类加载器：\n - 由用户继承java.lang.ClassLoader实现，可根据需求定制类加载逻辑（如加载加密类、网络类）；\n - 父加载器通常为应用程序类加载器。\n\n### 二、双亲委派模型的工作原理 \n1. 委派加载：当一个类加载器需要加载某个类时，首先将加载请求委派给其父加载器，依次向上传递，直到顶层的启动类加载器；\n2. 尝试加载：父加载器在自己的加载范围内尝试加载该类，若能加载则返回 Class 对象；\n3. 自身加载：若父加载器无法加载（未找到该类），则由当前类加载器自己加载。\n\n 简言之：「先找父加载器加载，父加载不了再自己加载」。\n\n#### 代码层面的实现（ClassLoader 的 loadClass 方法）：\njava\nprotected Class<?> loadClass(String name, boolean resolve) throws ClassNotFoundException { \n synchronized (getClassLoadingLock(name)) { \n // 1. 检查该类是否已被加载\n Class<?> c = findLoadedClass(name); \n if (c == null) { \n long t0 = System.nanoTime(); \n try { \n if (parent != null) { \n // 2. 父加载器不为空则委派父加载器加载\n c = parent.loadClass(name, false); \n } else { \n // 3. 父加载器为空（启动类加载器），尝试由启动类加载器加载\n c = findBootstrapClassOrNull(name); \n } \n } catch (ClassNotFoundException e) { \n // 父加载器无法加载\n } \n\n if (c == null) { \n // 4. 父加载器都无法加载，自己加载\n long t1 = System.nanoTime(); \n c = findClass(name); \n } \n } \n if (resolve) { \n resolveClass(c); \n } \n return c; \n } \n}\n\n\n### 三、双亲委派模型的优势 \n1. 保证类的唯一性：同一全限定名的类（如java.lang.String）只会被一个类加载器加载，避免类重复定义导致的混乱（如两个不同的String类会导致对象类型不兼容）；\n2. 保护核心类库安全：防止恶意代码篡改核心类（如自定义java.lang.String类，由于双亲委派，会优先由启动类加载器加载 JRE 中的String，而非恶意类）；\n3. 实现类的层级划分：核心类、扩展类、应用类由不同加载器加载，逻辑清晰，便于管理。\n\n### 四、打破双亲委派模型的场景与方法 \n 双亲委派模型并非强制规范，某些场景下需要打破它，常见情况：\n\n#### 1. 典型场景 \n- SPI 机制（Service Provider Interface）：如 JDBC 加载数据库驱动时，核心类java.sql.Driver由启动类加载器加载，但驱动实现类（如com.mysql.jdbc.Driver）在应用类路径，需由应用类加载器加载，此时核心类需反向调用应用类加载器（「线程上下文类加载器」实现）；\n- 热部署 / 模块热更新：如 OSGi 框架，需要同一类被不同类加载器加载以实现版本隔离和动态更新；\n- 自定义类加载逻辑：如加载加密类、从非标准路径加载类，需绕过双亲委派直接加载。\n\n#### 2. 打破方法 \n- 重写 loadClass 方法：跳过父加载器委派步骤，直接调用findClass方法加载（不推荐，可能破坏类唯一性）；\n- 使用线程上下文类加载器：通过Thread.setContextClassLoader()设置类加载器，核心类可通过该加载器加载应用类（如 JDBC 的实现）；\n- OSGi 的 BundleClassLoader：实现更灵活的加载策略，允许平级委派或自定义委派规则。\n\n### 五、总结 \n 双亲委派模型是 JVM 类加载的基础机制，通过层级委派保证类的唯一性和安全性，是 Java 核心类库安全的重要保障。尽管在 SPI、热部署等场景下需要打破该模型，但这是对特殊需求的适配，而非否定其价值。理解双亲委派模型有助于深入掌握类加载机制，解决类冲突、类加载失败等问题。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1254,
+    "title": "Java 中的 WeakReference、SoftReference 和 PhantomReference 有什么区别？各自的使用场景是什么？",
+    "answer": "Java 中的 WeakReference、SoftReference 和 PhantomReference 均为引用类型，主要区别在回收时机和用途。WeakReference：当对象仅被弱引用指向时，GC 会随时回收，不考虑内存是否充足，适用于缓存（如 WeakHashMap 存储临时数据）。SoftReference：对象仅被软引用指向时，GC 在内存不足时才会回收，适用于内存敏感的缓存（如图片缓存，尽量保留但内存不足时释放）。PhantomReference：虚引用不影响对象生命周期，必须配合 ReferenceQueue 使用，用于跟踪对象被回收的时机（如释放与对象关联的资源）。三者均需通过 get () 方法获取对象，其中 PhantomReference 的 get () 始终返回 null。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1255,
+    "title": "Java 中如何实现对象的深拷贝和浅拷贝？两者的区别是什么？",
+    "answer": "浅拷贝是指拷贝对象时，仅复制对象本身及基本类型字段，引用类型字段仍指向原对象的引用。实现方式：让类实现 Cloneable 接口并重写 clone () 方法（默认浅拷贝）。深拷贝是指拷贝对象时，不仅复制对象本身，还递归复制所有引用类型字段指向的对象。实现方式：1. 让引用类型字段也实现 Cloneable，在 clone () 中递归调用 clone ()；2. 通过序列化（如将对象写入流再读出）实现。区别：浅拷贝中，原对象和拷贝对象的引用字段共享同一份数据，修改会相互影响；深拷贝中，两者的引用字段指向不同对象，修改互不影响。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1256,
+    "title": "Java 中的 ThreadLocal 是什么？原理是什么？可能存在什么问题？",
+    "answer": "ThreadLocal 是 Java 中用于线程隔离的工具类，能为每个线程提供独立的变量副本，避免多线程共享变量的同步问题。原理：Thread 类内部有 ThreadLocalMap，以 ThreadLocal 实例为键，变量副本为值。当调用 ThreadLocal 的 set () 时，将变量存入当前线程的 ThreadLocalMap；get () 时从当前线程的 map 中获取。可能的问题：1. 内存泄漏：ThreadLocalMap 的 Entry 是弱引用（键），若 ThreadLocal 实例被回收，键为 null 但值仍存在，若线程长期存活（如线程池），值不会释放，导致泄漏。解决：使用后调用 remove () 清除值。2. 线程池环境下，线程复用可能导致变量跨任务污染，需在任务结束后清理。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1257,
+    "title": "Java 中的枚举（Enum）有什么特性？与普通类相比有哪些优势？",
+    "answer": "Java 枚举（Enum）是一种特殊类，用于定义固定数量的常量实例。特性：1. 枚举类默认继承 Enum，不能继承其他类，但可实现接口；2. 枚举常量是该类的实例，默认被 public static final 修饰；3. 枚举类的构造器默认为 private，不能被外部调用；4. 支持 switch 语句。与普通类相比的优势：1. 类型安全：枚举常量是唯一实例，避免传入无效值；2. 简洁性：无需手动维护常量，语法更清晰；3. 功能丰富：自带 values ()（获取所有常量）、ordinal ()（获取序号）等方法；4. 线程安全：枚举常量在类加载时初始化，天然线程安全。适用于表示固定集合（如季节、状态码）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1258,
+    "title": "JVM 的垃圾回收（GC）机制是什么？常见的垃圾收集算法有哪些？",
+    "answer": "JVM 的垃圾回收机制是自动回收不再被引用的对象所占用的内存，避免内存泄漏。核心步骤：1. 判定对象是否存活（如可达性分析，通过 GC Roots 对象遍历引用链，不可达对象为垃圾）；2. 回收垃圾对象占用的内存。常见垃圾收集算法：1. 标记 - 清除：先标记垃圾，再清除，会产生内存碎片；2. 标记 - 复制：将内存分为两块，存活对象复制到另一块，清除原块，无碎片但内存利用率低（如年轻代的 Eden 和 Survivor 区）；3. 标记 - 整理：标记后将存活对象向一端移动，再清除边界外内存，适用于老年代（无碎片，效率较低）。不同 GC 收集器（如 SerialGC、ParallelGC、G1）基于这些算法实现。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1259,
+    "title": "Java 中的工厂模式是什么？有哪几种实现方式？",
+    "answer": "工厂模式是创建型设计模式，用于封装对象的创建过程，使客户端无需知道具体类名，只需通过工厂获取实例。主要实现方式：1. 简单工厂模式：一个工厂类根据参数创建不同实例（如根据类型创建 Circle、Rectangle）；2. 工厂方法模式：每个产品对应一个工厂子类，父类定义抽象方法，子类实现具体创建逻辑；3. 抽象工厂模式：用于创建一系列相关产品，提供接口创建多个产品族中的产品（如创建不同品牌的电脑和手机）。优势：降低耦合，便于扩展新产品。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1260,
+    "title": "Java 中 LinkedList 和 ArrayList 的底层实现有何不同？如何选择？",
+    "answer": "ArrayList 底层基于动态数组实现，元素连续存储，支持随机访问（get (i) 效率高，O (1)），但增删非尾部元素时需移动数据（效率低，O (n)）。LinkedList 底层基于双向链表实现，元素分散存储，不支持随机访问（get (i) 效率低，O (n)），但增删元素只需修改指针（效率高，O (1)）。选择：频繁查询用 ArrayList；频繁增删（尤其中间位置）用 LinkedList；需频繁遍历两种性能相近。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1261,
+    "title": "Java 中的 CountDownLatch 是什么？如何使用？",
+    "answer": "CountDownLatch 是并发工具类，用于协调多个线程等待，让一个或多个线程等待其他线程完成后再执行。原理：初始化时指定计数器值，线程完成任务后调用 countDown () 减 1，等待线程调用 await () 阻塞，直到计数器为 0 才唤醒。使用步骤：1. 创建 CountDownLatch 实例（如 new CountDownLatch (3)）；2. 工作线程执行完任务后调用 countDown ()；3. 主线程调用 await () 等待所有工作线程完成。适用于：主线程等待子线程初始化完成、多个任务同步等场景。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1262,
+    "title": "JVM 中类的加载过程分为哪几步？各步骤的作用是什么？",
+    "answer": "JVM 类加载过程分为 5 步：1. 加载：通过类全限定名获取二进制字节流，将其转换为方法区的运行时数据结构，生成 Class 对象；2. 验证：确保字节流符合 JVM 规范（如文件格式、元数据、字节码、符号引用验证），防止恶意代码；3. 准备：为类变量（static）分配内存并设置默认值（如 int 为 0）；4. 解析：将常量池中的符号引用替换为直接引用（如类、方法、字段的内存地址）；5. 初始化：执行类构造器<clinit>() 方法（合并静态变量赋值和静态代码块）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1263,
+    "title": "Java 中缓冲流（BufferedInputStream/BufferedOutputStream）的作用是什么？",
+    "answer": "缓冲流是处理流，包装节点流（如 FileInputStream），通过内部缓冲区减少 IO 操作次数提升性能。原理：读取时先将数据读入缓冲区，后续读取直接从缓冲区获取；写入时先写入缓冲区，缓冲区满后再一次性写入底层设备。优势：减少与磁盘 / 网络的直接交互（IO 操作耗时），尤其适合频繁读写小数据。使用时需注意：调用 flush () 或 close () 确保缓冲区数据写入目标设备，避免数据丢失。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1264,
+    "title": "Java 中的接口（Interface）和抽象类（Abstract Class）有什么区别？",
+    "answer": "接口和抽象类均用于抽象设计，区别：1. 继承：类可实现多个接口，但只能继承一个抽象类；2. 方法：接口中方法默认 public abstract（JDK8 后可有 default/static 方法），抽象类可包含普通方法；3. 字段：接口字段默认 public static final，抽象类可包含任意字段；4. 设计：接口侧重行为规范（如 Comparable），抽象类侧重代码复用（如模板方法）。选择：需多继承时用接口；需复用代码时用抽象类。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1265,
+    "title": "Java 中的 AtomicInteger 是什么？如何保证原子性？",
+    "answer": "AtomicInteger 是 java.util.concurrent.atomic 包下的原子类，用于实现整数的原子操作（如自增、赋值），避免多线程下的竞态条件。原理：基于 CAS（Compare-And-Swap）操作，通过 Unsafe 类调用 CPU 底层指令，原子性地完成 “比较 - 更新” 操作（先比较当前值与预期值，一致则更新为新值，否则重试）。优势：比 synchronized 更轻量，性能更高。常用方法：getAndIncrement ()（原子自增）、compareAndSet (int expect, int update)（CAS 更新）等，适用于计数器、序列号生成等场景。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1266,
+    "title": "JVM 的堆内存分为哪几个区域？各区域的特点是什么？",
+    "answer": "JVM 堆内存一般分为：1. 年轻代：存放新创建的对象，分为 Eden 区和两个 Survivor 区（From、To），比例通常为 8:1:1。对象先在 Eden 创建，Minor GC 后存活对象移至 Survivor，多次存活后进入老年代；2. 老年代：存放存活时间长的对象（如缓存对象），空间较大，Major GC（Full GC）频率低，回收耗时；3. 永久代 / 元空间：JDK7 及前为永久代（存类信息等），JDK8 及后为元空间（使用本地内存），不属于堆但常与堆一起讨论。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1267,
+    "title": "Java 中的序列化（Serialization）是什么？如何实现？",
+    "answer": "序列化是将对象转换为字节流的过程，便于存储或网络传输；反序列化是将字节流恢复为对象的过程。实现方式：1. 让类实现 Serializable 接口（标记接口，无方法）；2. 用 ObjectOutputStream 的 writeObject () 序列化对象；3. 用 ObjectInputStream 的 readObject () 反序列化。注意：1. 静态字段不参与序列化；2. 可通过 transient 关键字排除字段；3. 建议显式声明 serialVersionUID（避免类修改后反序列化失败）。适用于：分布式通信、对象持久化等场景。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1268,
+    "title": "Java 中的观察者模式是什么？如何实现？",
+    "answer": "观察者模式是行为型设计模式，定义对象间的一对多依赖，当一个对象（主题）状态变化时，所有依赖它的对象（观察者）自动收到通知并更新。实现步骤：1. 定义主题接口（含注册、移除、通知观察者的方法）；2. 定义观察者接口（含更新方法）；3. 主题实现类维护观察者列表，状态变化时调用观察者的更新方法；4. 观察者实现类实现更新逻辑。JDK 中可通过 Observable 类和 Observer 接口简化实现。适用于：事件监听、消息订阅等场景（如 GUI 按钮点击事件）。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1269,
+    "title": "Java 中的反射（Reflection）是什么？有什么用途？",
+    "answer": "反射是指程序在运行时获取类的信息（如属性、方法、构造器）并操作其成员的能力。通过 java.lang.reflect 包实现，可动态创建对象、调用方法、访问私有成员。用途：框架开发（如 Spring 的 IOC）、动态代理、序列化等。但会破坏封装性，性能略低。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1270,
+    "title": "Java 中的 synchronized 关键字有几种用法？",
+    "answer": "synchronized 有三种用法：1. 修饰实例方法：锁为当前对象实例；2. 修饰静态方法：锁为当前类的 Class 对象；3. 修饰代码块：锁为括号中的对象（如 synchronized (obj)）。作用是保证同步块原子执行，解决多线程共享资源竞争问题。",
+    "category": 2,
+    "difficulty": 1
+  },
+  {
+    "id": 1271,
+    "title": "JVM 中常用的垃圾收集器有哪些？各有什么特点？",
+    "answer": "常用垃圾收集器：1. SerialGC：单线程收集，暂停时间长，适用于单线程环境；2. ParallelGC：多线程收集，注重吞吐量（运行用户代码时间占比）；3. CMS：并发标记清除，低延迟，适用于响应时间敏感场景，但 CPU 消耗高；4. G1：区域化分代式，兼顾吞吐量和延迟，适用于大堆内存。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1272,
+    "title": "Java 中的 TreeMap 和 HashMap 有什么区别？",
+    "answer": "TreeMap 基于红黑树实现，key 有序（自然排序或自定义 Comparator），查询 / 插入 / 删除复杂度 O (log n)，不允许 null 键；HashMap 基于哈希表实现，key 无序，查询 / 插入 / 删除平均 O (1)，允许 null 键 / 值。需排序用 TreeMap，追求性能用 HashMap。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1273,
+    "title": "Java 中的 Semaphore 是什么？如何使用？",
+    "answer": "Semaphore 是并发工具类，用于控制同时访问特定资源的线程数量。通过初始化许可数，线程获取许可（acquire ()）后访问资源，完成后释放许可（release ()）。适用于限流（如控制并发连接数）。若许可为 0，线程会阻塞直到有许可可用。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1274,
+    "title": "Java 中如何自定义异常？",
+    "answer": "自定义异常需继承 Exception（受检异常）或 RuntimeException（非受检异常）。步骤：1. 创建类继承对应父类；2. 定义构造方法（默认、带消息、带消息和 cause）。受检异常需显式处理，非受检异常可选择性处理。用于业务特定错误（如 UserNotFoundException）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1275,
+    "title": "JVM 的 -Xms 和 -Xmx 参数有什么作用？",
+    "answer": "-Xms 指定 JVM 堆内存初始大小，-Xmx 指定堆内存最大大小。通常将两者设为相同值，避免堆内存动态调整的性能开销。例如：-Xms2g -Xmx2g 表示初始和最大堆内存均为 2GB。合理设置可减少 GC 频率，提升程序稳定性。",
+    "category": 3,
+    "difficulty": 1
+  },
+  {
+    "id": 1276,
+    "title": "Java 中的迭代器（Iterator）是什么？有什么作用？",
+    "answer": "Iterator 是遍历集合的接口，提供 hasNext ()（是否有下一个元素）、next ()（获取下一个元素）、remove ()（移除当前元素）方法。作用：统一集合遍历方式，隔离集合内部实现（如 ArrayList 和 LinkedList 遍历方式一致）。使用时需注意：遍历中修改集合需用 iterator 的 remove ()，否则抛 ConcurrentModificationException。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1277,
+    "title": "Java 中的 CyclicBarrier 与 CountDownLatch 有什么区别？",
+    "answer": "两者均用于线程同步，区别：1. 功能：CyclicBarrier 让一组线程到达屏障后再一起继续执行，可重复使用；CountDownLatch 让线程等待其他线程完成，不可重复。2. 实现：CyclicBarrier 基于条件锁，CountDownLatch 基于 AQS。3. 场景：CyclicBarrier 适合同步阶段任务（如多线程分阶段计算）；CountDownLatch 适用于等待初始化完成。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1278,
+    "title": "JVM 中类加载器的双亲委派模型会被哪些场景打破？",
+    "answer": "双亲委派模型会被以下场景打破：1. SPI 机制（如 JDBC）：核心类需加载应用类路径的实现类，通过线程上下文类加载器；2. OSGi 框架：支持同一类被不同加载器加载，实现模块热部署；3. 自定义类加载器：重写 loadClass 方法跳过双亲委派（如 Tomcat 的 WebAppClassLoader）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1279,
+    "title": "Java 中的 HashSet 如何保证元素不重复？",
+    "answer": "HashSet 基于 HashMap 实现，元素存储在 HashMap 的 key 位置（value 为固定对象）。通过 equals () 和 hashCode () 保证不重复：添加元素时，先计算 hashCode () 找到桶位置，再用 equals () 比较桶中元素，两者均相等则视为重复，不添加；否则添加。需重写自定义类的 equals () 和 hashCode ()，确保逻辑一致。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1280,
+    "title": "Java 中的线程池有哪些核心参数？",
+    "answer": "线程池核心参数（ThreadPoolExecutor）：1. 核心线程数：长期存活的线程数；2. 最大线程数：允许的最大线程数；3. 空闲时间：非核心线程空闲后的存活时间；4. 时间单位：空闲时间的单位；5. 工作队列：存放待执行任务的队列；6. 线程工厂：创建线程的工厂；7. 拒绝策略：任务满时的处理策略（如丢弃、抛异常）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1281,
+    "title": "JVM 中什么是内存泄漏？常见原因有哪些？",
+    "answer": "内存泄漏指对象不再被使用但未被 GC 回收，导致内存占用持续增加。常见原因：1. 静态集合持有对象（如 static List 未清理）；2. 监听器未移除；3. 资源未关闭（如流、连接）；4. 线程局部变量（ThreadLocal）未 remove，线程池复用导致泄漏；5. 内部类持有外部类引用（如非静态内部类生命周期长于外部类）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1282,
+    "title": "Java 中的静态内部类和非静态内部类有什么区别？",
+    "answer": "区别：1. 访问外部类：非静态内部类可直接访问外部类的所有成员（包括私有），静态内部类只能访问外部类的静态成员；2. 实例化：非静态内部类需先有外部类实例（Outer o = new Outer (); Outer.Inner i = o.new Inner ()），静态内部类可直接实例化（Outer.Inner i = new Outer.Inner ()）；3. 生命周期：非静态内部类与外部类实例绑定，静态内部类独立。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1283,
+    "title": "Java 中的 ReentrantLock 与 synchronized 有什么区别？",
+    "answer": "区别：1. 灵活性：ReentrantLock 可手动获取 / 释放锁（try/finally），支持超时获取、中断获取；synchronized 自动释放，不支持超时和中断。2. 公平性：ReentrantLock 可设置公平锁（按请求顺序获取）；synchronized 是非公平的。3. 条件变量：ReentrantLock 通过 Condition 实现多条件等待；synchronized 依赖 Object 的 wait/notify。4. 性能：高并发下 ReentrantLock 性能更优。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1284,
+    "title": "JVM 中什么是方法区的永久代和元空间？有何区别？",
+    "answer": "永久代是 JDK7 及之前方法区的实现，使用 JVM 堆内存，大小固定（可通过 - XX:PermSize/-XX:MaxPermSize 设置），容易溢出。元空间是 JDK8 及之后取代永久代的实现，使用本地内存，大小受系统内存限制，默认无上限（可通过 - XX:MetaspaceSize/-XX:MaxMetaspaceSize 调整）。两者均存储类信息、常量等，元空间更灵活，减少 OOM 风险。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1285,
+    "title": "Java 中的 Arrays.asList () 方法有什么注意事项？",
+    "answer": "Arrays.asList () 将数组转为 List，注意：1. 返回的是固定大小的 List（Arrays 内部类），不支持 add/remove 操作（会抛 UnsupportedOperationException）；2. 底层依赖原数组，修改原数组会影响 List，反之亦然；3. 基本类型数组会被当作单个对象处理（如 int []→List<int []>），需用包装类数组（Integer []）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1286,
+    "title": "Java 中的 CompletableFuture 如何实现异步任务的串行执行？",
+    "answer": "CompletableFuture 通过链式方法实现串行执行：1. thenApply ()：接收前一个任务结果，返回新结果（有返回值）；2. thenAccept ()：消费前一个任务结果（无返回值）；3. thenRun ()：前一个任务完成后执行（无输入输出）；4. thenCompose ()：将前一个结果作为新 CompletableFuture 的输入，避免嵌套。例如：supplyAsync (()->1).thenApply (i->i*2).thenAccept (System.out::println)。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1287,
+    "title": "JVM 中什么是安全点（Safepoint）？作用是什么？",
+    "answer": "安全点是代码中 GC 可安全暂停线程的位置（如方法调用、循环结束、异常抛出等）。作用：1. GC 时让所有线程暂停在安全点，避免遍历引用链时对象状态变化；2. 确保线程状态稳定，便于 GC 收集器工作。线程到达安全点后会进入等待状态，GC 完成后恢复执行。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1288,
+    "title": "Java 中的单例模式有哪些实现方式？哪种最推荐？",
+    "answer": "单例模式实现方式：1. 饿汉式：类加载时初始化实例（线程安全，可能浪费资源）；2. 懒汉式（synchronized）：延迟初始化，同步方法保证安全（性能低）；3. 双重检查锁：同步代码块 + volatile（线程安全，高效）；4. 静态内部类：内部类加载时初始化（线程安全，延迟加载，推荐）；5. 枚举：天然防止反射和序列化破坏（最安全，推荐）。推荐静态内部类或枚举方式。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1289,
+    "title": "Java 8 中的 Lambda 表达式有什么特点？如何使用？",
+    "answer": "Lambda 表达式是 Java 8 引入的匿名函数，简化函数式接口的实现。特点：简洁、可传递，格式为 (参数)->{代码}。适用于函数式接口（仅含一个抽象方法的接口，如 Runnable、Comparator）。例如：(a,b)->a+b 表示接收两个参数并返回和。可简化集合遍历、线程创建等代码。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1290,
+    "title": "Java 中的 Stream API 主要用于什么场景？",
+    "answer": "Stream API 是 Java 8 用于处理集合的工具，支持链式操作（过滤、映射、聚合等），实现声明式数据处理。适用于：集合元素过滤（filter）、转换（map）、排序（sorted）、统计（count、sum）等场景。特点：惰性执行（中间操作不立即执行）、可并行处理（parallelStream ()），简化复杂集合操作代码。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1291,
+    "title": "JVM 中什么是 TLAB（Thread Local Allocation Buffer）？",
+    "answer": "TLAB 是 JVM 为每个线程在 Eden 区分配的私有缓冲区，用于快速分配对象。线程创建对象时先在自己的 TLAB 中分配，避免多线程竞争，提升分配效率。当 TLAB 不足时，会直接在 Eden 区（共享区域）分配。可通过 - XX:TLABSize 调整大小，默认开启。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1292,
+    "title": "Java 中的 ConcurrentHashMap 在 JDK 7 和 JDK 8 中有什么区别？",
+    "answer": "JDK 7 的 ConcurrentHashMap 采用分段锁（Segment），每个 Segment 是一个 HashMap，锁粒度为 Segment，支持并发写入不同 Segment；JDK 8 取消分段锁，采用 CAS+Synchronized，锁粒度为链表头 / 红黑树根节点，减少锁竞争，性能更优，且当链表长度超过 8 时转为红黑树。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1293,
+    "title": "Java 中的 try-with-resources 语句有什么作用？",
+    "answer": "try-with-resources 是 Java 7 引入的语法，用于自动关闭实现 AutoCloseable 接口的资源（如流、连接）。格式：try (资源声明){使用资源}，无需手动调用 close ()，资源会在语句结束后自动关闭，即使发生异常。简化代码，避免资源泄漏，推荐替代 try-finally。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1294,
+    "title": "Java 中的模板方法模式是什么？如何实现？",
+    "answer": "模板方法模式是行为型设计模式，定义算法骨架（抽象类的模板方法），将可变步骤延迟到子类实现。步骤：1. 抽象类定义模板方法（调用多个抽象方法）；2. 子类重写抽象方法实现具体步骤。优势：固定算法结构，复用不变部分。例如：Spring 的 AbstractApplicationContext 中的 refresh () 方法。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1295,
+    "title": "JVM 中 -XX:SurvivorRatio 参数的作用是什么？",
+    "answer": "-XX:SurvivorRatio 用于设置年轻代中 Eden 区与单个 Survivor 区的比例，默认值为 8（即 Eden:From:To=8:1:1）。例如：-XX:SurvivorRatio=4 表示 Eden 占 4 份，两个 Survivor 各占 1 份，总比例 4:1:1。调整该参数可优化年轻代对象分配和 GC 效率。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1296,
+    "title": "Java 中的 CopyOnWriteArrayList 有什么特点？适用于什么场景？",
+    "answer": "CopyOnWriteArrayList 是线程安全的 List，采用写时复制机制：修改操作（add/set）时复制底层数组，修改后替换原数组，读操作无锁。特点：读高效，写低效（复制数组开销大），迭代时不抛 ConcurrentModificationException。适用于读多写少的场景（如配置列表）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1297,
+    "title": "Java 中的 @FunctionalInterface 注解有什么作用？",
+    "answer": "@FunctionalInterface 是 Java 8 引入的注解，用于标记函数式接口（仅含一个抽象方法的接口）。编译器会校验该接口是否符合函数式接口规范（若有多个抽象方法则报错）。便于代码阅读，明确接口用途（可用于 Lambda 表达式），如 java.util.function.Predicate。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1298,
+    "title": "JVM 中什么是 GC Roots？哪些对象可作为 GC Roots？",
+    "answer": "GC Roots 是可达性分析中用于判定对象是否存活的起始点。可作为 GC Roots 的对象：1. 虚拟机栈中引用的对象（局部变量）；2. 方法区中类静态属性引用的对象；3. 方法区中常量引用的对象；4. 本地方法栈中 Native 方法引用的对象；5. 活跃线程对象。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1299,
+    "title": "Java 中的责任链模式是什么？如何实现？",
+    "answer": "责任链模式是行为型设计模式，将请求处理者组成链条，请求沿链条传递，直到被处理。实现：1. 定义处理者接口（含处理方法和设置下一个处理者的方法）；2. 具体处理者实现接口，若能处理则处理，否则传给下一个。适用于请求需多个对象处理的场景（如过滤器、拦截器）。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1300,
+    "title": "Java 中的 Thread.sleep () 和 Object.wait () 有什么区别？",
+    "answer": "区别：1. 锁释放：sleep () 不释放锁，wait () 释放锁；2. 使用场景：sleep () 用于暂停线程，wait () 用于线程间通信；3. 唤醒方式：sleep () 超时自动唤醒，wait () 需其他线程调用 notify ()/notifyAll () 或超时唤醒；4. 所属类：sleep () 是 Thread 的静态方法，wait () 是 Object 的方法。",
+    "category": 2,
+    "difficulty": 1
+  },
+  {
+    "id": 1301,
+    "title": "Java 中的 Optional 类有什么作用？",
+    "answer": "Optional 是 Java 8 引入的类，用于封装可能为 null 的值，避免 NullPointerException。提供 isPresent ()（是否有值）、get ()（获取值）、orElse ()（默认值）、ifPresent ()（消费值）等方法。鼓励显式处理 null 情况，使代码更健壮，如 Optional.ofNullable (obj).orElse (defaultObj)。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1302,
+    "title": "JVM 中什么是类的初始化时机？",
+    "answer": " 类的初始化（执行<clinit>() 方法）发生在以下情况：1. 首次创建类的实例（new、反射、序列化）；2. 调用类的静态方法；3. 访问类的静态字段（被 final 修饰且编译期确定的常量除外）；4. 初始化子类时，父类未初始化则先初始化父类；5. 虚拟机启动时，执行主类（含 main () 的类）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1303,
+    "title": "Java 中的 LinkedHashMap 有什么特点？",
+    "answer": "LinkedHashMap 继承 HashMap，底层用哈希表 + 双向链表实现，保留元素插入顺序或访问顺序（通过 accessOrder 参数控制）。特点：1. 迭代顺序与插入顺序一致（默认）；2. 可通过 removeEldestEntry () 实现 LRU（最近最少使用）缓存；3. 性能略低于 HashMap，因需维护链表。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1304,
+    "title": "Java 中的 Exchanger 是什么？如何使用？",
+    "answer": "Exchanger 是并发工具类，用于两个线程交换数据。线程调用 exchange () 方法时会阻塞，直到另一个线程也调用该方法，此时交换数据并继续执行。适用于数据交换场景（如生产者和消费者交换数据）。例如：线程 A 交换 “a”，线程 B 交换 “b”，交换后 A 得到 “b”，B 得到 “a”。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1305,
+    "title": "JVM 中什么是逃逸分析？有什么作用？",
+    "answer": "逃逸分析是 JVM 的优化技术，分析对象是否逃逸出方法（被外部引用）。若对象未逃逸（仅在方法内使用），可优化：1. 栈上分配（对象在栈上创建，避免 GC）；2. 标量替换（将对象拆分为基本类型，减少内存占用）；3. 同步消除（移除无竞争的同步锁）。默认开启，提升程序性能。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1306,
+    "title": "Java 中的适配器模式是什么？有哪几种形式？",
+    "answer": "适配器模式是结构型设计模式，将一个类的接口转换为客户端期望的另一个接口，使不兼容的类可协同工作。形式：1. 类适配器：通过继承源类并实现目标接口；2. 对象适配器：通过持有源类实例并实现目标接口（更灵活，推荐）。例如：Java 的 InputStreamReader（将 InputStream 适配为 Reader）。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1307,
+    "title": "Java 中的 Arrays.sort () 对不同数据类型采用什么排序算法？",
+    "answer": "Arrays.sort () 对不同类型采用不同算法：1. 基本类型（int、long 等）：双轴快速排序（Dual-Pivot QuickSort），效率高于传统快排；2. 对象类型：TimSort（归并排序的优化版，结合插入排序），保证稳定性；3. 小数组（长度 < 47）：插入排序（因小数据插入排序效率高）。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1308,
+    "title": "Java 中的 LockSupport 有什么作用？与 Object.wait () 相比有什么优势？",
+    "answer": "LockSupport 是并发工具类，提供 park ()（阻塞线程）和 unpark (Thread)（唤醒指定线程）方法。优势：1. 无需持有锁即可阻塞 / 唤醒；2. unpark () 可在 park () 前调用（预先授权），避免线程永久阻塞；3. 支持中断响应，但不抛 InterruptedException，需手动检查中断状态。是其他并发工具（如 ReentrantLock）的基础。",
+    "category": 2,
+    "difficulty": 3
+  },
+  {
+    "id": 1309,
+    "title": "Java 中的泛型擦除是什么？有什么影响？",
+    "answer": " 泛型擦除是 Java 泛型的实现机制，编译时会移除泛型类型信息，仅保留原始类型。影响：1. 运行时无法获取泛型参数类型（如 List<String>和 List<Integer>在运行时都是 List）；2. 不能用基本类型作为泛型参数（需用包装类）；3. 泛型数组创建受限。需通过反射获取泛型信息时，需借助 TypeToken 等工具。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1310,
+    "title": "Java 线程有哪些状态？状态之间如何转换？",
+    "answer": "Java 线程有 6 种状态：1. 新建（New）：刚创建未启动；2. 运行（Runnable）：包含就绪和运行中；3. 阻塞（Blocked）：等待同步锁；4. 等待（Waiting）：无超时等待（如 wait ()、join ()）；5. 超时等待（Timed Waiting）：有超时等待（如 sleep (100)）；6. 终止（Terminated）：执行完毕。转换：新建→运行（start ()）；运行→阻塞（抢锁失败）；阻塞→就绪（获锁）；运行→等待 / 超时等待（调用相应方法）；等待 / 超时等待→就绪（被唤醒或超时）；运行→终止（执行完毕）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1311,
+    "title": "JVM 中 -XX:NewRatio 参数的作用是什么？",
+    "answer": "-XX:NewRatio 用于设置老年代与年轻代的内存比例，默认值为 2（即老年代：年轻代 = 2:1）。例如：-XX:NewRatio=3 表示老年代占 3 份，年轻代占 1 份，总堆内存中年轻代占 1/4。调整该参数可根据应用对象存活特点优化内存分配（如长期存活对象多则调大老年代比例）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1312,
+    "title": "Java 中的装饰器模式是什么？有什么应用？",
+    "answer": "装饰器模式是结构型设计模式，动态给对象添加额外功能，不改变其原类结构。实现：装饰类与被装饰类实现同一接口，持有被装饰类实例，重写方法时增强功能并调用原方法。应用：Java IO 中的 BufferedInputStream（装饰 FileInputStream 增加缓冲）、InputStreamReader 等，灵活扩展功能。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1313,
+    "title": "Java 中的异常链是什么？如何使用？",
+    "answer": "异常链指将一个异常作为另一个异常的原因（cause），形成链式关联，便于追踪异常根源。使用：通过构造方法传入 cause（如 new RuntimeException (\"处理失败\", e)），或调用 initCause () 方法设置。适用于多层调用中，上层异常包装底层异常（如业务异常包装 IO 异常），保留完整堆栈信息。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1314,
+    "title": "Java 中的 ConcurrentLinkedQueue 有什么特点？",
+    "answer": "ConcurrentLinkedQueue 是线程安全的无界队列，基于链表实现，采用 CAS 操作保证并发安全，无锁机制。特点：1. 入队（offer ()）和出队（poll ()）操作无阻塞；2. 吞吐量高，适合高并发场景；3. 迭代器弱一致性（不抛出 ConcurrentModificationException）；4. 不允许 null 元素。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1315,
+    "title": "JVM 中什么是卡表（Card Table）？作用是什么？",
+    "answer": "卡表是 JVM 用于标记老年代中引用了年轻代对象的内存区域的一种数据结构（通常为字节数组）。每个元素对应老年代的一块区域（如 512 字节），若区域内有引用年轻代的对象，则标记为 “脏卡”。Minor GC 时，仅扫描 “脏卡” 对应的区域，减少跨代引用扫描范围，提升 GC 效率。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1316,
+    "title": "Java 中的原型模式是什么？如何实现？",
+    "answer": "原型模式是创建型设计模式，通过复制现有对象生成新对象，避免重复初始化。实现：1. 类实现 Cloneable 接口；2. 重写 clone () 方法（浅拷贝）；3. 如需深拷贝，在 clone () 中递归复制引用类型字段。适用于创建成本高的对象（如大数据对象），通过复制提升效率。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1317,
+    "title": "Java 中的 String.intern () 方法有什么作用？",
+    "answer": "String.intern () 用于将字符串放入字符串常量池：若常量池已存在该字符串，返回常量池中的引用；否则将当前字符串添加到常量池并返回其引用。JDK 7 后常量池移至堆中，调用 intern () 可减少重复字符串的内存占用，但过度使用可能增加常量池负担。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1318,
+    "title": "Java 中的 ThreadLocalRandom 与 Random 有什么区别？",
+    "answer": "区别：1. 线程安全：Random 通过 CAS 保证线程安全，多线程竞争时性能低；ThreadLocalRandom 为每个线程提供独立实例，无竞争，性能高。2. 使用方式：Random 需共享实例；ThreadLocalRandom 通过 current () 获取当前线程实例。3. 适用场景：ThreadLocalRandom 更适合高并发随机数生成（如多线程任务 ID 生成）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1319,
+    "title": "JVM 中什么是偏向锁？有什么作用？",
+    "answer": "偏向锁是 JVM 为减少无竞争同步开销的优化（Java 6 引入）。当锁首次被线程获取时，标记为偏向锁，记录线程 ID，后续该线程再获取锁时无需 CAS 操作，直接成功。适用于单线程重复获取锁的场景（如单线程操作同步集合），降低锁获取成本。竞争发生时升级为轻量级锁。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1320,
+    "title": "Java 中的桥接模式是什么？有什么应用？",
+    "answer": "桥接模式是结构型设计模式，将抽象与实现分离，使两者可独立变化。实现：抽象类持有实现接口的引用，抽象方法委托给实现类。应用：Java 的 AWT（抽象窗口工具包）中，Button（抽象）与不同平台的 ButtonPeer（实现）分离，支持跨平台扩展。",
+    "category": 4,
+    "difficulty": 3
+  },
+  {
+    "id": 1321,
+    "title": "Java 中的 instanceof 关键字有什么作用？与 Class.isInstance () 有什么区别？",
+    "answer": "instanceof 用于判断对象是否为某个类（或其子类、实现类）的实例，格式为 obj instanceof Class。Class.isInstance () 是方法，功能与 instanceof 类似（obj.getClass ().isInstance (Class)），但可动态传入 Class 对象（instanceof 的类名需编译期确定）。例如：obj instanceof String 等价于 String.class.isInstance (obj)。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1322,
+    "title": "Java 中的 Fork/Join 框架是什么？适用于什么场景？",
+    "answer": "Fork/Join 框架是 Java 7 引入的并行计算框架，基于分治思想：将大任务拆分（fork）为小任务，并行执行后合并（join）结果。核心类：ForkJoinPool（线程池）、RecursiveTask（有返回值任务）、RecursiveAction（无返回值任务）。适用于计算密集型任务（如大数组求和、排序），充分利用多核 CPU。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1323,
+    "title": "JVM 中 -XX:MaxTenuringThreshold 参数的作用是什么？",
+    "answer": "-XX:MaxTenuringThreshold 用于设置对象在年轻代 Survivor 区的最大存活次数（晋升阈值），默认值为 15（JDK 8）。对象每经历一次 Minor GC 存活后，年龄加 1，达到该阈值则晋升到老年代。调小该值可让对象更早进入老年代，调大则延长在年轻代的时间，需根据对象生命周期调整。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1324,
+    "title": "Java 中的备忘录模式是什么？如何实现？",
+    "answer": "备忘录模式是行为型设计模式，用于捕获对象内部状态并保存，以便后续恢复。实现：1. 原发器（Originator）创建备忘录（Memento）存储自身状态；2. 负责人（Caretaker）保存备忘录，不访问其内容。适用于需要撤销操作的场景（如文本编辑器的撤销功能、游戏存档）。",
+    "category": 4,
+    "difficulty": 3
+  },
+  {
+    "id": 1325,
+    "title": "Java 中的 BigDecimal 如何避免精度丢失？",
+    "answer": "BigDecimal 用于高精度小数计算，避免 float/double 的精度丢失。使用：1. 用字符串构造（如 new BigDecimal (\"0.1\")，而非 new BigDecimal (0.1)）；2. 运算时指定舍入模式（如 add ()、multiply () 后用 setScale (2, RoundingMode.HALF_UP)）；3. 比较用 compareTo ()（而非 equals ()，后者考虑精度）。适用于货币计算等对精度敏感的场景。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1326,
+    "title": "Java 中的 ReadWriteLock 有什么作用？",
+    "answer": "ReadWriteLock 是读写锁接口，维护一对锁（读锁、写锁）：多个线程可同时获取读锁（共享），但写锁为独占（仅一个线程可获取，且读写互斥）。适用于读多写少场景（如缓存），提升并发读性能。ReentrantReadWriteLock 是其实现类，支持可重入。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1327,
+    "title": "JVM 中什么是轻量级锁？与重量级锁有什么区别？",
+    "answer": "轻量级锁是 JVM 锁优化的一种，当偏向锁升级后使用：线程在栈帧中创建锁记录，用 CAS 将对象头的锁指针指向锁记录，成功则获锁。区别：轻量级锁基于 CAS 操作，无内核态切换；重量级锁依赖操作系统互斥量，需内核态切换，性能低。竞争激烈时轻量级锁升级为重量级锁。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1328,
+    "title": "Java 中的状态模式是什么？有什么应用？",
+    "answer": "状态模式是行为型设计模式，将对象的状态封装为独立类，使对象在不同状态下表现出不同行为。实现：1. 定义状态接口；2. 具体状态类实现接口；3. 环境类持有当前状态，委托状态类处理行为。应用：订单状态流转（待支付→已支付→已发货）、线程状态转换等，避免大量 if-else 判断。",
+    "category": 4,
+    "difficulty": 3
+  },
+  {
+    "id": 1329,
+    "title": "Java 中的 Arrays.binarySearch () 方法有什么注意事项？",
+    "answer": "Arrays.binarySearch () 用于在有序数组中二分查找元素，注意：1. 数组必须有序（升序），否则结果不确定；2. 找到元素返回索引，未找到返回 “-(插入点)-1”（插入点为元素应插入的位置）；3. 对于对象数组，需保证元素实现 Comparable 或传入 Comparator，且与排序规则一致。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1330,
+    "title": "Java 中的 CompletionService 是什么？有什么作用？",
+    "answer": "CompletionService 用于管理异步任务的执行结果，将 Executor 和 BlockingQueue 结合，任务完成后结果自动进入队列。作用：1. 按任务完成顺序获取结果（而非提交顺序）；2. 简化异步任务结果处理。使用：通过 ExecutorCompletionService 实现，submit () 提交任务，take ()/poll () 获取结果。适用于需要优先处理先完成任务的场景。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1331,
+    "title": "JVM 中什么是直接内存？有什么特点？",
+    "answer": "直接内存是 Java 堆外的内存，通过 DirectByteBuffer 分配，不受 JVM 堆大小限制（受系统内存限制）。特点：1. 分配 / 回收成本高，但 IO 操作效率高（减少堆内存与 native 内存的复制）；2. 不属于 GC 管理，但 DirectByteBuffer 被回收时会触发其清理；3. 可能导致 OutOfMemoryError（需通过 - XX:MaxDirectMemorySize 限制）。适用于频繁 IO 操作（如 NIO 网络编程）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1332,
+    "title": "Java 中的命令模式是什么？如何实现？",
+    "answer": "命令模式是行为型设计模式，将请求封装为对象，使请求发送者与接收者解耦。实现：1. 命令接口（含 execute () 方法）；2. 具体命令类实现接口，持有接收者并调用其方法；3. 调用者持有命令对象，通过调用 execute () 触发请求。应用：GUI 按钮点击（按钮为调用者，命令封装具体操作）、事务回滚等。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1333,
+    "title": "Java 中的 ClassLoader 有哪些类型？各自的职责是什么？",
+    "answer": "Java 类加载器类型及职责：1. 启动类加载器（Bootstrap）：加载 JRE 核心类（如 rt.jar），由 C++ 实现；2. 扩展类加载器（Extension）：加载 JRE 扩展目录（ext）中的类；3. 应用程序类加载器（App）：加载类路径（classpath）下的类；4. 自定义类加载器：继承 ClassLoader，加载特定路径的类（如加密类、网络类）。遵循双亲委派模型。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1334,
+    "title": "Java 中的 Thread.interrupt () 方法有什么作用？如何正确处理线程中断？",
+    "answer": "Thread.interrupt () 用于中断线程：设置线程的中断标志，不直接终止线程。处理方式：1. 线程阻塞时（如 sleep ()、wait ()），会抛出 InterruptedException，清除中断标志，需捕获并处理（如重新设置标志）；2. 非阻塞时，需通过 isInterrupted () 检查标志，主动退出。正确处理：响应中断，避免线程无法终止。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1335,
+    "title": "JVM 中什么是 GC 日志？如何开启？",
+    "answer": "GC 日志是 JVM 输出的垃圾回收详细信息（如时间、类型、耗时、内存变化）。开启参数：-XX:+PrintGCDetails -XX:+PrintGCDateStamps -Xloggc:gc.log。日志包含 GC 类型（Minor/Major）、各区域内存变化、耗时等，用于分析 GC 性能、调优 JVM 参数（如堆大小、收集器选择）。",
+    "category": 3,
+    "difficulty": 1
+  },
+  {
+    "id": 1336,
+    "title": "Java 中的访问者模式是什么？有什么应用？",
+    "answer": "访问者模式是行为型设计模式，分离对象的数据结构与操作，使操作可独立扩展。实现：1. 元素接口含 accept (Visitor) 方法；2. 访问者接口含对每个元素的访问方法；3. 元素实现类调用访问者的对应方法。应用：Java 编译器的语法树分析、集合的迭代器操作（不同访问者实现不同处理逻辑）。",
+    "category": 4,
+    "difficulty": 3
+  },
+  {
+    "id": 1337,
+    "title": "Java 中的 System.arraycopy () 方法有什么特点？",
+    "answer": "System.arraycopy () 是本地方法，用于数组复制，特点：1. 性能高（比 for 循环快）；2. 支持同类型数组或子类型数组复制；3. 可指定源数组、源起始位置、目标数组、目标起始位置、复制长度；4. 若数组为引用类型，复制的是引用（浅拷贝）。常见于集合内部实现（如 ArrayList 的扩容）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1338,
+    "title": "Java 中的 ScheduledExecutorService 有什么作用？",
+    "answer": "ScheduledExecutorService 是线程池接口，用于调度延迟任务或周期性任务，替代 Timer（线程安全、功能更全）。方法：1. schedule ()：延迟后执行一次；2. scheduleAtFixedRate ()：按固定频率执行；3. scheduleWithFixedDelay ()：按固定延迟（上一次结束到下一次开始）执行。适用于定时任务（如心跳检测、缓存清理）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1339,
+    "title": "JVM 中什么是 Minor GC、Major GC 和 Full GC？",
+    "answer": "Minor GC：回收年轻代（Eden+Survivor）的垃圾，频率高，耗时短；Major GC：主要回收老年代的垃圾，频率低，耗时长；Full GC：回收整个堆内存（年轻代 + 老年代），通常伴随 Major GC，会暂停所有用户线程（STW），影响性能。触发原因：Minor GC 因 Eden 区满；Major GC/Full GC 因老年代满、元空间满或显式调用 System.gc ()。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1340,
+    "title": "Java 中的中介者模式是什么？有什么应用？",
+    "answer": "中介者模式是行为型设计模式，定义中介者对象协调多个同事对象的交互，减少同事间的直接依赖。实现：1. 中介者接口定义协调方法；2. 具体中介者持有所有同事引用，实现协调逻辑；3. 同事对象通过中介者交互。应用：MVC 模式中的 Controller（中介者，协调 Model 和 View）、聊天室系统（服务器为中介者）。",
+    "category": 4,
+    "difficulty": 3
+  },
+  {
+    "id": 1341,
+    "title": "Java 中的可变参数（varargs）有什么使用规则？",
+    "answer": "可变参数（如 void method (String... args)）允许方法接收任意数量的同一类型参数，规则：1. 一个方法只能有一个可变参数；2. 可变参数必须是方法的最后一个参数；3. 调用时可传入 0 个、1 个或多个参数，或数组；4. 内部处理为数组（args 是数组引用）。适用于参数数量不确定的场景（如 String.format ()）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1342,
+    "title": "Java 中的 AtomicStampedReference 解决了什么问题？",
+    "answer": "AtomicStampedReference 解决了 CAS 的 ABA 问题（一个值从 A→B→A，CAS 认为未变）。它将值与版本号（stamp）绑定，更新时需同时检查值和版本号，只有两者都匹配才更新，并递增版本号。适用于可能发生 ABA 问题的场景（如链表节点操作），确保操作的正确性。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1343,
+    "title": "JVM 中什么是方法内联？有什么作用？",
+    "answer": "方法内联是 JIT 编译器的优化技术，将被调用方法的代码嵌入到调用者方法中，消除方法调用开销（如栈帧创建、参数传递）。作用：1. 减少方法调用次数，提升执行效率；2. 为其他优化（如常量传播）创造条件。默认开启，可通过 - XX:MaxInlineLevel 调整内联深度，适用于频繁调用的小方法。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1344,
+    "title": "Java 中的迭代器模式与集合遍历有什么关系？",
+    "answer": "迭代器模式是行为型设计模式，为集合提供统一遍历接口，隐藏集合内部实现。Java 集合框架通过 Iterator 接口实现该模式：1. 集合类实现 Iterable 接口，提供 iterator () 方法返回迭代器；2. 迭代器实现 hasNext ()、next () 等方法。关系：迭代器模式是集合遍历的标准实现方式，使客户端可遍历不同集合（如 ArrayList、HashSet）而无需了解其内部结构。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1345,
+    "title": "Java 中的 EnumSet 有什么特点？",
+    "answer": "EnumSet 是专门存储枚举类型的 Set，特点：1. 元素必须是同一枚举类的实例；2. 基于位向量实现，内存占用小，效率高（add、remove、contains 操作都是位运算）；3. 有序（按枚举常量定义顺序）；4. 非线程安全；5. 通过 of ()、allOf () 等静态方法创建，不允许 null 元素。适用于枚举类型的集合操作。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1346,
+    "title": "Java 中的 ThreadGroup 有什么作用？",
+    "answer": "ThreadGroup 用于管理一组线程，可对线程进行批量操作（如设置优先级、中断所有线程）。每个线程属于一个线程组（默认父线程的组），线程组可嵌套。作用：1. 组织线程，便于管理；2. 统一设置线程属性；3. 捕获组内未处理的异常（重写 uncaughtException ()）。但功能有限，现代编程中多被线程池替代。",
+    "category": 2,
+    "difficulty": 1
+  },
+  {
+    "id": 1347,
+    "title": "JVM 中什么是常量池？分为哪几种？",
+    "answer": "常量池用于存储编译期生成的字面量和符号引用。分类：1. Class 文件常量池：存在于.class 文件中，含字符串、类 / 方法引用等；2. 运行时常量池：Class 文件常量池加载到内存后的表现形式，支持动态常量（如 String.intern () 添加的字符串）；3. 字符串常量池：专门存储字符串常量，JDK 7 后移至堆中，减少永久代压力。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1348,
+    "title": "Java 中的组合模式是什么？有什么应用？",
+    "answer": "组合模式是结构型设计模式，将对象组合成树形结构，统一处理单个对象和组合对象。实现：1. 抽象组件接口；2. 叶子节点（单个对象）和容器节点（组合对象，含子组件）实现接口。应用：文件系统（文件和文件夹都是 FileSystemComponent）、GUI 组件树（按钮和面板都是 Component），简化层级结构的操作。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1349,
+    "title": "Java 中的 Math.random () 方法生成的随机数范围是什么？",
+    "answer": "Math.random () 生成的是 [0.0, 1.0) 范围内的 double 类型随机数，即大于等于 0.0 且小于 1.0。若需其他范围的整数，可进行转换，例如：生成 [1, 10] 的整数：int num = (int)(Math.random () * 10) + 1;。该方法线程安全，但高并发下性能不如 ThreadLocalRandom。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1350,
+    "title": "Java 中的 Lock 接口与 synchronized 相比有哪些扩展功能？",
+    "answer": "Lock 接口相比 synchronized 的扩展功能：1. 尝试非阻塞获取锁（tryLock ()）；2. 可中断获取锁（lockInterruptibly ()）；3. 超时获取锁（tryLock (long time, TimeUnit unit)）；4. 可实现公平锁；5. 支持多个条件变量（Condition），实现更灵活的等待 / 唤醒；6. 可查询锁状态。但需手动释放锁（try-finally 中调用 unlock ()）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1351,
+    "title": "JVM 中什么是 OOM（OutOfMemoryError）？常见的 OOM 类型有哪些？",
+    "answer": "OOM 是内存溢出错误，当 JVM 无法分配所需内存时抛出。常见类型：1. Java heap space（堆内存不足，对象无法分配）；2. PermGen space/Metaspace（永久代 / 元空间不足，类信息过多）；3. StackOverflowError（栈溢出，方法调用层级过深）；4. Requested array size exceeds VM limit（数组过大）；5. Native memory allocation failed（本地内存不足，如直接内存）。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1352,
+    "title": "Java 中的享元模式是什么？有什么应用？",
+    "answer": "享元模式是结构型设计模式，通过共享细粒度对象减少内存占用。实现：1. 享元工厂管理共享对象，避免重复创建；2. 区分内部状态（可共享）和外部状态（不可共享，由客户端传入）。应用：Java 的 Integer 缓存（-128~127）、String 常量池、数据库连接池（共享连接对象），适用于大量相似对象的场景。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1353,
+    "title": "Java 中的 try-catch-finally 中，finally 块一定会执行吗？",
+    "answer": "finally 块通常在 try/catch 之后执行，但以下情况不会执行：1. 虚拟机退出（如 System.exit (0)）；2. 线程死亡；3. 关闭 CPU。其他情况（如 try/catch 中 return、throw 异常）finally 都会执行，且 finally 中的 return 会覆盖 try/catch 中的返回值。常用于释放资源（如关闭流）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1354,
+    "title": "Java 中的 BlockingQueue 有哪些实现类？各有什么特点？",
+    "answer": "BlockingQueue 的实现类及特点：1. ArrayBlockingQueue：基于数组的有界队列，FIFO，构造时指定容量；2. LinkedBlockingQueue：基于链表的可选有界队列，默认容量 Integer.MAX_VALUE；3. PriorityBlockingQueue：无界优先级队列，元素需可比较；4. SynchronousQueue：无缓冲队列，put () 需等待 take ()；5. DelayQueue：元素需实现 Delayed，仅延迟到期后可取出。均为线程安全，适用于生产者 - 消费者模式。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1355,
+    "title": "JVM 中什么是 JIT 编译器？有什么作用？",
+    "answer": "JIT（即时编译器）是 JVM 的组件，将热点代码（频繁执行的代码）从字节码编译为本地机器码。作用：1. 提升代码执行效率（本地码比解释执行快）；2. 进行优化（如方法内联、循环展开）；3. 平衡解释执行（启动快）和编译执行（运行快）的优势。默认开启，可通过 - XX:+PrintCompilation 查看编译信息。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1356,
+    "title": "Java 中的代理模式有哪几种？各有什么特点？",
+    "answer": "代理模式有三种：1. 静态代理：编译期生成代理类，实现与目标类相同的接口，显式持有目标对象，简单但不灵活；2. JDK 动态代理：运行时通过 Proxy 生成代理类，仅代理接口，基于反射实现，无需预编译；3. CGLIB 动态代理：运行时生成目标类的子类作为代理，可代理类和接口，基于字节码增强，性能较好。应用：AOP（如 Spring 的事务管理）。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1357,
+    "title": "Java 中的 LocalDate、LocalTime 和 LocalDateTime 有什么特点？",
+    "answer": "Java 8 引入的日期时间类，特点：1. 不可变（线程安全），替代 Date 和 Calendar（可变、线程不安全）；2. LocalDate：仅含日期（年 / 月 / 日）；3. LocalTime：仅含时间（时 / 分 / 秒）；4. LocalDateTime：含日期和时间；5. 提供丰富的方法（如 plusDays ()、minusMonths ()）操作日期时间，无需考虑时区（默认本地时区）。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1358,
+    "title": "Java 中的 ThreadPoolExecutor 的拒绝策略有哪些？",
+    "answer": "ThreadPoolExecutor 的拒绝策略（当任务队列满且线程数达最大值时）：1. AbortPolicy：抛 RejectedExecutionException（默认）；2. CallerRunsPolicy：由提交任务的线程执行任务；3. DiscardPolicy：直接丢弃任务；4. DiscardOldestPolicy：丢弃队列中最旧的任务，再提交新任务。可自定义拒绝策略（实现 RejectedExecutionHandler）。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1359,
+    "title": "Java 8 中 Stream 的 collect () 方法有什么作用？常用的收集器有哪些？",
+    "answer": "Java 8 Stream 的 collect () 方法是终止操作，用于将流中的元素收集到集合、数组或其他数据结构中，也可用于聚合计算（如求和、分组）。其核心是通过 Collector 接口定义收集规则，常见实现由 Collectors 工具类提供。\n\n 常用收集器包括：\n1. 转集合：toList ()（转为 List）、toSet ()（转为 Set）、toCollection (ArrayList::new)（指定具体集合类型）；\n2. 聚合：counting ()（计数）、summingInt (Integer::intValue)（求和）、averagingInt (Integer::intValue)（求平均值）、maxBy (Comparator.naturalOrder ())（最大值）；\n3. 分组：groupingBy (User::getRole)（按角色分组，结果为 Map<Role, List<User>>）、groupingBy (User::getRole, counting ())（分组后统计数量）；\n4. 分区：partitioningBy (User::isActive)（按布尔条件分区，结果为 Map<Boolean, List<User>>）；\n5. 字符串拼接：joining (\", \")（将元素拼接为字符串，可指定分隔符、前缀、后缀）；\n6. 归约：reducing (0, Integer::sum)（自定义归约操作）。\n\ncollect () 方法还支持自定义 Collector，通过实现 Collector 接口的 supplier（提供容器）、accumulator（累加元素）、combiner（合并容器，并行流用）、finisher（最终转换）等方法，实现复杂收集逻辑。例如，收集元素到不可变集合：Collectors.collectingAndThen (Collectors.toList (), Collections::unmodifiableList)。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1360,
+    "title": "Java 中的 CompletableFuture 如何实现多个异步任务的并行组合？",
+    "answer": "CompletableFuture 提供了多种方法实现多个异步任务的并行组合，核心是通过 allOf () 和 anyOf () 处理多个任务的结果，避免嵌套回调。\n\n1. allOf ()：等待所有任务完成后执行后续操作，返回 CompletableFuture<Void>，需手动获取每个任务的结果。\n 示例：\nCompletableFuture<String> task1 = CompletableFuture.supplyAsync (() -> \"结果1\");\nCompletableFuture<String> task2 = CompletableFuture.supplyAsync (() -> \"结果2\");\nCompletableFuture<Void> allDone = CompletableFuture.allOf (task1, task2);\nallDone.thenRun (() -> {\n String result1 = task1.join (); // 非阻塞获取结果 \n String result2 = task2.join ();\n System.out.println (\"所有任务完成：\" + result1 + \", \" + result2);\n});\n\n2. anyOf ()：只要有一个任务完成就执行后续操作，返回 CompletableFuture<Object>，结果为第一个完成的任务的返回值。\n 示例：\nCompletableFuture<String> taskA = CompletableFuture.supplyAsync (() -> {\n try { Thread.sleep (100); } catch (InterruptedException e) {}\n return \"A完成\"; \n});\nCompletableFuture<String> taskB = CompletableFuture.supplyAsync (() -> {\n try { Thread.sleep (50); } catch (InterruptedException e) {}\n return \"B完成\"; \n});\nCompletableFuture.anyOf (taskA, taskB).thenAccept (result -> {\n System.out.println (\"第一个完成的任务：\" + result); // 输出 \"B完成\"\n});\n\n3. 组合结果：通过 thenCombine () 合并两个任务的结果，thenCompose () 级联依赖任务，适用于任务间有数据依赖的场景。\n 这些方法使多任务并行处理更简洁，无需手动管理线程同步，大幅提升异步编程效率。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1361,
+    "title": "JVM 中的 G1 收集器的工作原理是什么？有哪些优势？",
+    "answer": "G1（Garbage-First）是面向服务端应用的垃圾收集器，JDK 9 后成为默认收集器，适用于大堆内存（如 4GB 以上）场景，其核心设计是 “区域化分代式” 和 “优先回收价值最高的区域”。\n\n 工作原理：\n1. 内存划分：将堆划分为多个大小相等的独立区域（Region），每个 Region 可动态标记为 Eden、Survivor 或 Old 区，大小为 1MB~32MB（依堆大小而定）；\n2. MIXED GC：同时回收年轻代和部分老年代 Region，而非 Full GC（全堆回收），通过维护 Region 的 “价值”（回收收益，如回收内存量 / 耗时），优先回收价值高的 Region；\n3. 工作流程：\n - 初始标记（Initial Mark）：标记 GC Roots 直接关联的对象，STW（停顿）时间短；\n - 并发标记（Concurrent Mark）：遍历对象引用链，标记存活对象，不阻塞用户线程；\n - 最终标记（Final Mark）：处理并发标记期间的引用更新，STW 时间短；\n - 筛选回收（Live Data Counting and Evacuation）：计算各 Region 价值，选择部分 Region 复制存活对象（ evacuation），STW，可控制停顿时间。\n\n 优势：\n1. 兼顾吞吐量和延迟：通过 Region 划分和优先回收策略，可设置最大停顿时间（-XX:MaxGCPauseMillis）；\n2. 避免内存碎片：筛选回收时通过复制存活对象整理内存；\n3. 适用于大堆内存：Region 化设计使 GC 效率不受堆大小影响；\n4. 减少 Full GC 频率：通过 MIXED GC 逐步回收老年代，降低全堆回收概率。\n\nG1 适合对延迟敏感且堆内存较大的应用（如电商系统、中间件）。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1362,
+    "title": "Java 中的策略模式（Strategy Pattern）如何实现？与状态模式有何区别？",
+    "answer": "策略模式是行为型设计模式，定义一系列算法，将每个算法封装为独立类，使算法可动态替换，实现 “算法独立于使用它的客户端”。\n\n 实现步骤：\n1. 定义策略接口：声明算法的核心方法（如 PaymentStrategy 的 pay (int amount)）；\n2. 实现具体策略：每个算法对应一个策略类（如 CreditCardPayment、WechatPayment），实现策略接口；\n3. 定义上下文类：持有策略接口引用，提供方法设置策略（setStrategy ()）和调用算法（如 PaymentContext 的 processPayment (int amount)，内部调用策略的 pay ()）。\n\n 示例场景：电商支付系统，用户可选择信用卡、微信、支付宝等支付方式，每种方式的支付逻辑封装为策略，上下文根据用户选择动态切换策略。\n\n 与状态模式的区别：\n1. 意图不同：策略模式聚焦 “算法替换”，客户端主动选择策略；状态模式聚焦 “状态驱动行为变化”，状态由对象内部逻辑切换，客户端无需感知；\n2. 依赖不同：策略模式中，上下文不了解具体策略，策略也不依赖上下文；状态模式中，状态对象需依赖上下文（可能需要修改上下文状态）；\n3. 行为触发：策略模式的算法调用由客户端触发；状态模式的行为由对象当前状态自动触发（状态变化可能引发行为切换）。\n\n 策略模式适用于算法多样且需动态选择的场景（如排序算法、折扣计算）；状态模式适用于对象状态多变且行为随状态改变的场景（如订单状态流转）。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1363,
+    "title": "Java 中的接口默认方法（Default Method）有什么作用？使用时需注意什么？",
+    "answer": "Java 8 引入接口默认方法（用 default 修饰），允许接口定义带有实现的方法，主要作用是 “向后兼容”：当给现有接口新增方法时，无需修改所有实现类（实现类可直接继承默认实现），这对集合框架等老 API 的升级至关重要（如给 Collection 接口新增 stream () 方法）。\n\n 默认方法的特点和注意事项：\n1. 实现类可直接继承默认方法，也可重写（重写时无需加 default 关键字）；\n2. 若一个类实现多个接口，且接口包含同名默认方法，类必须显式重写该方法（避免歧义），可通过 “接口名.super. 方法名 ()” 调用指定接口的默认实现；\n 示例：\n interface A { default void hello () { System.out.println (\"A\"); } }\n interface B { default void hello () { System.out.println (\"B\"); } }\n class C implements A, B {\n @Override\n public void hello () { A.super.hello (); } // 显式指定调用 A 的默认方法 \n }\n3. 默认方法不能重写 Object 类的方法（如 equals ()、hashCode ()），因接口的默认方法优先级低于 Object 的方法；\n4. 接口中可同时存在默认方法和静态方法（static 修饰，需通过接口名调用）；\n5. 设计原则：默认方法应作为 “扩展功能”，而非接口的核心职责，避免接口过度臃肿；\n6. 子类继承：若子类继承的父类和实现的接口有同名方法，父类的方法优先级更高（类优先原则）。\n\n 默认方法平衡了接口的稳定性和扩展性，是 Java 8 函数式接口（如 Predicate、Function）能扩展丰富方法的基础。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1364,
+    "title": "Java 中的线程池核心线程数和最大线程数如何合理设置？",
+    "answer": "线程池的核心线程数（corePoolSize）和最大线程数（maximumPoolSize）需根据任务类型（CPU 密集型 / IO 密集型）和系统资源合理设置，直接影响线程池性能。\n\n1. CPU 密集型任务（如数学计算、排序）：\n - 特点：任务主要消耗 CPU 资源，线程等待时间短；\n - 设置原则：核心线程数 ≈ CPU 核心数 + 1（或直接等于 CPU 核心数）；\n - 理由：过多线程会导致 CPU 频繁上下文切换，降低效率。例如，4 核 CPU 可设为 4 或 5。\n\n2. IO 密集型任务（如网络请求、文件读写）：\n - 特点：任务大部分时间在等待 IO（如数据库连接、网络响应），CPU 利用率低；\n - 设置原则：核心线程数 ≈ CPU 核心数 * 2（或更高，根据 IO 等待时间调整）；\n - 理由：多线程可利用 IO 等待时间处理其他任务，提高 CPU 利用率。例如，4 核 CPU 可设为 8~16，IO 等待时间越长，可设置越大。\n\n3. 混合任务：\n - 建议拆分 CPU 密集型和 IO 密集型任务，分别使用不同线程池；\n - 若无法拆分，按 IO 密集型设置，或通过监控调整。\n\n4. 其他考虑因素：\n - 任务队列容量：队列容量大，可适当减少最大线程数（避免创建过多线程）；队列容量小，则需增大最大线程数以应对突发任务；\n - 系统资源限制：避免线程数过多导致内存溢出（每个线程默认栈大小 1MB）；\n - 动态调整：JDK 10+ 支持通过 setCorePoolSize () 和 setMaximumPoolSize () 动态修改，可根据负载监控实时调整。\n\n 示例：Spring Boot 中常用的线程池配置（IO 密集型）：\ncorePoolSize = Runtime.getRuntime ().availableProcessors () * 2;\nmaximumPoolSize = corePoolSize * 2;\nkeepAliveTime = 60L; // 非核心线程空闲 60 秒回收 \nworkQueue = new LinkedBlockingQueue<>(1000); // 缓冲队列 \n\n 合理设置的目标是：既充分利用系统资源，又避免线程过多导致的 overhead。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1365,
+    "title": "JVM 中什么是类的双亲委派模型？其打破场景和意义是什么？",
+    "answer": "类的双亲委派模型是 JVM 类加载的核心机制：当类加载器加载类时，先委托给父加载器加载，父加载器无法加载时，再由自身加载。这一模型通过层级关系（启动类加载器→扩展类加载器→应用类加载器→自定义类加载器）保证类加载的安全性和唯一性。\n\n 工作流程：\n1. 当应用类加载器收到加载请求时，先委托给扩展类加载器；\n2. 扩展类加载器再委托给启动类加载器；\n3. 若启动类加载器能加载（如 rt.jar 中的类），则返回；否则由扩展类加载器尝试加载；\n4. 扩展类加载器无法加载时，再由应用类加载器加载；若仍失败，抛出 ClassNotFoundException。\n\n 意义：\n1. 安全性：防止核心类被篡改（如自定义 java.lang.String 类，会被启动类加载器优先加载，避免替代系统类）；\n2. 唯一性：保证同一类在 JVM 中只被加载一次（由最上层加载器加载），避免类冲突。\n\n 打破场景：\n1. SPI（服务提供者接口）机制：如 JDBC 的 Driver 接口，由启动类加载器加载，但实现类（如 MySQL 的 Driver）在应用类路径，需通过线程上下文类加载器（Thread.getContextClassLoader ()）打破委派，让启动类加载器委托应用类加载器加载实现类；\n2. OSGi 框架：支持模块热部署，同一类可被不同类加载器加载（基于类名 + 加载器唯一标识类），需自定义类加载器并重写 loadClass ()；\n3. Tomcat：Web 应用类加载器（WebAppClassLoader）优先加载应用内的类，再委托父加载器，避免不同应用的类冲突；\n4. 自定义类加载器：重写 loadClass () 方法，跳过父加载器直接加载（如加密类的加载）。\n\n 双亲委派模型是 JVM 的推荐规范，而非强制约束，打破它通常是为了满足特殊场景（如模块化、热部署）的需求。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1366,
+    "title": "Java 中的 BigDecimal 进行加减乘除时需要注意什么？如何处理精度问题？",
+    "answer": "BigDecimal 用于高精度小数计算，避免 float/double 的精度丢失（如 0.1 + 0.2 = 0.30000000000000004），但使用时需注意以下问题：\n\n1. 构造方法选择：\n - 避免用 double 构造（如 new BigDecimal (0.1)），因 0.1 无法精确表示为 double，会导致精度误差；\n - 推荐用字符串构造（new BigDecimal (\"0.1\")）或 BigDecimal.valueOf (0.1)（内部会转为字符串处理）。\n\n2. 运算时指定舍入模式：\n 加减乘除（add、subtract、multiply、divide）运算中，除法可能因除不尽抛出 ArithmeticException，必须指定舍入模式（RoundingMode）：\n 示例：\n BigDecimal a = new BigDecimal (\"1.3\");\n BigDecimal b = new BigDecimal (\"0.6\");\n BigDecimal result = a.divide (b, 2, RoundingMode.HALF_UP); // 保留 2 位小数，四舍五入 \n // 结果为 2.17（1.3/0.6≈2.166...，四舍五入保留两位）\n 常用舍入模式：\n - HALF_UP：四舍五入（如 2.15→2.2，2.14→2.1）；\n - DOWN：截断（如 2.15→2.1）；\n - UP：进位（如 2.11→2.2）；\n - HALF_EVEN：银行家舍入（四舍六入五成双，更精确）。\n\n3. 比较大小：\n - 避免用 equals () 比较（会比较精度，如 1.0 与 1.00 不相等）；\n - 用 compareTo () 方法：返回 0 表示相等，正数表示大于，负数表示小于：\n if (a.compareTo (b) == 0) { ... } // 正确比较 \n\n4. 格式化输出：\n 结合 DecimalFormat 格式化结果，避免科学计数法：\n DecimalFormat df = new DecimalFormat (\"0.00\");\n System.out.println (df.format (result)); // 输出 2.17\n\n5. 常量使用：\n 频繁使用的 BigDecimal 常量（如 0、1）可定义为静态常量，避免重复创建：\n private static final BigDecimal ZERO = BigDecimal.ZERO;\n\n 正确使用 BigDecimal 可保证财务、金融等场景的计算精度，核心是注意构造方式、舍入模式和比较方法。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1367,
+    "title": "Java 中的 ReentrantLock 如何实现可重入性和公平锁？",
+    "answer": "ReentrantLock 是可重入的独占锁，支持公平锁和非公平锁，其实现基于 AQS（AbstractQueuedSynchronizer）框架，核心是通过状态变量和线程持有标记实现功能。\n\n1. 可重入性实现：\n - AQS 中的 state 变量记录锁的重入次数（初始为 0，未锁定）；\n - 线程获取锁时，若锁未被持有（state=0），则 CAS 将 state 设为 1，并记录当前线程为持有者（exclusiveOwnerThread）；\n - 若锁已被当前线程持有（exclusiveOwnerThread == currentThread），则 state 加 1（重入）；\n - 释放锁时，state 减 1，直至 state=0 时完全释放锁，唤醒等待队列中的线程。\n 示例：线程调用 lock () 获取锁后，可在内部再次调用 lock ()（重入），需对应调用 unlock () 释放相同次数，否则锁不会完全释放。\n\n2. 公平锁实现：\n - 构造时指定 fair 参数（new ReentrantLock (true)）开启公平锁；\n - 公平锁在获取锁时，会先检查 AQS 等待队列是否有前驱节点（hasQueuedPredecessors ()）：\n - 若有前驱节点（其他线程更早请求锁），则当前线程加入队列等待；\n - 若无，则尝试 CAS 获取锁；\n - 非公平锁则直接尝试 CAS 获取锁，失败后才加入队列，可能 “插队” 获取锁（效率更高，但可能导致线程饥饿）。\n 公平锁保证线程按请求顺序获取锁，适合对公平性要求高的场景（如资源调度），但因频繁切换线程，性能略低于非公平锁。\n\n3. 核心组件：\n - Sync：ReentrantLock 的内部类，继承 AQS，分 FairSync（公平）和 NonfairSync（非公平）实现；\n - exclusiveOwnerThread：AQS 的父类 AbstractOwnableSynchronizer 中的字段，记录当前持有锁的线程；\n - 等待队列：AQS 维护的双向链表，存储等待锁的线程，公平锁严格按队列顺序唤醒。\n\nReentrantLock 的可重入性避免了同一线程重复获取锁导致的死锁，公平性选项则平衡了公平与效率的需求。",
+    "category": 2,
+    "difficulty": 3
+  },
+  {
+    "id": 1368,
+    "title": "JVM 中什么是方法区？JDK 8 后方法区有哪些变化？",
+    "answer": "方法区是 JVM 规范定义的内存区域，用于存储已被虚拟机加载的类信息（如类名、方法、字段）、常量、静态变量、即时编译器编译后的代码等数据，是线程共享的内存区域。《Java 虚拟机规范》将其描述为 “堆的一个逻辑部分”，但具体实现因 JDK 版本而异。\n\nJDK 8 前后方法区的主要变化：\n\n1. JDK 7 及之前：\n - 方法区通过 “永久代（PermGen）” 实现，物理上属于堆内存的一部分；\n - 大小有限制（默认几 MB 到几十 MB），可通过 -XX:PermSize 和 -XX:MaxPermSize 调整；\n - 存储内容：类元数据、字符串常量池、静态变量、JIT 编译后的代码等；\n - 问题：永久代大小难以确定，容易因类加载过多（如频繁动态生成类）导致 PermGen OOM。\n\n2. JDK 8 及之后：\n - 移除永久代，改用 “元空间（Metaspace）” 实现方法区；\n - 元空间物理上使用本地内存（Native Memory），而非 JVM 堆内存，理论上大小受系统内存限制；\n - 可通过 -XX:MetaspaceSize（初始大小）和 -XX:MaxMetaspaceSize（最大大小）调整，默认无上限；\n - 存储内容调整：\n - 类元数据、JIT 代码等仍在元空间；\n - 字符串常量池移至堆内存（新生代或老年代）；\n - 静态变量移至堆内存的 Java 堆中（存储在类的 Class 对象所在的区域）。\n\n 变化的原因和优势：\n- 避免永久代 OOM：元空间使用本地内存，大小更灵活，减少因类元数据过多导致的内存溢出；\n- 简化内存管理：永久代的大小调整复杂，元空间自动扩容，更适配动态类加载场景（如 Spring、Groovy 等框架）；\n- 与 HotSpot 其他虚拟机（如 JRockit）统一：JRockit 从未使用永久代，元空间使 HotSpot 更接近其他实现。\n\n 需注意：元空间并非无限，若动态生成类过多（如频繁使用 CGLIB 代理），仍可能导致 Metaspace OOM，需合理设置 MaxMetaspaceSize 并监控内存使用。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1369,
+    "title": "Java 中的 NIO 与 IO 有什么本质区别？各自适用于什么场景？",
+    "answer": "Java 中的 IO（传统 IO）和 NIO（New IO）在设计理念和使用方式上有本质区别，核心差异体现在数据处理方式和阻塞模型上。\n\n1. 核心区别：\n - 数据处理：IO 是 “面向流” 的，数据以字节 / 字符流的形式连续读取，无法随机访问（如 InputStream 需逐个字节读取）；NIO 是 “面向缓冲区” 的，数据先读入缓冲区（Buffer），可随机访问（通过 position、limit 等指针操作），减少 IO 次数。\n - 阻塞模型：IO 是 “阻塞式” 的，读写操作会阻塞线程直到完成（如 read () 会等待数据到达）；NIO 支持 “非阻塞式” 操作，通过 Selector 监听多个通道（Channel）的事件（如数据就绪），线程可在等待时处理其他任务。\n - 通道与流：IO 以流（Stream）为核心，单向读写（如 InputStream 读、OutputStream 写）；NIO 以通道（Channel）为核心，双向操作（可同时读写，如 FileChannel），且通道可与缓冲区交互。\n\n2. 适用场景：\n - IO 适用于简单的、低并发的场景（如本地文件读写、小规模数据传输），代码简洁直观，学习成本低。\n - NIO 适用于高并发、高吞吐量的场景（如服务器网络编程、大规模数据处理），通过非阻塞和多路复用（Selector）提升效率，减少线程资源消耗（如 NIO 可单线程管理多个连接）。\n\n3. 典型组件：\n - IO：InputStream、OutputStream、Reader、Writer 及其子类（如 FileInputStream）。\n - NIO：Buffer（ ByteBuffer、CharBuffer 等）、Channel（FileChannel、SocketChannel 等）、Selector（多路复用器）。\n\n 实际开发中，简单场景优先用 IO，高并发网络场景（如服务器框架）常用 NIO，Java 7 引入的 NIO.2（Path、Files、AsynchronousFileChannel）进一步增强了 NIO 的功能。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1370,
+    "title": "Java 中的注解（Annotation）有什么作用？如何自定义注解并解析？",
+    "answer": "Java 注解（Annotation）是代码的元数据，用于为程序元素（类、方法、字段等）添加额外信息，不直接影响代码执行，但可被编译器、工具或运行时解析，实现功能增强（如校验、配置、文档生成）。\n\n1. 注解的作用：\n - 编译期检查：如 @Override 标记方法重写，编译器验证是否符合重写规则；@Deprecated 标记过时元素，编译时警告。\n - 代码分析：工具（如 IDE）通过注解识别代码含义（如 @Nullable 提示可能为 null）。\n - 运行时处理：通过反射解析注解，动态执行逻辑（如 Spring 的 @Autowired 实现依赖注入）。\n - 简化配置：替代 XML 配置（如 JPA 的 @Entity 标记实体类）。\n\n2. 自定义注解步骤：\n - 用 @interface 定义注解类；\n - 添加元注解（描述注解的注解）：\n - @Target：指定注解可修饰的元素（如 TYPE 类、METHOD 方法）；\n - @Retention：指定注解保留阶段（SOURCE 源码期、CLASS 类加载期、RUNTIME 运行期，需反射解析时用 RUNTIME）；\n - @Documented：生成文档时包含注解；\n - @Inherited：允许子类继承父类的注解。\n - 定义注解属性（类似方法，可指定默认值）。\n 示例：\n @Target (ElementType.METHOD)\n @Retention (RetentionPolicy.RUNTIME)\n public @interface Log { String value () default\"操作日志\"; }\n\n3. 解析注解（运行时）：\n 通过反射获取类 / 方法上的注解，调用其属性方法获取值：\n public class AnnotationDemo {\n @Log (\"用户登录\")\n public void login () { ... }\n\n public static void main (String [] args) throws NoSuchMethodException {\n Method method = AnnotationDemo.class.getMethod (\"login\");\n if (method.isAnnotationPresent (Log.class)) {\n Log log = method.getAnnotation (Log.class);\n System.out.println (\"日志内容：\"+ log.value ()); // 输出\"日志内容：用户登录\"\n }\n }\n }\n\n 常见框架注解如 Spring 的 @Controller、Lombok 的 @Data 均基于此原理，自定义注解可大幅提升代码灵活性。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1371,
+    "title": "JVM 中什么是垃圾收集器的停顿时间（STW）？如何减少 STW 影响？",
+    "answer": "垃圾收集器的停顿时间（Stop-The-World，STW）指 GC 执行时暂停所有用户线程的时间，目的是保证内存引用状态稳定，避免 GC 过程中对象引用关系变化导致的错误。STW 是影响应用响应时间的关键因素，尤其对延迟敏感的应用（如电商支付）影响显著。\n\n1. STW 产生的原因：\n - 可达性分析：需暂停线程以确保对象引用链不变化；\n - 垃圾清理与内存整理：如复制存活对象、压缩内存时，需暂停线程避免对象被访问。\n 不同收集器的 STW 特性差异大：SerialGC 停顿最长；ParallelGC 注重吞吐量，停顿较长；CMS 和 G1 通过并发阶段减少停顿；ZGC 和 Shenandoah 追求亚毫秒级停顿。\n\n2. 减少 STW 影响的方法：\n - 选择合适的收集器：延迟敏感场景用 G1、ZGC 或 Shenandoah；吞吐量优先用 ParallelGC。\n - 优化堆内存参数：\n - 控制堆大小：堆过大增加 GC 时间，过小导致 GC 频繁，需根据应用内存需求调整（如 -Xms2g -Xmx2g）；\n - 调整年轻代比例：年轻代对象存活时间短，Minor GC 频繁但停顿短，合理设置 -XX:NewRatio 减少老年代 GC 次数。\n - 减少大对象分配：大对象直接进入老年代，易触发 Full GC，尽量避免一次性分配大内存（如大数组），可分批处理。\n - 优化对象生命周期：及时释放无用对象（如清除静态集合引用），减少存活对象数量，降低 GC 负担。\n - 启用收集器优化参数：\n - G1 可设置 -XX:MaxGCPauseMillis=200 目标停顿时间，收集器会自适应调整；\n - ZGC 启用 -XX:+UseZGC，利用着色指针和读屏障技术实现低停顿。\n - 避免显式 GC：禁止调用 System.gc ()（通过 -XX:+DisableExplicitGC），避免触发 Full GC。\n\n 通过监控 GC 日志（如停顿时间、频率）和调优参数，可将 STW 控制在应用可接受范围内，平衡吞吐量与延迟。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1372,
+    "title": "Java 中的模板方法模式与回调机制有什么区别？",
+    "answer": "模板方法模式和回调机制均用于代码复用和流程控制，但实现方式和适用场景不同，核心区别在于 “控制反转” 的程度和代码组织方式。\n\n1. 模板方法模式（Template Method）：\n - 定义：在抽象类中定义算法骨架（模板方法），将可变步骤延迟到子类实现，父类控制流程，子类提供实现。\n - 实现：\n abstract class AbstractTemplate {\n // 模板方法（算法骨架）\n public final void process () {\n step1 ();\n step2 (); // 抽象方法，子类实现 \n step3 ();\n }\n protected abstract void step2 ();\n private void step1 () { ... }\n private void step3 () { ... }\n }\n class ConcreteTemplate extends AbstractTemplate {\n @Override\n protected void step2 () { ... } // 实现可变步骤 \n }\n - 特点：基于继承，父类主导流程，子类被动实现细节，编译期确定关系。\n - 适用：算法结构固定、步骤部分可变的场景（如框架中的初始化流程）。\n\n2. 回调机制（Callback）：\n - 定义：通过接口将一段代码（回调方法）传递给另一个方法，被调用方在合适时机执行回调代码，实现 “被调用方反向调用调用方”。\n - 实现：\n interface Callback { void onComplete (String result); }\n class Service {\n // 接收回调并执行 \n public void doWork (Callback callback) {\n String result =\"处理完成\"; \n callback.onComplete (result); // 调用回调 \n }\n }\n // 使用：传递匿名回调 \n new Service ().doWork (result -> System.out.println (result));\n - 特点：基于组合（接口），调用方主动传递逻辑，被调用方控制执行时机，运行时动态绑定。\n - 适用：事件响应（如按钮点击）、异步操作（如 CompletableFuture 的 thenAccept）、框架扩展点（如 Spring 的 ApplicationListener）。\n\n3. 核心区别：\n - 关系：模板方法是 “继承主导”，回调是 “组合主导”（更灵活，符合 “多用组合少用继承” 原则）；\n - 控制权：模板方法中父类控制流程；回调中被调用方控制回调执行时机，但回调逻辑由调用方定义；\n - 灵活性：回调可动态更换逻辑（传递不同实现），模板方法需通过子类扩展，灵活性较低。\n\n 实际开发中，回调机制因低耦合、高灵活更常用，尤其在 Java 8 后配合 Lambda 表达式可大幅简化代码。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1373,
+    "title": "Java 中的 ConcurrentHashMap 在高并发场景下如何保证线程安全和性能？",
+    "answer": "ConcurrentHashMap 是 Java 并发包中线程安全的哈希表，专为高并发场景设计，通过精细化锁控制和数据结构优化，在保证线程安全的同时兼顾性能，其实现机制在 JDK 7 和 JDK 8 有显著差异。\n\n1. JDK 7 实现：分段锁（Segment）\n - 数据结构：整体是数组（Segment []），每个 Segment 是一个小 HashMap（含 HashEntry 数组），相当于 “锁分段”；\n - 线程安全：每个 Segment 自身是可重入锁（ReentrantLock），操作某 Segment 时仅锁定该段，其他段可并发访问；\n - 性能：支持多线程同时操作不同 Segment，并发度为 Segment 数量（默认 16），但定位 Segment 和 HashEntry 需两次哈希，且扩容仅针对单个 Segment，效率较低。\n\n2. JDK 8 实现：CAS + Synchronized\n - 数据结构：放弃分段锁，采用数组 + 链表 / 红黑树（同 HashMap），Node 节点存储键值对；\n - 线程安全：\n - 读操作：无锁，通过 volatile 保证可见性（Node 的 val 和 next 为 volatile）；\n - 写操作：对链表头节点或红黑树根节点加 Synchronized 锁，锁粒度细化到单个桶；\n - 扩容：支持多线程协作扩容（Transfer 机制），旧数组元素迁移到新数组时，每个线程负责一部分桶，提升扩容效率；\n - 优化：当链表长度超过 8 时转为红黑树，提升查询性能（O (log n)）。\n\n3. 核心保障机制：\n - 可见性：Node 的 val 和 next 用 volatile 修饰，确保修改对其他线程可见；\n - 原子性：通过 CAS 操作（如 put 时首次插入节点）避免加锁，失败时才用 Synchronized；\n - 有序性：利用 volatile 的 happens-before 规则，保证读写操作的顺序性。\n\n4. 高并发场景优势：\n - 读写分离：读操作无锁，不阻塞写操作（弱一致性，可能读到旧值）；\n - 锁粒度小：仅锁定单个桶，多线程操作不同桶时无竞争；\n - 动态扩容：多线程协作迁移数据，避免单线程扩容瓶颈。\n\nConcurrentHashMap 适合高并发读写场景（如缓存、计数器），相比 Hashtable（全表锁）和 Collections.synchronizedMap（全表锁），其并发性能大幅提升。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1374,
+    "title": "Java 中的 File 类与 NIO.2 的 Path 接口有什么区别？",
+    "answer": "Java 中操作文件系统的类主要有传统的 File 类（java.io）和 NIO.2 引入的 Path 接口（java.nio.file），两者在功能、设计和易用性上有显著差异，Path 是对 File 的改进和增强。\n\n1. 核心区别：\n - 类型与可变性：File 是类，实例不可变；Path 是接口，通常通过 Paths.get () 获取实例（如 Path path = Paths.get (\"/data/file.txt\")），同样不可变（线程安全）。\n - 路径处理：File 对路径的操作有限（如 getParent ()、getName ()），且依赖系统分隔符（Windows 用 “\\”，Linux 用 “/”）；Path 提供丰富的路径操作方法（如 resolve () 拼接路径、relativize () 获取相对路径、subpath () 截取子路径），自动处理跨平台分隔符。\n - 功能完整性：File 缺乏对符号链接、文件属性（如权限、创建时间）的原生支持，需依赖系统命令；Path 配合 Files 工具类可直接操作符号链接（isSymbolicLink ()）、读写文件属性（getAttribute ()、setAttribute ()）、遍历目录（walk ()）等。\n - 错误处理：File 的方法（如 delete ()）失败时仅返回 boolean，不抛异常，难以排查原因；Path 相关操作（如 Files.delete ()）抛出 IOException，可明确错误类型（如文件不存在、权限不足）。\n\n2. 典型用法对比：\n - 创建路径：\n File file = new File (\"/data\",\"file.txt\"); // File\n Path path = Paths.get (\"/data\",\"file.txt\"); // Path\n - 路径拼接：\n File childFile = new File (file,\"sub.txt\"); // File\n Path childPath = path.resolve (\"sub.txt\"); // Path（更直观）\n - 删除文件：\n boolean deleted = file.delete (); // File（失败无异常）\n Files.delete (path); // Path（失败抛 IOException）\n - 遍历目录：\n // File 需递归或用 listFiles ()\n // Path 可通过 Files.walk () 流式遍历 \n Files.walk (path).forEach (p -> System.out.println (p));\n\n3. 适用场景：\n - File 适用于简单的文件操作（如判断存在、删除），或需兼容旧代码的场景；\n - Path 配合 Files 类适用于复杂文件系统操作（如属性管理、符号链接、目录树遍历），是 NIO.2 推荐的方式，功能更强大、跨平台性更好。\n\nJava 7 及以上版本优先使用 Path 和 Files，它们提供了更清晰的 API 和更全面的文件系统支持。",
+    "category": 1,
+    "difficulty": 1
+  },
+  {
+    "id": 1375,
+    "title": "JVM 中什么是堆内存的逃逸分析？如何通过逃逸分析优化程序性能？",
+    "answer": "逃逸分析（Escape Analysis）是 JVM 中的一种静态分析技术，用于判断对象的引用范围是否 “逃逸” 出方法或线程：若对象仅在方法内使用（未被外部引用），则为 “不逃逸”；若被方法外的变量引用（如作为返回值、传给其他方法），则为 “逃逸”。JVM 可基于逃逸分析结果进行多项优化，减少内存开销和 GC 压力。\n\n1. 逃逸分析的优化手段：\n - 栈上分配（Stack Allocation）：\n 传统对象分配在堆上，需 GC 回收；若对象不逃逸，JVM 可直接在栈上分配内存，方法执行结束后随栈帧弹出自动释放，无需 GC 介入，减少堆内存占用和 GC 次数。\n - 标量替换（Scalar Replacement）：\n 标量指不可再分的基本类型（如 int、long）和对象引用；聚合量指对象。若对象不逃逸且可分解，JVM 会将对象拆分为多个标量（如 User 对象拆分为 name、age 等字段），直接在栈上分配标量，避免创建对象，节省内存和对象头开销。\n - 同步消除（Synchronization Elimination）：\n 若对象不逃逸（仅被单线程访问），其同步锁（如 synchronized 块）会被 JVM 移除，因无并发竞争，锁已无意义，减少锁开销。例如：\n public void method () {\n Object lock = new Object ();\n synchronized (lock) { // 锁可消除，因 lock 不逃逸 \n // 操作 \n }\n }\n\n2. 逃逸分析的开启与验证：\n - JDK 6 及以上默认开启逃逸分析，可通过 -XX:+DoEscapeAnalysis 强制开启，-XX:-DoEscapeAnalysis 关闭；\n - 验证优化效果：通过 -XX:+PrintEscapeAnalysis 打印逃逸分析结果，-XX:+PrintEliminateAllocations 查看标量替换情况。\n\n3. 适用场景：\n 逃逸分析对局部对象（如方法内临时创建的对象）优化效果显著，尤其适合频繁创建短生命周期对象的场景（如循环内创建临时对象）。例如，字符串拼接产生的临时 StringBuffer 对象若不逃逸，可被优化为栈上标量。\n\n 注意：逃逸分析是 JIT 编译器的优化，仅对热点代码生效，且分析开销可能抵消优化收益（极少情况），但多数场景下能显著提升性能。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1376,
+    "title": "Java 中的适配器模式与装饰器模式有什么区别？",
+    "answer": "适配器模式和装饰器模式均为结构型设计模式，用于包装对象以增强或适配功能，但两者的设计意图和使用场景截然不同。\n\n1. 适配器模式（Adapter）：\n - 意图：将一个类的接口转换为客户端期望的另一个接口，解决接口不兼容问题，使原本无法协作的类可以一起工作。\n - 核心：“转换接口”，不改变原有功能，仅适配接口形式。\n - 实现：\n - 类适配器：继承源类并实现目标接口（如 class Adapter extends Adaptee implements Target）；\n - 对象适配器：持有源类实例并实现目标接口（推荐，更灵活）。\n - 示例：Java 的 InputStreamReader 将 InputStream（字节流）适配为 Reader（字符流），使字节流可按字符读取。\n - 关系：适配器与源类是 “适配” 关系，客户端通过适配器间接使用源类功能。\n\n2. 装饰器模式（Decorator）：\n - 意图：动态给对象添加额外功能，不改变其接口，且支持多层装饰（功能叠加）。\n - 核心：“增强功能”，保持接口一致，扩展原有功能。\n - 实现：装饰类与被装饰类实现同一接口，持有被装饰类实例，重写方法时先调用被装饰类方法，再添加新功能。\n - 示例：Java 的 BufferedInputStream 装饰 FileInputStream，添加缓冲功能；DataInputStream 装饰 InputStream，添加基本类型读写功能。\n - 关系：装饰器与被装饰类是 “增强” 关系，客户端可直接使用装饰后的对象（接口不变）。\n\n3. 核心区别：\n - 目的不同：适配器解决接口不兼容；装饰器解决功能扩展。\n - 接口变化：适配器会改变接口（提供新接口）；装饰器保持原接口不变。\n - 使用场景：适配器用于整合不同接口的类；装饰器用于动态添加功能（如日志、缓存、权限校验）。\n - 包装方式：适配器通常包装一个对象；装饰器可多层包装（如 A 装饰 B，B 装饰 C），形成功能链。\n\n 简言之，适配器是 “换接口”，装饰器是 “加功能”，两者均通过包装对象实现目标，但设计意图和应用场景完全不同。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1377,
+    "title": "Java 中的 JDBC 事务管理如何实现？如何处理事务回滚？",
+    "answer": "JDBC 事务管理用于保证一组数据库操作（如增删改）的原子性（要么全成功，要么全失败），通过 Connection 对象控制，核心是关闭自动提交并手动管理提交 / 回滚。\n\n1. 事务管理基本步骤：\n - 获取数据库连接（Connection）；\n - 关闭自动提交：conn.setAutoCommit (false);（默认 true，每条 SQL 自动提交）；\n - 执行一系列 SQL 操作（如 stmt.executeUpdate ()）；\n - 全部成功则提交事务：conn.commit ();\n - 发生异常则回滚事务：conn.rollback ();\n - 最终关闭资源（Connection、Statement 等）。\n 示例：\n Connection conn = null;\n try {\n conn = DriverManager.getConnection (url, user, pwd);\n conn.setAutoCommit (false); // 开启事务 \n // 执行操作 1\n stmt.executeUpdate (\"INSERT...\");\n // 执行操作 2\n stmt.executeUpdate (\"UPDATE...\");\n conn.commit (); // 全部成功，提交 \n } catch (SQLException e) {\n if (conn != null) {\n try { conn.rollback (); } // 失败回滚 \n catch (SQLException ex) { ... }\n }\n } finally {\n if (conn != null) conn.close ();\n }\n\n2. 事务回滚的处理：\n - 显式回滚：在 catch 块中调用 rollback ()，撤销所有未提交的操作；\n - 保存点（Savepoint）：复杂事务中，可设置保存点回滚到指定位置，而非全量回滚：\n Savepoint sp = conn.setSavepoint (\"sp1\"); // 设置保存点 \n try {\n // 操作 A\n // 操作 B（可能失败）\n } catch (SQLException e) {\n conn.rollback (sp); // 回滚到 sp1，保留操作 A\n conn.commit (); // 提交操作 A\n }\n - 注意：回滚后需重新设置自动提交模式（如需），且已关闭的连接无法回滚。\n\n3. 事务隔离级别：\n JDBC 支持设置隔离级别（避免脏读、不可重复读、幻读），通过 conn.setTransactionIsolation (level)：\n - Connection.TRANSACTION_READ_UNCOMMITTED（读未提交）；\n - TRANSACTION_READ_COMMITTED（读已提交，Oracle 默认）；\n - TRANSACTION_REPEATABLE_READ（可重复读，MySQL 默认）；\n - TRANSACTION_SERIALIZABLE（串行化，最高隔离级）。\n\n4. 最佳实践：\n - 事务范围应尽量小（减少锁持有时间）；\n - 必须在 finally 中关闭连接，避免资源泄漏；\n - 复杂场景可使用 Spring 事务管理（声明式事务）简化代码。\n\nJDBC 事务管理是数据库操作一致性的基础，尤其在多表操作或批量处理中必不可少。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1378,
+    "title": "Java 中的 ThreadPoolExecutor 如何实现任务调度和线程管理？",
+    "answer": "ThreadPoolExecutor 是 Java 线程池的核心实现，通过管理线程池和任务队列实现任务的高效调度，避免频繁创建线程的开销，其核心机制包括线程生命周期管理、任务提交与执行流程、拒绝策略等。\n\n1. 核心组件与参数：\n - 线程池状态：通过 ctl 变量（原子整数）维护，高 3 位表示状态（RUNNING、SHUTDOWN、STOP、TIDYING、TERMINATED），低 29 位表示线程数；\n - 核心线程池（corePool）：长期存活的线程，即使空闲也不回收（除非设置 allowCoreThreadTimeOut）；\n - 工作队列（workQueue）：存放待执行任务的阻塞队列（如 LinkedBlockingQueue）；\n - 最大线程数（maximumPoolSize）：核心线程 + 非核心线程的最大数量；\n - 拒绝策略（handler）：任务满时的处理策略。\n\n2. 任务提交与执行流程：\n 当调用 execute (Runnable) 提交任务时：\n - 步骤 1：若当前线程数 < 核心线程数，创建新线程执行任务；\n - 步骤 2：若线程数 ≥ 核心线程数，将任务加入工作队列；\n - 步骤 3：若队列满且当前线程数 < 最大线程数，创建非核心线程执行任务；\n - 步骤 4：若队列满且线程数 ≥ 最大线程数，执行拒绝策略。\n\n3. 线程管理机制：\n - 线程创建：通过线程工厂（threadFactory）创建，默认使用 Executors.defaultThreadFactory ()；\n - 线程复用：线程执行完任务后，从队列中获取新任务（getTask ()），避免销毁重建；\n - 线程回收：非核心线程空闲时间超过 keepAliveTime 时，通过 interruptIdleWorkers () 回收；核心线程默认不回收，可通过 allowCoreThreadTimeOut (true) 允许回收。\n\n4. 任务执行机制：\n - 线程从队列获取任务（take () 或 poll ()），执行 run () 方法；\n - 若任务执行异常，线程会被移除并创建新线程替代（确保线程池规模）；\n - 可通过 beforeExecute ()、afterExecute () 钩子方法扩展任务执行前后的逻辑（如日志、监控）。\n\n5. 线程池关闭：\n - shutdown ()：不再接收新任务，等待队列任务完成后关闭；\n - shutdownNow ()：立即中断所有线程，返回未执行的任务；\n - 关闭后状态变为 TERMINATED，可通过 awaitTermination () 等待关闭完成。\n\nThreadPoolExecutor 通过以上机制实现线程的高效复用和任务的有序调度，是 Java 并发编程中管理线程的核心工具，合理配置可显著提升程序性能。",
+    "category": 2,
+    "difficulty": 3
+  },
+  {
+    "id": 1379,
+    "title": "JVM 中什么是类的初始化、加载和连接？三者有何关系？",
+    "answer": "JVM 加载类的过程分为加载（Loading）、连接（Linking）和初始化（Initialization）三个阶段，最终使类能够被 JVM 执行，三者依次进行，构成类的生命周期核心环节。\n\n1. 加载（Loading）：\n - 定义：通过类的全限定名（如 com.example.User）获取其二进制字节流（.class 文件），并将字节流转换为方法区的运行时数据结构，最后在堆中生成一个代表该类的 Class 对象（作为方法区数据的访问入口）。\n - 执行者：类加载器（ClassLoader），遵循双亲委派模型。\n - 关键动作：读取字节流、验证文件格式（如魔数 0xCAFEBABE）、创建 Class 对象。\n\n2. 连接（Linking）：\n 加载完成后进入连接阶段，分为验证、准备、解析三个子步骤：\n - 验证（Verification）：确保字节流符合 JVM 规范，避免恶意或错误的类文件危害虚拟机，包括：\n - 文件格式验证（如版本号兼容）；\n - 元数据验证（如类继承合理性）；\n - 字节码验证（如指令合法性）；\n - 符号引用验证（如引用的类存在）。\n - 准备（Preparation）：为类变量（static 修饰）分配内存并设置默认值（如 int 为 0，boolean 为 false），不包含实例变量（实例变量在对象创建时分配），也不执行赋值语句（如 static int a = 1; 此时 a 为 0，赋值在初始化阶段）。\n - 解析（Resolution）：将常量池中的符号引用（如类名、方法名的字符串）替换为直接引用（如内存地址），包括类解析、字段解析、方法解析等。\n\n3. 初始化（Initialization）：\n - 定义：执行类构造器 <clinit>() 方法的过程，该方法由编译器自动收集类中所有静态变量的赋值语句和静态代码块（static {}）按顺序合并生成。\n - 触发时机：仅在主动使用类时触发（如创建实例、调用静态方法、访问静态字段等），详见 JVM 规范的 “主动使用” 场景。\n - 特点：<clinit>() 方法线程安全（JVM 保证仅执行一次），父类 <clinit>() 先于子类执行。\n\n4. 三者关系：\n - 顺序：加载 → 连接（验证→准备→解析）→ 初始化，阶段可能重叠（如加载未完成时开始验证）；\n - 依赖：初始化依赖连接完成，连接依赖加载完成；\n - 结果：最终生成可执行的类，Class 对象可用于创建实例、调用方法等。\n\n 类加载过程是 JVM 执行的基础，理解这三个阶段有助于分析类初始化顺序、解决类加载异常（如 NoClassDefFoundError）等问题。",
+    "category": 3,
+    "difficulty": 2
+  },
+  {
+    "id": 1380,
+    "title": "Java 中的观察者模式与发布 - 订阅模式有什么区别？",
+    "answer": " 观察者模式（Observer Pattern）和发布 - 订阅模式（Publish-Subscribe Pattern）均用于实现对象间的事件通知机制，但两者在耦合度、通信方式和应用场景上有显著区别。\n\n1. 观察者模式：\n - 结构：包含 “主题（Subject）” 和 “观察者（Observer）” 两个角色，主题维护观察者列表，直接通知观察者。\n - 通信方式：主题与观察者直接交互（紧耦合），观察者需显式注册到主题，主题知道所有观察者。\n - 实现：\n interface Observer { void update (String msg); }\n class Subject {\n private List<Observer> observers = new ArrayList<>();\n public void register (Observer o) { observers.add (o); }\n public void notifyObservers (String msg) {\n observers.forEach (o -> o.update (msg));\n }\n }\n - 特点：同步通知（默认），观察者按注册顺序接收通知，适用于简单场景（如 GUI 组件事件）。\n\n2. 发布 - 订阅模式：\n - 结构：引入 “消息代理（Broker）” 中间层，发布者（Publisher）向代理发布消息，订阅者（Subscriber）从代理订阅消息，发布者与订阅者互不感知。\n - 通信方式：通过代理间接通信（松耦合），发布者和订阅者无需知道对方存在，只需关注消息主题（Topic）。\n - 实现：\n class Broker { // 消息代理 \n private Map<String, List<Subscriber>> topics = new HashMap<>();\n public void publish (String topic, String msg) {\n topics.getOrDefault (topic, new ArrayList<>())\n .forEach (s -> s.receive (msg));\n }\n public void subscribe (String topic, Subscriber s) {\n topics.computeIfAbsent (topic, k -> new ArrayList<>()).add (s);\n }\n }\n - 特点：支持异步通知（代理可缓存消息），可按主题过滤消息，适用于分布式系统、跨模块通信（如消息队列 Kafka、RabbitMQ）。\n\n3. 核心区别：\n - 耦合度：观察者模式是紧耦合（直接引用），发布 - 订阅是松耦合（通过代理）；\n - 交互方式：观察者模式中主题主动通知观察者；发布 - 订阅中双方通过代理被动通信；\n - 灵活性：发布 - 订阅支持动态主题、异步通信、跨进程，扩展性更好；\n - 适用范围：观察者模式适合单进程内简单通知；发布 - 订阅适合多组件、分布式系统的事件通信。\n\n 可以说，发布 - 订阅模式是观察者模式的进阶版，通过引入中间层降低耦合，更适合复杂系统设计。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1381,
+    "title": "Java 中的 LocalDateTime 如何处理时区转换？",
+    "answer": "Java 8 的 LocalDateTime 本身不包含时区信息（仅表示本地日期时间），需结合时区（ZoneId）转换为带时区的 ZonedDateTime 或 OffsetDateTime 实现时区转换，核心是通过时区规则计算不同区域的对应时间。\n\n1. 时区转换的核心类：\n - ZoneId：表示时区（如 ZoneId.of (\"Asia/Shanghai\")、ZoneId.of (\"UTC\")），包含地区时区（如 Asia/Beijing）和偏移时区（如 UTC+8）；\n - ZonedDateTime：带时区的日期时间，由 LocalDateTime + ZoneId 组成，可直接进行时区转换；\n - OffsetDateTime：基于 UTC 偏移量的日期时间（如 2024-05-01T12:00+08:00），适用于网络传输。\n\n2. 转换步骤：\n - 步骤 1：将 LocalDateTime 绑定到源时区，生成 ZonedDateTime；\n - 步骤 2：将 ZonedDateTime 转换为目标时区的 ZonedDateTime；\n - 步骤 3（可选）：提取目标时区的 LocalDateTime。\n 示例：将上海时间（UTC+8）转换为纽约时间（UTC-4 或 UTC-5，因夏令时）\n // 1. 创建上海时间的 LocalDateTime\n LocalDateTime shanghaiLdt = LocalDateTime.of (2024, 5, 1, 12, 0);\n // 2. 绑定上海时区（Asia/Shanghai）\n ZonedDateTime shanghaiZdt = ZonedDateTime.of (shanghaiLdt, ZoneId.of (\"Asia/Shanghai\"));\n // 3. 转换为纽约时区（America/New_York）\n ZonedDateTime newYorkZdt = shanghaiZdt.withZoneSameInstant (ZoneId.of (\"America/New_York\"));\n // 4. 提取纽约的 LocalDateTime\n LocalDateTime newYorkLdt = newYorkZdt.toLocalDateTime ();\n System.out.println (newYorkLdt); // 输出 2024-04-30T23:00（因夏令时，纽约此时为 UTC-4，上海 UTC+8，时差 12 小时）\n\n3. 处理夏令时：\n 时区 ID 应使用地区格式（如 America/New_York）而非固定偏移（如 UTC-5），因地区时区会自动处理夏令时转换。例如，纽约在冬季是 UTC-5，夏季是 UTC-4，ZoneId 会自动适配。\n\n4. 与旧类转换：\n - 与 Date 转换：\n Date date = Date.from (zonedDateTime.toInstant ()); // ZonedDateTime → Date\n ZonedDateTime zdt = date.toInstant ().atZone (ZoneId.of (\"Asia/Shanghai\")); // Date → ZonedDateTime\n - 与 Calendar 转换：\n Calendar calendar = Calendar.getInstance (TimeZone.getTimeZone (zoneId));\n ZonedDateTime zdt = ZonedDateTime.ofInstant (calendar.toInstant (), zoneId);\n\n5. 格式化带时区的时间：\n DateTimeFormatter formatter = DateTimeFormatter.ofPattern (\"yyyy-MM-ddHH: mm:ssz\");\n String formatted = newYorkZdt.format (formatter); // 输出\"2024-04-3023: 00:00EDT\"（EDT 为纽约夏令时时区名）\n\n 通过 ZonedDateTime 处理时区转换可避免旧 API（如 Date、Calendar）的时区处理混乱问题，是 Java 8 推荐的方式。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1382,
+    "title": "Java 中的 CountDownLatch、CyclicBarrier 和 Semaphore 有什么区别？",
+    "answer": "CountDownLatch、CyclicBarrier 和 Semaphore 均为 Java 并发工具类，用于协调多线程同步，但设计意图和使用场景不同，核心区别在于同步方式和复用性。\n\n1. CountDownLatch（倒计时门闩）：\n - 功能：让一个或多个线程等待其他线程完成一组操作后再执行。\n - 原理：初始化时指定计数器（如 new CountDownLatch (3)），线程完成任务后调用 countDown () 减 1，等待线程调用 await () 阻塞，直到计数器为 0 唤醒。\n - 特点：\n - 计数器只能递减，无法重置，一次使用后失效；\n - 适用于 “一对多” 或 “多对一” 同步（如主线程等待多个子线程初始化）。\n - 示例：主线程等待 3 个子线程完成数据加载。\n\n2. CyclicBarrier（循环屏障）：\n - 功能：让一组线程到达屏障点后互相等待，全部到达后再一起继续执行。\n - 原理：初始化时指定参与线程数（如 new CyclicBarrier (3)），线程到达后调用 await () 阻塞，最后一个线程到达后，所有线程被唤醒，计数器重置可重复使用。\n - 特点：\n - 计数器可重置（循环使用），支持 barrierAction（最后一个线程到达后执行的任务）；\n - 适用于 “多对多” 同步（如多线程分阶段计算，所有线程完成第一阶段后再开始第二阶段）。\n - 示例：3 个线程均完成数据准备后，一起开始处理数据。\n\n3. Semaphore（信号量）：\n - 功能：控制同时访问特定资源的线程数量，实现限流。\n - 原理：初始化时指定许可数（如 new Semaphore (5)），线程获取资源前调用 acquire () 拿许可（无许可则阻塞），释放资源后调用 release () 归还许可。\n - 特点：\n - 许可数可动态调整（通过 release (n) 增加）；\n - 适用于控制并发访问量（如限制最大并发连接数为 10）。\n - 示例：限制同时访问数据库的线程不超过 5 个。\n\n4. 核心区别对比：\n | 特性 | CountDownLatch | CyclicBarrier | Semaphore |\n |--------------|----------------------|-----------------------|---------------------|\n | 用途 | 等待其他线程完成 | 线程互相等待后继续 | 控制资源访问数量 |\n | 计数器方向 | 递减（至 0） | 递减（至 0 后重置） | 增减（获取 / 释放） |\n | 复用性 | 一次性 | 可重复使用 | 可重复使用 |\n | 核心方法 | countDown ()、await () | await () | acquire ()、release ()|\n | 典型场景 | 初始化等待 | 分阶段任务 | 限流 |\n\n 选择时需根据同步需求：等待其他线程用 CountDownLatch，线程互相等待用 CyclicBarrier，控制并发量用 Semaphore。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1383,
+    "title": "JVM 中什么是类加载器的命名空间？如何避免类冲突？",
+    "answer": "JVM 中类加载器的命名空间（Namespace）是指由同一个类加载器加载的类所组成的逻辑空间，每个类加载器拥有独立的命名空间，用于区分相同全限定名的类。类的唯一性由 “全限定名 + 类加载器” 共同决定，即同一命名空间中类名唯一，不同命名空间中可存在同名类。\n\n1. 命名空间的特性：\n - 父子委托：子加载器的命名空间包含父加载器命名空间中的类（子加载器可访问父加载器加载的类，但父加载器不能访问子加载器的类）；\n - 隔离性：不同类加载器加载的同名类属于不同命名空间，彼此不可见（如 Tomcat 的 WebAppClassLoader 加载的类，在不同 Web 应用间隔离）；\n - 唯一性：同一类加载器加载的类，全限定名必须唯一，否则抛 LinkageError。\n\n2. 类冲突的原因与避免：\n 类冲突指不同类加载器加载了全限定名相同的类，导致类型转换异常（ClassCastException）或行为不一致，常见场景及解决方法：\n - 场景 1：自定义类加载器与系统类加载器加载同名类（如自定义 java.lang.String）；\n 解决：遵循双亲委派模型，让父加载器（启动类加载器）优先加载系统类，避免自定义类覆盖核心类。\n - 场景 2：多模块 / 多应用环境中（如 Tomcat 部署多个 Web 应用），不同应用加载同名类；\n 解决：使用独立的类加载器（如 Tomcat 的 WebAppClassLoader 为每个应用创建独立加载器），通过命名空间隔离类。\n - 场景 3：动态生成类（如 CGLIB 代理）时，同一类被不同加载器重复加载；\n 解决：统一类加载器（如指定由上下文类加载器加载），或缓存已加载的类。\n - 场景 4：SPI 机制中，接口与实现类由不同加载器加载导致无法转换；\n 解决：使用线程上下文类加载器（Thread.getContextClassLoader ()），让接口加载器委托实现类加载器加载。\n\n3. 命名空间的应用：\n - 模块化隔离：OSGi 框架通过不同类加载器的命名空间实现模块间的类隔离与依赖管理；\n - 热部署：通过卸载旧类加载器并创建新类加载器加载更新后的类，利用命名空间实现类的替换；\n - 安全沙箱：限制不可信代码的类访问范围，通过命名空间隔离保护核心类。\n\n 理解命名空间有助于解决类加载相关的异常（如 ClassNotFoundException、NoClassDefFoundError、ClassCastException），尤其在复杂框架和容器环境中。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1384,
+    "title": "Java 中的建造者模式（Builder Pattern）如何实现？与工厂模式有何区别？",
+    "answer": "建造者模式（Builder Pattern）是创建型设计模式，用于构建复杂对象，通过分离对象的构建过程和表示，使同一构建过程可创建不同表示，尤其适合参数多、构造复杂的对象（如配置类、实体类）。\n\n1. 建造者模式的实现：\n - 步骤 1：定义产品类（Product），含多个属性（如 User 含 id、name、age 等）；\n - 步骤 2：定义建造者接口（Builder），含设置产品属性的方法（如 setId ()、setName ()）和构建方法（build ()）；\n - 步骤 3：实现具体建造者（ConcreteBuilder），实现接口方法，内部持有产品实例；\n - 步骤 4（可选）：定义指挥者（Director），封装构建流程（如按固定步骤构建对象）。\n 简化实现（常用内部类方式）：\n public class User {\n private final long id;\n private final String name;\n private final int age;\n\n // 私有构造器，仅允许 Builder 访问 \n private User (Builder builder) {\n this.id = builder.id;\n this.name = builder.name;\n this.age = builder.age;\n }\n\n // 静态内部建造者 \n public static class Builder {\n private long id;\n private String name;\n private int age;\n\n public Builder id (long id) { this.id = id; return this; }\n public Builder name (String name) { this.name = name; return this; }\n public Builder age (int age) { this.age = age; return this; }\n\n public User build () { return new User (this); }\n }\n }\n // 使用：\n User user = new User.Builder ()\n .id (1L)\n .name (\"Alice\")\n .age (20)\n .build ();\n\n2. 与工厂模式的区别：\n - 意图不同：工厂模式聚焦 “创建不同类型的对象”（如工厂创建 Car、Bike）；建造者模式聚焦 “创建同一类型的复杂对象”（如通过不同步骤构建不同配置的 Car）。\n - 过程不同：工厂模式是 “一步创建”（调用工厂方法直接获取对象）；建造者模式是 “分步构建”（通过多个方法设置属性，最后 build ()）。\n - 灵活性不同：建造者模式可精细控制对象的构建过程（如可选参数、顺序）；工厂模式侧重隐藏创建细节，返回成品。\n - 适用场景：工厂模式适合简单对象或多类型对象的创建；建造者模式适合参数多、有可选配置的复杂对象（如 Lombok 的 @Builder 注解）。\n\n 建造者模式通过链式调用使代码更清晰，避免多参数构造器的混乱（如 telescoping constructor 反模式），是创建复杂对象的最佳实践之一。",
+    "category": 4,
+    "difficulty": 2
+  },
+  {
+    "id": 1385,
+    "title": "Java 中的反射如何访问和修改私有字段与方法？",
+    "answer": "Java 反射机制允许在运行时访问和修改类的私有成员（字段、方法、构造器），尽管这会打破封装性，但在框架开发（如 ORM、依赖注入）中非常实用，核心是通过 setAccessible (true) 绕过访问检查。\n\n1. 访问和修改私有字段：\n - 步骤 1：通过 Class.getDeclaredField (String name) 获取私有字段（getField () 只能获取公共字段）；\n - 步骤 2：调用 field.setAccessible (true) 允许访问私有字段；\n - 步骤 3：通过 field.get (Object obj) 获取字段值，field.set (Object obj, Object value) 设置字段值（静态字段 obj 为 null）。\n 示例：\n class Person { private String name =\"Bob\"; }\n\n public class ReflectFieldDemo {\n public static void main (String [] args) throws Exception {\n Person person = new Person ();\n // 获取私有字段 name\n Field field = Person.class.getDeclaredField (\"name\");\n field.setAccessible (true); // 允许访问 \n // 读取值 \n String name = (String) field.get (person);\n System.out.println (name); // 输出\"Bob\"\n // 修改值 \n field.set (person,\"Alice\");\n System.out.println (field.get (person)); // 输出\"Alice\"\n }\n }\n\n2. 调用私有方法：\n - 步骤 1：通过 Class.getDeclaredMethod (String name, Class<?>... parameterTypes) 获取私有方法；\n - 步骤 2：调用 method.setAccessible (true) 允许访问；\n - 步骤 3：通过 method.invoke (Object obj, Object... args) 调用方法（静态方法 obj 为 null）。\n 示例：\n class MathUtil { private int add (int a, int b) { return a + b; } }\n\n public class ReflectMethodDemo {\n public static void main (String [] args) throws Exception {\n MathUtil util = new MathUtil ();\n // 获取私有方法 add (int, int)\n Method method = MathUtil.class.getDeclaredMethod (\"add\", int.class, int.class);\n method.setAccessible (true); // 允许访问 \n // 调用方法 \n int result = (int) method.invoke (util, 3, 5);\n System.out.println (result); // 输出 8\n }\n }\n\n3. 注意事项：\n - 封装性：反射访问私有成员破坏了类的封装设计，可能导致代码脆弱（如类结构变化时反射代码易出错）；\n - 安全性：SecurityManager 可能限制反射访问（如 Applet 环境），setAccessible (true) 可能抛 SecurityException；\n - 性能：反射调用比直接调用慢（因需动态解析），频繁调用需缓存 Field/Method 对象；\n - 构造器：类似方式可访问私有构造器（getDeclaredConstructor ()），用于单例模式的反射攻击（需在构造器中防御）。\n\n 反射访问私有成员应谨慎使用，仅在必要场景（如框架开发）中使用，并做好异常处理和兼容性考虑。",
+    "category": 1,
+    "difficulty": 2
+  },
+  {
+    "id": 1386,
+    "title": "Java 中的 CompletableFuture 如何处理异步任务的异常？",
+    "answer": "CompletableFuture 提供了丰富的异常处理机制，可在异步任务执行过程中捕获异常并处理，避免异常被吞噬，核心通过 exceptionally ()、handle ()、whenComplete () 等方法实现。\n\n1. exceptionally ()：捕获异常并返回默认值 \n 当异步任务抛出异常时，exceptionally () 会捕获异常，执行回调函数并返回一个新的 CompletableFuture（含默认结果），不影响后续操作。\n 示例：\n CompletableFuture<Integer> future = CompletableFuture.supplyAsync (() -> {\n if (true) throw new RuntimeException (\"计算失败\");\n return 100;\n }).exceptionally (ex -> {\n System.out.println (\"捕获异常：\" + ex.getMessage ());\n return 0; // 异常时返回默认值 0\n });\n System.out.println (future.join ()); // 输出 0\n\n2. whenComplete ()：处理结果或异常，不改变结果 \n 无论任务成功或失败，whenComplete () 都会执行回调（BiConsumer 类型），参数为结果（成功时）或异常（失败时），返回原 CompletableFuture（结果不变）。\n 示例：\n CompletableFuture<Integer> future = CompletableFuture.supplyAsync (() -> 10 / 0)\n .whenComplete ((result, ex) -> {\n if (ex != null) {\n System.out.println (\"任务失败：\" + ex.getMessage ());\n } else {\n System.out.println (\"任务成功，结果：\" + result);\n }\n });\n // 若任务失败，调用 join () 会抛出异常（需处理）\n try { future.join (); } catch (Exception e) { ... }\n\n3. handle ()：处理结果或异常，可转换结果 \n 类似 whenComplete ()，但回调函数（BiFunction）可返回新结果，用于异常时转换结果或正常时加工结果。\n 示例：\n CompletableFuture<String> future = CompletableFuture.supplyAsync (() -> 10 / 0)\n .handle ((result, ex) -> {\n if (ex != null) {\n return \"处理失败：\" + ex.getMessage ();\n } else {\n return \"处理成功，结果：\" + result;\n }\n });\n System.out.println (future.join ()); // 输出 \"处理失败：/byzero\"\n\n4. 多任务组合的异常处理：\n - allOf ()：任一任务异常，整体异常，需对每个任务单独处理或捕获整体异常；\n - anyOf ()：第一个完成的任务异常，整体异常，可通过 exceptionally () 处理。\n 示例：\n CompletableFuture<Void> all = CompletableFuture.allOf (\n CompletableFuture.runAsync (() -> { throw new RuntimeException (\"任务1失败\"); }),\n CompletableFuture.runAsync (() -> System.out.println (\"任务2成功\"))\n ).exceptionally (ex -> {\n System.out.println (\"至少一个任务失败：\" + ex.getMessage ());\n return null;\n });\n\n5. 注意事项：\n - 未处理的异常会在调用 join ()/get () 时抛出，需主动处理；\n - 异常处理方法返回新的 CompletableFuture，支持链式操作；\n - 异步任务中抛出的受检异常（如 IOException）需在任务内部捕获，或转换为非受检异常抛出。\n\nCompletableFuture 的异常处理机制确保异步任务的异常不被忽略，使异步编程更健壮。",
+    "category": 2,
+    "difficulty": 2
+  },
+  {
+    "id": 1387,
+    "title": "JVM 中什么是内存屏障（Memory Barrier）？有什么作用？",
+    "answer": "内存屏障（Memory Barrier 或 Memory Fence）是 JVM 用于解决 CPU 指令重排序和内存可见性问题的底层机制，通过限制指令执行顺序，保证多线程环境下内存操作的正确性，是 volatile、synchronized 等并发特性的实现基础。\n\n1. 内存屏障的产生背景：\n - CPU 指令重排序：为提升性能，CPU 会对指令重排序（只要不改变单线程语义），可能导致多线程下读取到不一致的数据；\n - 缓存一致性问题：多核 CPU 各有缓存，线程操作的内存可能未及时同步，导致其他线程读取旧值。\n 内存屏障通过禁止特定类型的重排序和强制缓存同步，解决上述问题。\n\n2. 内存屏障的类型与作用：\n JVM 定义了四种内存屏障（HotSpot 实现）：\n - LoadLoad 屏障：禁止读操作重排序，确保屏障前的读操作先于屏障后的读操作执行；\n - StoreStore 屏障：禁止写操作重排序，确保屏障前的写操作先于屏障后的写操作执行；\n - LoadStore 屏障：禁止读操作与后续写操作重排序；\n - StoreLoad 屏障：禁止写操作与后续读操作重排序，是最强大的屏障，会强制刷新缓存，确保写操作对其他 CPU 可见。\n\n3. 在 Java 并发中的应用：\n - volatile 变量：\n - 写 volatile 变量后插入 StoreStore 屏障，确保之前的写操作不被重排序到 volatile 写之后；\n - 写 volatile 变量后插入 StoreLoad 屏障，确保 volatile 写的结果对其他线程可见；\n - 读 volatile 变量前插入 LoadLoad 和 LoadStore 屏障，确保之后的读操作不被重排序到 volatile 读之前。\n - synchronized：\n - 进入同步块时，插入 LoadLoad、LoadStore 屏障，使线程看到最新的内存数据；\n - 退出同步块时，插入 StoreStore、StoreLoad 屏障，使线程的写操作同步到主内存。\n - final 变量：\n - 构造器中对 final 变量的赋值后插入 StoreStore 屏障，防止 final 变量赋值被重排序到构造器外，避免其他线程看到未初始化的 final 变量。\n\n4. 作用总结：\n - 阻止指令重排序：保证特定操作的执行顺序；\n - 强制内存同步：使 CPU 缓存中的数据刷新到主内存，或从主内存加载最新数据，确保多线程间的内存可见性。\n\n 内存屏障是 JVM 并发安全的底层保障，理解其作用有助于深入掌握 volatile、synchronized 等关键字的工作原理。",
+    "category": 3,
+    "difficulty": 3
+  },
+  {
+    "id": 1388,
+    "title": "Java 中的代理模式在 Spring AOP 中是如何应用的？",
+    "answer": "Java 代理模式是 Spring AOP（面向切面编程）的核心实现机制，通过动态代理在目标方法执行前后插入增强逻辑（如日志、事务、权限校验），实现 “横切关注点” 与业务逻辑的分离。Spring AOP 根据目标对象是否实现接口，自动选择 JDK 动态代理或 CGLIB 动态代理。\n\n1. JDK 动态代理在 Spring AOP 中的应用：\n - 适用场景：目标对象实现至少一个接口。\n - 实现原理：\n - Spring 为目标接口生成代理类（实现同一接口），代理类持有 InvocationHandler 实例；\n - InvocationHandler 中封装了目标对象和增强逻辑（Advice）；\n - 当调用代理对象的方法时，会转发到 InvocationHandler 的 invoke () 方法，先执行增强逻辑，再调用目标方法。\n - 示例流程：\n // 目标接口与实现类 \n public interface UserService { void save (); }\n public class UserServiceImpl implements UserService { public void save () { ... } }\n // Spring AOP 生成代理 \n UserService proxy = (UserService) Proxy.newProxyInstance (\n UserService.class.getClassLoader (),\n new Class []{UserService.class},\n (proxy, method, args) -> {\n System.out.println (\"前置日志\"); // 增强逻辑 \n Object result = method.invoke (target, args); // 调用目标方法 \n System.out.println (\"后置日志\"); // 增强逻辑 \n return result;\n }\n );\n proxy.save (); // 执行代理方法，触发增强 \n\n2. CGLIB 动态代理在 Spring AOP 中的应用：\n - 适用场景：目标对象未实现接口（或配置 spring.aop.proxy-target-class=true 强制使用）。\n - 实现原理：\n - CGLIB（Code Generation Library）通过字节码增强技术，生成目标类的子类作为代理类；\n - 代理类重写目标类的方法，在方法中插入增强逻辑；\n - Spring 的 CglibAopProxy 会回调 MethodInterceptor 接口，实现增强逻辑与目标方法的结合。\n - 特点：可代理类和接口，无需目标对象实现接口，但不能代理 final 类或 final 方法（无法被重写）。\n\n3. Spring AOP 对代理模式的封装：\n - 自动选择代理方式：默认优先使用 JDK 动态代理，目标无接口时用 CGLIB；\n - 切面（Aspect）与增强（Advice）：开发者定义切面（含增强逻辑），Spring 自动将增强织入（Weaving）目标方法；\n - 切点（Pointcut）：通过表达式（如 execution (* com.example.service..(..))）指定哪些方法需要被代理；\n - 代理对象管理：Spring 将代理对象放入 IoC 容器，容器中获取的是代理对象而非原始对象，透明化 AOP 增强。\n\n4. 应用场景：\n - 事务管理：@Transactional 注解通过 AOP 代理在方法执行前后开启 / 提交事务；\n - 日志记录：对所有服务方法自动记录调用日志；\n - 权限校验：方法执行前检查用户权限；\n - 缓存：方法执行前查询缓存，执行后更新缓存。\n\nSpring AOP 基于代理模式，将复杂的横切逻辑与业务代码解耦，大幅提升代码复用性和可维护性。",
+    "category": 4,
+    "difficulty": 2
   }
 ]
