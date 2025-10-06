@@ -7,11 +7,11 @@
         "material": {
           "certpath": "/Users/monkey/.ohos/config/default_Lucky_Algorithm_Ki8GD1tAYfdd3QUv1F06cPYoM-n2bXD4Cc-J1rVLb9w=.cer",
           "keyAlias": "debugKey",
-          "keyPassword": "0000001B9BE73FBA72F11F12B6215B52474A5AC77B1BCB7E1016AFA32C5A327A5F28B67FF237E4AB89E0F4",
+          "keyPassword": "0000001B48635BE5ADFA72EE35F92F07A99CBF36A178C986D499E800089C5BCFFDE54988E24213F7983D84",
           "profile": "/Users/monkey/.ohos/config/default_Lucky_Algorithm_Ki8GD1tAYfdd3QUv1F06cPYoM-n2bXD4Cc-J1rVLb9w=.p7b",
           "signAlg": "SHA256withECDSA",
           "storeFile": "/Users/monkey/.ohos/config/default_Lucky_Algorithm_Ki8GD1tAYfdd3QUv1F06cPYoM-n2bXD4Cc-J1rVLb9w=.p12",
-          "storePassword": "0000001B03E3698C7134E84D33910EEE8D544D6429250C77431C090028887F41D9701CAE57E8D05558D70A"
+          "storePassword": "0000001BC94963B2644B6B39D2FEE8E0E12B0981730823332B661253C3CAFD4405580F3E61658F18CA19D7"
         }
       },
       {
@@ -19,12 +19,12 @@
         "type": "HarmonyOS",
         "material": {
           "storeFile": "/Users/monkey/Documents/Harmony/发布相关/算法天天练/release.p12",
-          "storePassword": "0000001905E4C3198C3E3CE00C0D70AB976410C7EC9DF265F5B5BB6908B362967F57790F0F3E20240D",
+          "storePassword": "0000001985A65ED3F327C012AFE89AD323F5BB43CAE77D6C5E7045FC249A99A33C075AF70D40D0982D",
           "keyAlias": "zl_reader",
-          "keyPassword": "0000001965A4BE0FD6FA06C965157C775760D566A27357F01A7259559778F2848B3A369B4E22FDA9F5",
+          "keyPassword": "00000019F9561D6D15BCFEF59FBD06C201AEA6D990A387D775DEE66083F23D35D938386097D63B1AD4",
           "signAlg": "SHA256withECDSA",
-          "profile": "/Users/monkey/Documents/Harmony/发布相关/算法天天练/algorithm-profileRelease.p7b",
-          "certpath": "/Users/monkey/Documents/Harmony/发布相关/算法天天练/algorithm_release.cer"
+          "profile": "/Users/monkey/Documents/Harmony/发布相关/算法天天练/zx-suanfa-releaseRelease.p7b",
+          "certpath": "/Users/monkey/Documents/Harmony/发布相关/算法天天练/release-zx.cer"
         }
       }
     ],
