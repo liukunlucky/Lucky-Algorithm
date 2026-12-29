@@ -2,10 +2,38 @@ import { ExamRecordModel } from '../model/ExamRecordModel';
 import { ExamService } from '../service/ExamService';
 import router from '@ohos.router';
 
+class ExamRecordDataSource implements IDataSource {
+  private records: ExamRecordModel[] = [];
+  private listeners: Set<DataChangeListener> = new Set<DataChangeListener>();
+
+  totalCount(): number {
+    return this.records.length;
+  }
+
+  getData(index: number): ExamRecordModel {
+    return this.records[index];
+  }
+
+  registerDataChangeListener(listener: DataChangeListener): void {
+    this.listeners.add(listener);
+  }
+
+  unregisterDataChangeListener(listener: DataChangeListener): void {
+    this.listeners.delete(listener);
+  }
+
+  setRecords(records: ExamRecordModel[]): void {
+    this.records = records;
+    this.listeners.forEach((listener: DataChangeListener) => listener.onDataReloaded());
+  }
+}
+
 @Entry
 @Component
 struct ExamRecordsPage {
-  @State examRecords: ExamRecordModel[] = [];
+  private examRecords: ExamRecordModel[] = [];
+  private recordSource: ExamRecordDataSource = new ExamRecordDataSource();
+  @State private hasRecords: boolean = false;
   @State isLoading: boolean = true;
   @State selectedFilter: string = 'all'; // all, quick, standard, hard
 
@@ -83,7 +111,10 @@ struct ExamRecordsPage {
         color: this.selectedFilter === filter ? '#F34F40' : '#e0e0e0'
       })
       .onClick(() => {
-        this.selectedFilter = filter;
+        if (this.selectedFilter !== filter) {
+          this.selectedFilter = filter;
+          this.updateRecords();
+        }
       })
   }
 
@@ -98,7 +129,7 @@ struct ExamRecordsPage {
       .width('100%')
       .height(200)
       .justifyContent(FlexAlign.Center)
-    } else if (this.getFilteredRecords().length === 0) {
+    } else if (!this.hasRecords) {
       Column({ space: 8 }) {
         Image($r('app.media.icon_empty'))
           .width(173)
@@ -118,7 +149,7 @@ struct ExamRecordsPage {
       .alignItems(HorizontalAlign.Center)
     } else {
       List({ space: 12 }) {
-        ForEach(this.getFilteredRecords(), (record: ExamRecordModel) => {
+        LazyForEach(this.recordSource, (record: ExamRecordModel) => {
           ListItem() {
             this.buildRecordCard(record)
           }
@@ -211,27 +242,17 @@ struct ExamRecordsPage {
       console.error('Failed to load exam records:', error);
       this.examRecords = [];
     } finally {
+      this.updateRecords();
       this.isLoading = false;
     }
   }
 
-  private getFilteredRecords(): ExamRecordModel[] {
-    if (this.selectedFilter === 'all') {
-      return this.examRecords;
-    }
-    
-    return this.examRecords.filter(record => {
-      switch (this.selectedFilter) {
-        case 'quick':
-          return record.mode.toString() === 'quick';
-        case 'standard':
-          return record.mode.toString() === 'standard';
-        case 'hard':
-          return record.mode.toString() === 'hard';
-        default:
-          return true;
-      }
-    });
+  private updateRecords(): void {
+    const records: ExamRecordModel[] = this.selectedFilter === 'all'
+      ? this.examRecords
+      : this.examRecords.filter((record: ExamRecordModel) => record.mode.toString() === this.selectedFilter);
+    this.hasRecords = records.length > 0;
+    this.recordSource.setRecords(records);
   }
 
   private formatDate(timestamp: number): string {
